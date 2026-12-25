@@ -1,0 +1,5 @@
+# Use with vendor/vakra/docker-compose.yml to run Subtask 1 on the training split.
+services:
+  capability_1_bi_apis:
+    volumes:
+      - /home/azureuser/projects/vakra-advanced/docker/vakra-train-configs:/app/environment/configs:ro

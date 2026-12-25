@@ -1,0 +1,1522 @@
+{
+ "mini_dev": {
+  "capability_1_bi_apis": [
+   {
+    "uuid": "55b7e50368aa-a06e76a0726d",
+    "domain": "mondial_geo",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "6e317bcd6839-8f174b8bf941",
+    "domain": "books",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "39a28b2592a2-c089830d9f27",
+    "domain": "computer_student",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "ee275d64dafc-2507f0fbbcca",
+    "domain": "restaurant",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "06e387dae8db-15002c39ae40",
+    "domain": "coinmarketcap",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "6d05804bb8d7-ce9c739adff4",
+    "domain": "european_football_1",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "1b288c5c6dc9-4b1523dfe516",
+    "domain": "airline",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "afabd538bbfe-b95775431438",
+    "domain": "music_tracker",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "398991009da1-46b627593b44",
+    "domain": "menu",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "e71440999ce8-0cabbb1b3885",
+    "domain": "law_episode",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "d80c9bf910f1-7b744d74a88a",
+    "domain": "address",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "adba6c0ec8a8-ed30570addcf",
+    "domain": "university",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "840942187214-2831cfb2d99a",
+    "domain": "authors",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "2ffd766bcf59-bbadd6012d19",
+    "domain": "world_development_indicators",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "ac8f8d8803cd-ff24d176e3af",
+    "domain": "shakespeare",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "1960f609e439-e2b0d07a9c7c",
+    "domain": "codebase_comments",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "fe971e7f850a-7ea21d155f66",
+    "domain": "soccer_2016",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "35a1befb81d1-1bd0be018db0",
+    "domain": "talkingdata",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "5661cd917583-3db42fe063eb",
+    "domain": "book_publishing_company",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "486ea46224d1-c6678e44d30a",
+    "domain": "world",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "34a533dfd727-1bd5ad982571",
+    "domain": "disney",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "5caddc4c49de-95b66cea17d7",
+    "domain": "olympics",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "10050cfaf017-e0a24798f9e8",
+    "domain": "bike_share_1",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "1f58b1e965af-29698d7878a1",
+    "domain": "cars",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "a823e527d383-640fed4063ec",
+    "domain": "beer_factory",
+    "stratum": "sel"
+   }
+  ],
+  "capability_2_dashboard_apis": [
+   {
+    "uuid": "06e387dae8db-c6804fe5e148",
+    "domain": "coinmarketcap",
+    "stratum": "small"
+   },
+   {
+    "uuid": "ec134bf7bda5-c89379e208b8",
+    "domain": "cookbook",
+    "stratum": "small"
+   },
+   {
+    "uuid": "afabd538bbfe-e7573f679fb9",
+    "domain": "music_tracker",
+    "stratum": "small"
+   },
+   {
+    "uuid": "bda6fb7cb839-c26c4fc24a36",
+    "domain": "mental_health_survey",
+    "stratum": "small"
+   },
+   {
+    "uuid": "08a8a30623c3-947f2fc87661",
+    "domain": "app_store",
+    "stratum": "small"
+   },
+   {
+    "uuid": "912d5f84749d-4f61875e1ca9",
+    "domain": "genes",
+    "stratum": "small"
+   },
+   {
+    "uuid": "6d05804bb8d7-db7faa311230",
+    "domain": "european_football_1",
+    "stratum": "small"
+   },
+   {
+    "uuid": "4ee813c5e32d-c8fb393c5a27",
+    "domain": "citeseer",
+    "stratum": "small"
+   },
+   {
+    "uuid": "d0d7be63ebc2-92e2c54e9275",
+    "domain": "ice_hockey_draft",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "39a28b2592a2-56378ccd9ca1",
+    "domain": "computer_student",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "1960f609e439-91eb3ee93185",
+    "domain": "codebase_comments",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "1f58b1e965af-52b75935f39a",
+    "domain": "cars",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "486ea46224d1-52e2309e7d35",
+    "domain": "world",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "10050cfaf017-857d39a94c69",
+    "domain": "bike_share_1",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "a823e527d383-9b093f455257",
+    "domain": "beer_factory",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "5661cd917583-71badc272c16",
+    "domain": "book_publishing_company",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "ac8f8d8803cd-1d1a9ac74420",
+    "domain": "shakespeare",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "308738b8195d-3c62b956d83c",
+    "domain": "hockey",
+    "stratum": "large"
+   },
+   {
+    "uuid": "31d9743578dc-4c7c41862eae",
+    "domain": "movie_platform",
+    "stratum": "large"
+   },
+   {
+    "uuid": "840942187214-e9885b530216",
+    "domain": "authors",
+    "stratum": "large"
+   },
+   {
+    "uuid": "55b7e50368aa-8e4eb43e0d4a",
+    "domain": "mondial_geo",
+    "stratum": "large"
+   },
+   {
+    "uuid": "fe971e7f850a-67b4a3212fb2",
+    "domain": "soccer_2016",
+    "stratum": "large"
+   },
+   {
+    "uuid": "d14bbb0be92d-1ab860fe6454",
+    "domain": "professional_basketball",
+    "stratum": "large"
+   },
+   {
+    "uuid": "d80c9bf910f1-7b762aa45282",
+    "domain": "address",
+    "stratum": "large"
+   },
+   {
+    "uuid": "bc9218680ed5-3bd4a5c64de9",
+    "domain": "student_loan",
+    "stratum": "large"
+   }
+  ],
+  "capability_3_multihop_reasoning": [
+   {
+    "uuid": "3e2b8f7655a2-00a213723064",
+    "domain": "trains",
+    "stratum": "small"
+   },
+   {
+    "uuid": "06e387dae8db-4c209d70aaa0",
+    "domain": "coinmarketcap",
+    "stratum": "small"
+   },
+   {
+    "uuid": "6d05804bb8d7-714421ef6dc5",
+    "domain": "european_football_1",
+    "stratum": "small"
+   },
+   {
+    "uuid": "afabd538bbfe-0a630688ceb2",
+    "domain": "music_tracker",
+    "stratum": "small"
+   },
+   {
+    "uuid": "912d5f84749d-2368ab6f9774",
+    "domain": "genes",
+    "stratum": "small"
+   },
+   {
+    "uuid": "4ee813c5e32d-90ef4aa3f9c6",
+    "domain": "citeseer",
+    "stratum": "small"
+   },
+   {
+    "uuid": "3e2b8f7655a2-fd3fc1e5be0f",
+    "domain": "trains",
+    "stratum": "small"
+   },
+   {
+    "uuid": "6d05804bb8d7-f45136e9994d",
+    "domain": "european_football_1",
+    "stratum": "small"
+   },
+   {
+    "uuid": "fe971e7f850a-a803c122cd4c",
+    "domain": "soccer_2016",
+    "stratum": "large"
+   },
+   {
+    "uuid": "55b7e50368aa-bdde9794cf68",
+    "domain": "mondial_geo",
+    "stratum": "large"
+   },
+   {
+    "uuid": "6e317bcd6839-0f4115bb6ef0",
+    "domain": "books",
+    "stratum": "large"
+   },
+   {
+    "uuid": "2ffd766bcf59-d45d57794d37",
+    "domain": "world_development_indicators",
+    "stratum": "large"
+   },
+   {
+    "uuid": "308738b8195d-95f673d88e75",
+    "domain": "hockey",
+    "stratum": "large"
+   },
+   {
+    "uuid": "840942187214-79018c165928",
+    "domain": "authors",
+    "stratum": "large"
+   },
+   {
+    "uuid": "bc9218680ed5-ab9bda7739da",
+    "domain": "student_loan",
+    "stratum": "large"
+   },
+   {
+    "uuid": "fe971e7f850a-50cc78b909e7",
+    "domain": "soccer_2016",
+    "stratum": "large"
+   },
+   {
+    "uuid": "3608e5ae1d0e-62e118ba8a24",
+    "domain": "image_and_language",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "adba6c0ec8a8-e923a152a07e",
+    "domain": "university",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "34a533dfd727-38a71467767e",
+    "domain": "disney",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "2b28654158b1-9367f9117ff6",
+    "domain": "college_completion",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "1960f609e439-a237ace34704",
+    "domain": "codebase_comments",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "a823e527d383-7dacb2c0ace7",
+    "domain": "beer_factory",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "39a28b2592a2-aad6c3358980",
+    "domain": "computer_student",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "1f58b1e965af-cb82c56d48c0",
+    "domain": "cars",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "486ea46224d1-a861a49fc248",
+    "domain": "world",
+    "stratum": "medium"
+   }
+  ],
+  "capability_4_multiturn": [
+   {
+    "uuid": "486ea46224d1-5aac14d66863",
+    "domain": "world",
+    "stratum": "no_policy/retriever"
+   },
+   {
+    "uuid": "308738b8195d-a79da61a527d",
+    "domain": "hockey",
+    "stratum": "no_policy/retriever"
+   },
+   {
+    "uuid": "08a8a30623c3-433b12c77bd5",
+    "domain": "app_store",
+    "stratum": "global/answer"
+   },
+   {
+    "uuid": "6e317bcd6839-b2a89bd88c27",
+    "domain": "books",
+    "stratum": "global/answer"
+   },
+   {
+    "uuid": "d80c9bf910f1-f96795ac6750",
+    "domain": "address",
+    "stratum": "global/answer"
+   },
+   {
+    "uuid": "10050cfaf017-3497063c9bb4",
+    "domain": "bike_share_1",
+    "stratum": "global/abstain"
+   },
+   {
+    "uuid": "3683085b75b9-6b025a1188c1",
+    "domain": "food_inspection",
+    "stratum": "global/abstain"
+   },
+   {
+    "uuid": "ee275d64dafc-9c5805f01039",
+    "domain": "restaurant",
+    "stratum": "global/abstain"
+   },
+   {
+    "uuid": "3608e5ae1d0e-64148bae01ea",
+    "domain": "image_and_language",
+    "stratum": "conditional/abstain"
+   },
+   {
+    "uuid": "fe971e7f850a-db2cf9c34392",
+    "domain": "soccer_2016",
+    "stratum": "conditional/abstain"
+   },
+   {
+    "uuid": "d0d7be63ebc2-70fb7a5db106",
+    "domain": "ice_hockey_draft",
+    "stratum": "conditional/abstain"
+   },
+   {
+    "uuid": "55b7e50368aa-0dc25c3b7228",
+    "domain": "mondial_geo",
+    "stratum": "conditional/abstain"
+   },
+   {
+    "uuid": "39a28b2592a2-6c7772274cbf",
+    "domain": "computer_student",
+    "stratum": "conditional/answer"
+   },
+   {
+    "uuid": "5caddc4c49de-52e32ef2e5fc",
+    "domain": "olympics",
+    "stratum": "conditional/answer"
+   },
+   {
+    "uuid": "4bbb5c2b3439-7862e311d509",
+    "domain": "sales_in_weather",
+    "stratum": "conditional/answer"
+   },
+   {
+    "uuid": "bc9218680ed5-ac54bd3692b0",
+    "domain": "student_loan",
+    "stratum": "conditional/answer"
+   },
+   {
+    "uuid": "afabd538bbfe-3857caaf91fe",
+    "domain": "music_tracker",
+    "stratum": "conditional/answer"
+   },
+   {
+    "uuid": "ec134bf7bda5-67d04586b972",
+    "domain": "cookbook",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "a823e527d383-ccd168aa7ab3",
+    "domain": "beer_factory",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "1b288c5c6dc9-543d35cad1e4",
+    "domain": "airline",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "35a1befb81d1-28575fcb2eba",
+    "domain": "talkingdata",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "d14bbb0be92d-33e3747e05cf",
+    "domain": "professional_basketball",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "840942187214-e3b0e70d19a2",
+    "domain": "authors",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "e71440999ce8-cdcd32c4f48a",
+    "domain": "law_episode",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "06e387dae8db-71f89f520017",
+    "domain": "coinmarketcap",
+    "stratum": "no_policy/api"
+   }
+  ]
+ },
+ "final": {
+  "capability_1_bi_apis": [
+   {
+    "uuid": "55b7e50368aa-4df74dd1c7fe",
+    "domain": "mondial_geo",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "6e317bcd6839-068180b2e134",
+    "domain": "books",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "398991009da1-337149ba20cd",
+    "domain": "menu",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "ee275d64dafc-7ea5e1c81e0d",
+    "domain": "restaurant",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "e71440999ce8-ea6cc85ba284",
+    "domain": "law_episode",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "6d05804bb8d7-69db03c4715e",
+    "domain": "european_football_1",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "adba6c0ec8a8-e486a127a8a1",
+    "domain": "university",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "d80c9bf910f1-bbf99ea1d012",
+    "domain": "address",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "39a28b2592a2-83098045c302",
+    "domain": "computer_student",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "06e387dae8db-4a6c95abb625",
+    "domain": "coinmarketcap",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "ec134bf7bda5-bade8cc81968",
+    "domain": "cookbook",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "308738b8195d-f71f756e06b4",
+    "domain": "hockey",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "3e2b8f7655a2-4d6b7914ec48",
+    "domain": "trains",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "afabd538bbfe-613bc733fc06",
+    "domain": "music_tracker",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "912d5f84749d-18ae4d00c552",
+    "domain": "genes",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "1b288c5c6dc9-3ec99193fcf8",
+    "domain": "airline",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "fe971e7f850a-be28baeb2090",
+    "domain": "soccer_2016",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "55b7e50368aa-1c826ff96d8e",
+    "domain": "mondial_geo",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "6e317bcd6839-094a2537cd22",
+    "domain": "books",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "6d05804bb8d7-b7774e2bff83",
+    "domain": "european_football_1",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "e71440999ce8-24b6a776282d",
+    "domain": "law_episode",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "d80c9bf910f1-a8836fc81ec0",
+    "domain": "address",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "adba6c0ec8a8-52362e22312a",
+    "domain": "university",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "ee275d64dafc-3787890dbab2",
+    "domain": "restaurant",
+    "stratum": "slot"
+   },
+   {
+    "uuid": "2ffd766bcf59-2500f8712c61",
+    "domain": "world_development_indicators",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "840942187214-32d8a76244f1",
+    "domain": "authors",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "35a1befb81d1-fcf5428ac18a",
+    "domain": "talkingdata",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "ac8f8d8803cd-add550bdbd12",
+    "domain": "shakespeare",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "1960f609e439-e921d540a229",
+    "domain": "codebase_comments",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "5caddc4c49de-c6529e02f572",
+    "domain": "olympics",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "486ea46224d1-79e224d87019",
+    "domain": "world",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "5661cd917583-e54b4404190f",
+    "domain": "book_publishing_company",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "d0d7be63ebc2-3c637838c96c",
+    "domain": "ice_hockey_draft",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "d14bbb0be92d-ea96bb4ae21b",
+    "domain": "professional_basketball",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "10050cfaf017-74e4bac77324",
+    "domain": "bike_share_1",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "3683085b75b9-99970ee5e96c",
+    "domain": "food_inspection",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "1f58b1e965af-ecae01ec3f57",
+    "domain": "cars",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "34a533dfd727-c0fb51d1e703",
+    "domain": "disney",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "a823e527d383-2536b32bdd2e",
+    "domain": "beer_factory",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "2b28654158b1-35195e322258",
+    "domain": "college_completion",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "840942187214-aeecaae39ed1",
+    "domain": "authors",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "35a1befb81d1-1fa4999ce864",
+    "domain": "talkingdata",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "fe971e7f850a-1293168ddf97",
+    "domain": "soccer_2016",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "d0d7be63ebc2-4e04da9e2c1c",
+    "domain": "ice_hockey_draft",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "5caddc4c49de-d9ea27afe15f",
+    "domain": "olympics",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "486ea46224d1-992803adcf0f",
+    "domain": "world",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "ac8f8d8803cd-a73b29d0e0d9",
+    "domain": "shakespeare",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "d14bbb0be92d-003eda3ceeb0",
+    "domain": "professional_basketball",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "5661cd917583-a31f54d71ff8",
+    "domain": "book_publishing_company",
+    "stratum": "sel"
+   },
+   {
+    "uuid": "1f58b1e965af-9ecf4ba809ff",
+    "domain": "cars",
+    "stratum": "sel"
+   }
+  ],
+  "capability_2_dashboard_apis": [
+   {
+    "uuid": "06e387dae8db-a9694f2305f9",
+    "domain": "coinmarketcap",
+    "stratum": "small"
+   },
+   {
+    "uuid": "ec134bf7bda5-cb5368bfa8c2",
+    "domain": "cookbook",
+    "stratum": "small"
+   },
+   {
+    "uuid": "afabd538bbfe-0d1d84d479d4",
+    "domain": "music_tracker",
+    "stratum": "small"
+   },
+   {
+    "uuid": "bda6fb7cb839-8fce4338fc18",
+    "domain": "mental_health_survey",
+    "stratum": "small"
+   },
+   {
+    "uuid": "6d05804bb8d7-831dbc0972d9",
+    "domain": "european_football_1",
+    "stratum": "small"
+   },
+   {
+    "uuid": "08a8a30623c3-e03d3ec42ce6",
+    "domain": "app_store",
+    "stratum": "small"
+   },
+   {
+    "uuid": "912d5f84749d-8d5e9882492b",
+    "domain": "genes",
+    "stratum": "small"
+   },
+   {
+    "uuid": "4ee813c5e32d-5aeb4edd7c2e",
+    "domain": "citeseer",
+    "stratum": "small"
+   },
+   {
+    "uuid": "3e2b8f7655a2-a3335fca405c",
+    "domain": "trains",
+    "stratum": "small"
+   },
+   {
+    "uuid": "bda6fb7cb839-11fd7285cd72",
+    "domain": "mental_health_survey",
+    "stratum": "small"
+   },
+   {
+    "uuid": "ec134bf7bda5-5c156cd2cc5b",
+    "domain": "cookbook",
+    "stratum": "small"
+   },
+   {
+    "uuid": "afabd538bbfe-8b9a7550eb4e",
+    "domain": "music_tracker",
+    "stratum": "small"
+   },
+   {
+    "uuid": "6d05804bb8d7-452b7861682a",
+    "domain": "european_football_1",
+    "stratum": "small"
+   },
+   {
+    "uuid": "06e387dae8db-57b34450feb3",
+    "domain": "coinmarketcap",
+    "stratum": "small"
+   },
+   {
+    "uuid": "08a8a30623c3-358afb472312",
+    "domain": "app_store",
+    "stratum": "small"
+   },
+   {
+    "uuid": "912d5f84749d-481b9ff3c062",
+    "domain": "genes",
+    "stratum": "small"
+   },
+   {
+    "uuid": "10050cfaf017-647f72bd92c7",
+    "domain": "bike_share_1",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "1b288c5c6dc9-04517bc8fc33",
+    "domain": "airline",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "34a533dfd727-236dd00a6970",
+    "domain": "disney",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "1f58b1e965af-08d547c76c8f",
+    "domain": "cars",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "e71440999ce8-8d4c45c4568a",
+    "domain": "law_episode",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "ac8f8d8803cd-ea53a12813c3",
+    "domain": "shakespeare",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "5caddc4c49de-596964f9391f",
+    "domain": "olympics",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "39a28b2592a2-6dae07a1e553",
+    "domain": "computer_student",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "486ea46224d1-5017069ddb75",
+    "domain": "world",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "d0d7be63ebc2-93fb98541143",
+    "domain": "ice_hockey_draft",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "adba6c0ec8a8-75ca91196933",
+    "domain": "university",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "1960f609e439-2d40e09abc42",
+    "domain": "codebase_comments",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "a823e527d383-085844c8efe7",
+    "domain": "beer_factory",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "5661cd917583-c5bdcf662a3b",
+    "domain": "book_publishing_company",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "3608e5ae1d0e-28fa240d6e72",
+    "domain": "image_and_language",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "398991009da1-8e2603e25d00",
+    "domain": "menu",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "ee275d64dafc-fa7f7b1df1af",
+    "domain": "restaurant",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "3683085b75b9-955d139ffe96",
+    "domain": "food_inspection",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "55b7e50368aa-1569bfbe2e4d",
+    "domain": "mondial_geo",
+    "stratum": "large"
+   },
+   {
+    "uuid": "308738b8195d-0b11bf0689f0",
+    "domain": "hockey",
+    "stratum": "large"
+   },
+   {
+    "uuid": "31d9743578dc-1503edef1003",
+    "domain": "movie_platform",
+    "stratum": "large"
+   },
+   {
+    "uuid": "6e317bcd6839-70470ff6618d",
+    "domain": "books",
+    "stratum": "large"
+   },
+   {
+    "uuid": "fe971e7f850a-95527b17c2f3",
+    "domain": "soccer_2016",
+    "stratum": "large"
+   },
+   {
+    "uuid": "bc9218680ed5-43ac6b9751db",
+    "domain": "student_loan",
+    "stratum": "large"
+   },
+   {
+    "uuid": "d14bbb0be92d-53b1c06a2e73",
+    "domain": "professional_basketball",
+    "stratum": "large"
+   },
+   {
+    "uuid": "35a1befb81d1-71fd8068cfe6",
+    "domain": "talkingdata",
+    "stratum": "large"
+   },
+   {
+    "uuid": "2ffd766bcf59-b6893c659a25",
+    "domain": "world_development_indicators",
+    "stratum": "large"
+   },
+   {
+    "uuid": "d80c9bf910f1-1ebb1fb94cd7",
+    "domain": "address",
+    "stratum": "large"
+   },
+   {
+    "uuid": "840942187214-637346c3cc3e",
+    "domain": "authors",
+    "stratum": "large"
+   },
+   {
+    "uuid": "31d9743578dc-180d3ca3a293",
+    "domain": "movie_platform",
+    "stratum": "large"
+   },
+   {
+    "uuid": "55b7e50368aa-cad6b99578f5",
+    "domain": "mondial_geo",
+    "stratum": "large"
+   },
+   {
+    "uuid": "6e317bcd6839-5303839c18f6",
+    "domain": "books",
+    "stratum": "large"
+   },
+   {
+    "uuid": "fe971e7f850a-26828d2fabd7",
+    "domain": "soccer_2016",
+    "stratum": "large"
+   },
+   {
+    "uuid": "35a1befb81d1-e9e603f5122d",
+    "domain": "talkingdata",
+    "stratum": "large"
+   }
+  ],
+  "capability_3_multihop_reasoning": [
+   {
+    "uuid": "3e2b8f7655a2-bb8616f2a347",
+    "domain": "trains",
+    "stratum": "small"
+   },
+   {
+    "uuid": "6d05804bb8d7-84f1f7ac9850",
+    "domain": "european_football_1",
+    "stratum": "small"
+   },
+   {
+    "uuid": "06e387dae8db-39e476d074a3",
+    "domain": "coinmarketcap",
+    "stratum": "small"
+   },
+   {
+    "uuid": "afabd538bbfe-f3fe933d379d",
+    "domain": "music_tracker",
+    "stratum": "small"
+   },
+   {
+    "uuid": "4ee813c5e32d-07999d0d8553",
+    "domain": "citeseer",
+    "stratum": "small"
+   },
+   {
+    "uuid": "3e2b8f7655a2-67ecb659ec8d",
+    "domain": "trains",
+    "stratum": "small"
+   },
+   {
+    "uuid": "6d05804bb8d7-cc21d0bcf069",
+    "domain": "european_football_1",
+    "stratum": "small"
+   },
+   {
+    "uuid": "06e387dae8db-7402a6aae250",
+    "domain": "coinmarketcap",
+    "stratum": "small"
+   },
+   {
+    "uuid": "afabd538bbfe-68205e5467ea",
+    "domain": "music_tracker",
+    "stratum": "small"
+   },
+   {
+    "uuid": "3e2b8f7655a2-dda29fade565",
+    "domain": "trains",
+    "stratum": "small"
+   },
+   {
+    "uuid": "6d05804bb8d7-258d267c42dc",
+    "domain": "european_football_1",
+    "stratum": "small"
+   },
+   {
+    "uuid": "06e387dae8db-118d68d95fd9",
+    "domain": "coinmarketcap",
+    "stratum": "small"
+   },
+   {
+    "uuid": "3e2b8f7655a2-7f9b18355145",
+    "domain": "trains",
+    "stratum": "small"
+   },
+   {
+    "uuid": "6d05804bb8d7-bda4f989350d",
+    "domain": "european_football_1",
+    "stratum": "small"
+   },
+   {
+    "uuid": "06e387dae8db-f6b3e8dd6211",
+    "domain": "coinmarketcap",
+    "stratum": "small"
+   },
+   {
+    "uuid": "6d05804bb8d7-da9e73c883ba",
+    "domain": "european_football_1",
+    "stratum": "small"
+   },
+   {
+    "uuid": "55b7e50368aa-25c02ea4243e",
+    "domain": "mondial_geo",
+    "stratum": "large"
+   },
+   {
+    "uuid": "fe971e7f850a-d605fd8e830c",
+    "domain": "soccer_2016",
+    "stratum": "large"
+   },
+   {
+    "uuid": "2ffd766bcf59-8dea942fbfdc",
+    "domain": "world_development_indicators",
+    "stratum": "large"
+   },
+   {
+    "uuid": "6e317bcd6839-c9789db585c5",
+    "domain": "books",
+    "stratum": "large"
+   },
+   {
+    "uuid": "308738b8195d-6d87f8ae1484",
+    "domain": "hockey",
+    "stratum": "large"
+   },
+   {
+    "uuid": "55b7e50368aa-2e3b050e9bdd",
+    "domain": "mondial_geo",
+    "stratum": "large"
+   },
+   {
+    "uuid": "fe971e7f850a-d4855aee8195",
+    "domain": "soccer_2016",
+    "stratum": "large"
+   },
+   {
+    "uuid": "6e317bcd6839-be720b24175b",
+    "domain": "books",
+    "stratum": "large"
+   },
+   {
+    "uuid": "2ffd766bcf59-61656618891c",
+    "domain": "world_development_indicators",
+    "stratum": "large"
+   },
+   {
+    "uuid": "308738b8195d-f48aed5743bc",
+    "domain": "hockey",
+    "stratum": "large"
+   },
+   {
+    "uuid": "55b7e50368aa-59c9db802219",
+    "domain": "mondial_geo",
+    "stratum": "large"
+   },
+   {
+    "uuid": "fe971e7f850a-43feb3867e22",
+    "domain": "soccer_2016",
+    "stratum": "large"
+   },
+   {
+    "uuid": "6e317bcd6839-9b83e2cdb745",
+    "domain": "books",
+    "stratum": "large"
+   },
+   {
+    "uuid": "2ffd766bcf59-e4e5a51eef89",
+    "domain": "world_development_indicators",
+    "stratum": "large"
+   },
+   {
+    "uuid": "308738b8195d-525f1142642e",
+    "domain": "hockey",
+    "stratum": "large"
+   },
+   {
+    "uuid": "fe971e7f850a-9ced509d8262",
+    "domain": "soccer_2016",
+    "stratum": "large"
+   },
+   {
+    "uuid": "adba6c0ec8a8-0e419ab86c13",
+    "domain": "university",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "34a533dfd727-e06efc3b02c2",
+    "domain": "disney",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "a823e527d383-05ded983cf5b",
+    "domain": "beer_factory",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "2b28654158b1-fc29d84a34e2",
+    "domain": "college_completion",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "5661cd917583-475188262afd",
+    "domain": "book_publishing_company",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "39a28b2592a2-e50934ab3afb",
+    "domain": "computer_student",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "486ea46224d1-bf3b0cdcdff9",
+    "domain": "world",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "3608e5ae1d0e-4806872cd1a7",
+    "domain": "image_and_language",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "d0d7be63ebc2-8ec8ff179b6b",
+    "domain": "ice_hockey_draft",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "1f58b1e965af-42328102d69c",
+    "domain": "cars",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "e71440999ce8-cbc545f8c0e7",
+    "domain": "law_episode",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "5caddc4c49de-8ca7ebf283a3",
+    "domain": "olympics",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "ee275d64dafc-bcde04422bd8",
+    "domain": "restaurant",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "10050cfaf017-32fe3953461a",
+    "domain": "bike_share_1",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "adba6c0ec8a8-93220328ba0e",
+    "domain": "university",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "34a533dfd727-82edcb4f200d",
+    "domain": "disney",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "2b28654158b1-1d78a8f6141a",
+    "domain": "college_completion",
+    "stratum": "medium"
+   },
+   {
+    "uuid": "a823e527d383-0df92e06f0d2",
+    "domain": "beer_factory",
+    "stratum": "medium"
+   }
+  ],
+  "capability_4_multiturn": [
+   {
+    "uuid": "5caddc4c49de-47103963e273",
+    "domain": "olympics",
+    "stratum": "no_policy/retriever"
+   },
+   {
+    "uuid": "308738b8195d-9a39dc0d2410",
+    "domain": "hockey",
+    "stratum": "no_policy/retriever"
+   },
+   {
+    "uuid": "486ea46224d1-de92544bfe21",
+    "domain": "world",
+    "stratum": "no_policy/retriever"
+   },
+   {
+    "uuid": "5caddc4c49de-17016c5ea9d9",
+    "domain": "olympics",
+    "stratum": "no_policy/retriever"
+   },
+   {
+    "uuid": "d14bbb0be92d-f0864c539d6a",
+    "domain": "professional_basketball",
+    "stratum": "global/answer"
+   },
+   {
+    "uuid": "fe971e7f850a-a50710459e3e",
+    "domain": "soccer_2016",
+    "stratum": "global/answer"
+   },
+   {
+    "uuid": "6e317bcd6839-678ae5e673c2",
+    "domain": "books",
+    "stratum": "global/answer"
+   },
+   {
+    "uuid": "e71440999ce8-b1c5602f6b5b",
+    "domain": "law_episode",
+    "stratum": "global/answer"
+   },
+   {
+    "uuid": "a823e527d383-f87394d74425",
+    "domain": "beer_factory",
+    "stratum": "global/answer"
+   },
+   {
+    "uuid": "840942187214-96afa336ba4b",
+    "domain": "authors",
+    "stratum": "global/answer"
+   },
+   {
+    "uuid": "3608e5ae1d0e-6218ab411fce",
+    "domain": "image_and_language",
+    "stratum": "global/abstain"
+   },
+   {
+    "uuid": "06e387dae8db-1a4a09c444e7",
+    "domain": "coinmarketcap",
+    "stratum": "global/abstain"
+   },
+   {
+    "uuid": "55b7e50368aa-50f438b54e99",
+    "domain": "mondial_geo",
+    "stratum": "global/abstain"
+   },
+   {
+    "uuid": "d80c9bf910f1-9429bbde3b29",
+    "domain": "address",
+    "stratum": "global/abstain"
+   },
+   {
+    "uuid": "1f58b1e965af-f563ce962fd3",
+    "domain": "cars",
+    "stratum": "global/abstain"
+   },
+   {
+    "uuid": "bc9218680ed5-dfff9aee5b65",
+    "domain": "student_loan",
+    "stratum": "global/abstain"
+   },
+   {
+    "uuid": "10050cfaf017-d303dd8d28d3",
+    "domain": "bike_share_1",
+    "stratum": "conditional/abstain"
+   },
+   {
+    "uuid": "912d5f84749d-48d7da7ce74b",
+    "domain": "genes",
+    "stratum": "conditional/abstain"
+   },
+   {
+    "uuid": "1b288c5c6dc9-3cfb9361e826",
+    "domain": "airline",
+    "stratum": "conditional/abstain"
+   },
+   {
+    "uuid": "adba6c0ec8a8-e37243e347be",
+    "domain": "university",
+    "stratum": "conditional/abstain"
+   },
+   {
+    "uuid": "08a8a30623c3-44bea0f057d1",
+    "domain": "app_store",
+    "stratum": "conditional/abstain"
+   },
+   {
+    "uuid": "ee275d64dafc-68cfa9a911c1",
+    "domain": "restaurant",
+    "stratum": "conditional/abstain"
+   },
+   {
+    "uuid": "5661cd917583-c7355d2cc0ae",
+    "domain": "book_publishing_company",
+    "stratum": "conditional/abstain"
+   },
+   {
+    "uuid": "308738b8195d-fd10e992b7cd",
+    "domain": "hockey",
+    "stratum": "conditional/abstain"
+   },
+   {
+    "uuid": "6d05804bb8d7-a200c5cd1e5e",
+    "domain": "european_football_1",
+    "stratum": "conditional/answer"
+   },
+   {
+    "uuid": "1960f609e439-702e412fe31c",
+    "domain": "codebase_comments",
+    "stratum": "conditional/answer"
+   },
+   {
+    "uuid": "39a28b2592a2-c2b6a8d442af",
+    "domain": "computer_student",
+    "stratum": "conditional/answer"
+   },
+   {
+    "uuid": "2ffd766bcf59-cc510edcf893",
+    "domain": "world_development_indicators",
+    "stratum": "conditional/answer"
+   },
+   {
+    "uuid": "34a533dfd727-311f5aa94c3b",
+    "domain": "disney",
+    "stratum": "conditional/answer"
+   },
+   {
+    "uuid": "3683085b75b9-177a015c1438",
+    "domain": "food_inspection",
+    "stratum": "conditional/answer"
+   },
+   {
+    "uuid": "6e317bcd6839-9fdcd7b2f606",
+    "domain": "books",
+    "stratum": "conditional/answer"
+   },
+   {
+    "uuid": "55b7e50368aa-acf0d5c75eb0",
+    "domain": "mondial_geo",
+    "stratum": "conditional/answer"
+   },
+   {
+    "uuid": "ee275d64dafc-296ff400db53",
+    "domain": "restaurant",
+    "stratum": "conditional/answer"
+   },
+   {
+    "uuid": "d80c9bf910f1-202270f8e130",
+    "domain": "address",
+    "stratum": "conditional/answer"
+   },
+   {
+    "uuid": "2b28654158b1-5f0a5d182597",
+    "domain": "college_completion",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "398991009da1-f7df278b8243",
+    "domain": "menu",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "afabd538bbfe-d703d998e015",
+    "domain": "music_tracker",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "d0d7be63ebc2-2025ebdab17b",
+    "domain": "ice_hockey_draft",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "fe971e7f850a-13fbf7621e44",
+    "domain": "soccer_2016",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "adba6c0ec8a8-c902a8eb0673",
+    "domain": "university",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "d14bbb0be92d-6f9f384e346e",
+    "domain": "professional_basketball",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "bc9218680ed5-f07f07612b76",
+    "domain": "student_loan",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "06e387dae8db-d71106735846",
+    "domain": "coinmarketcap",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "3608e5ae1d0e-a19033ba664f",
+    "domain": "image_and_language",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "a823e527d383-97a3366a3a77",
+    "domain": "beer_factory",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "5661cd917583-d811b7af7eb8",
+    "domain": "book_publishing_company",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "1b288c5c6dc9-1531201fa27d",
+    "domain": "airline",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "486ea46224d1-d10bbe3007bd",
+    "domain": "world",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "1f58b1e965af-887dca2e3008",
+    "domain": "cars",
+    "stratum": "no_policy/api"
+   },
+   {
+    "uuid": "e71440999ce8-7edf9a605eeb",
+    "domain": "law_episode",
+    "stratum": "no_policy/api"
+   }
+  ]
+ }
+}

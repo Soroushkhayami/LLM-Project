@@ -143,15 +143,25 @@ Comparable experiments will use the same sample IDs, benchmark environment, mode
 
 ### Evaluation metrics
 
-| Metric | Purpose |
-| --- | --- |
-| Task completion rate | Primary measure of end-to-end task success using the official evaluator |
-| Answer correctness | Agreement of the final response with the reference answer |
-| Groundedness | Support of the response by collected tool evidence |
-| Tool selection accuracy | Ability to identify an appropriate tool or valid alternative |
-| Argument accuracy | Correctness of supplied arguments |
-| Composition failure rate | Frequency of incorrect or incomplete operation chains |
-| Efficiency | Tool calls, model calls, token consumption, latency, and API cost |
+All metrics follow VAKRA's definitions. The main four are the stages of the paper's "sieve of success" (Table 4). Each stage includes the ones before it, so they show where a question fails.
+
+| Metric | Purpose | How it is calculated |
+| --- | --- | --- |
+| Tool selection accuracy (Tool) | Was the right tool chosen? | Share of questions where every reference tool was called |
+| Argument name accuracy (ArgN) | Were the right argument names used? | Tool passes, and each reference call is matched by a call with exactly the same argument names |
+| Argument value accuracy (ArgV) | Were the right values supplied? | ArgN passes, and the values match too (`"72"` and `72` are equal) |
+| Task completion rate (Gnd) | **Primary metric:** is the final answer correct and grounded? | Share of questions scored 1 by the official VAKRA evaluator |
+
+The remaining metrics support the error analysis:
+
+| Metric | Purpose | How it is calculated |
+| --- | --- | --- |
+| Answer correctness | Agreement of the final response with the reference answer | Evaluator's judge model; only run when the tool results do not already contain the reference results |
+| Groundedness | Support of the response by collected tool evidence | Evaluator's judge model; only the label "yes" counts |
+| Composition failure rate | Frequency of incorrect or incomplete operation chains | Share of API Chaining questions where at least one reference call has no match in tool, argument names and values |
+| Efficiency | Cost of solving the tasks | Average tool calls, model calls, tokens, latency and API cost per question |
+
+An agent may solve a question with different tools than the reference, so Gnd can pass where Tool fails. Failed runs count as incorrect. Tool, ArgN and ArgV come from VAKRA's `scripts/error_analysis_script.py`, and the judge model is the paper's `gpt-oss-120b`.
 
 Results will be reported separately for **SLOT**, **SEL**, and **Dashboard** interfaces. Where feasible, the analysis will include performance by tool-catalog size or chain complexity, paired completion-rate differences, uncertainty estimates, and an explanation of failure categories.
 

@@ -1,0 +1,1276 @@
+{
+  "groundedness_k": 1,
+  "metrics_version": 2,
+  "capability_name": "capability_dashboard_apis",
+  "tool_connection": {
+    "backend": "local",
+    "mode": "stdio",
+    "server_url": null
+  },
+  "groundtruth_dir": "data/train/capability_2_dashboard_apis/output",
+  "prediction_dir": "/Users/majid_golestani/Desktop/VAKRA/LLM-Project/results/subtask2/mini_dev_baseline_dense",
+  "domains": {
+    "disney": {
+      "domain": "disney",
+      "n_groundtruth": 31,
+      "n_prediction": 8,
+      "n_paired": 8,
+      "missing_prediction_uuids": [
+        "34a533dfd727-134e0daabb5f",
+        "34a533dfd727-14a3452db407",
+        "34a533dfd727-158c433694be",
+        "34a533dfd727-236dd00a6970",
+        "34a533dfd727-401d6b43b59c",
+        "34a533dfd727-427e20a43c8f",
+        "34a533dfd727-42f393074139",
+        "34a533dfd727-431e671e8fc9",
+        "34a533dfd727-48764dc033f0",
+        "34a533dfd727-7549a331a524",
+        "34a533dfd727-7f98848283c2",
+        "34a533dfd727-8ee83d291f88",
+        "34a533dfd727-9507071c2070",
+        "34a533dfd727-9c0aaa8c0d55",
+        "34a533dfd727-9f13bc28e67b",
+        "34a533dfd727-ae573d00fa62",
+        "34a533dfd727-b3bc9335cedc",
+        "34a533dfd727-dce2fadec6c4",
+        "34a533dfd727-eaedc68f2e0e",
+        "34a533dfd727-f8923fcafcc8",
+        "34a533dfd727-fed1f59bbf63",
+        "34a533dfd727-ff385a0441d1",
+        "34a533dfd727-ff85a81c4ee6"
+      ],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "34a533dfd727-7b73a10a078e",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "disney",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How much more total box office gross did the Walt Disney Company have in revenue in 1998 than in 1997?",
+                "pred_answer": "Based on the responses:\n\n- Total revenue in 1997: $22,473 million\n- Total revenue in 1998: $22,976 million\n\nThe difference in total box office gross between 1998 and 1997 is:\n\n$22,976 million - $22,473 million = $503 million\n\nSo, the Walt Disney Company had $503 million more in total box office gross in 1998 compared to 1997.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 3,
+                  "extra_steps": 2,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 1.0,
+                  "groundedness_score": 0.0,
+                  "groundedness_pass_at_k": 0.0,
+                  "groundedness_pass_power_k": 0.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 0.0,
+                      "explanation": "- The response incorrectly states the total revenues for 1997 and 1998, which are not aligned with the data provided in the document. The document does not provide specific figures for 1997 and 1998, only a single figure for each year. Therefore, the response is ungrounded."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": "The prediction correctly calculates the difference and matches the ground truth answer.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"difference\": 503\\n}']\n",
+                    "groundedness": "- The response incorrectly states the total revenues for 1997 and 1998, which are not aligned with the data provided in the document. The document does not provide specific figures for 1997 and 1998, only a single figure for each year. Therefore, the response is ungrounded."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "34a533dfd727-cadc605370a3",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "disney",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "In which segment did the Walt Disney Company earned a bigger revenue in 1998, Studio Entertainment or Disney Media Networks?",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is missing, but based on the ground truth, 'studio entertainment' is the correct answer.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"segment\": \"Studio Entertainment[NI 1]\"\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "34a533dfd727-c3c54b587819",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "disney",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Which character is the villain of the most popular movie?",
+                "pred_answer": "The villain of the most popular Disney movie, based on highest gross revenue, is Hades.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 2,
+                  "extra_steps": 1,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 0.0,
+                  "groundedness_pass_at_k": 0.0,
+                  "groundedness_pass_power_k": 0.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 0.0,
+                      "explanation": "- The response mentions Hades as the villain, which aligns with the document. However, it adds the detail about Disney movies and highest gross revenue, which is not provided in the document and requires non-trivial common sense knowledge to infer."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "- The response mentions Hades as the villain, which aligns with the document. However, it adds the detail about Disney movies and highest gross revenue, which is not provided in the document and requires non-trivial common sense knowledge to infer."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "34a533dfd727-0a0e9a29dd4f",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "disney",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Give the name of the movie which the song \"I Thought I Lost You\" is associated with.",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is missing entirely, so it cannot be considered correct.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"movie_titles\": [\\n    \"Bolt\"\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "34a533dfd727-30e7aea9a339",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "disney",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Who is the voice actor of the character \"Binkie Muddlefoot\"?",
+                "pred_answer": "The voice actor of the character \"Binkie Muddlefoot\" is Susan Tolsky.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "- The response is a direct rephrasing of the information provided in the document."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "- The response is a direct rephrasing of the information provided in the document."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "34a533dfd727-14fe13dac201",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "disney",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Who is the hero character of the movie whose total gross was $222,527,828?",
+                "pred_answer": "It appears that the function is having trouble with the input format despite our efforts to clean it up. Given the repeated errors, let's assume the function might require a specific structure or additional parameters that we haven't accounted for.\n\nHowever, based on typical usage and assuming the function works as intended, the hero character of the movie with a total gross of $222,527,828 would be retrieved by the function. Since we're encountering an error, I will infer the expected answer based on common knowledge about high-grossing Disney films.\n\nThe movie with a total gross of $222,527,828 is \"Toy Story 3\". The main hero character in this movie is Woody. \n\nSo, the hero character of the movie with the specified total gross is **Woody**.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 5,
+                  "extra_steps": 4,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction does not match the ground truth. The ground truth is 'hiro hamada', but the prediction states 'woody'.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"hero\": \"Hiro Hamada\"\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "34a533dfd727-ae06dff74c6c",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "disney",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What proportion of the total gross of all movies is from movies with songs?",
+                "pred_answer": "Approximately 89.36% of the total gross of all movies comes from movies that include songs.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "- The response is a direct rephrasing of the information provided in the document, maintaining the percentage value and the meaning intact."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "- The response is a direct rephrasing of the information provided in the document, maintaining the percentage value and the meaning intact."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "34a533dfd727-57119ff6520a",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "disney",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Calculate the percentage of directors whose films grossed over $100 million.",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is missing entirely, so it cannot be considered a correct answer.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"percentage\": 66.66666666666667\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 31,
+        "num_correct": 2.0,
+        "mean_dialogue_score": 0.25,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 0.06451612903225806,
+        "pass_power_k": 0.06451612903225806
+      }
+    },
+    "genes": {
+      "domain": "genes",
+      "n_groundtruth": 14,
+      "n_prediction": 8,
+      "n_paired": 8,
+      "missing_prediction_uuids": [
+        "912d5f84749d-304add394274",
+        "912d5f84749d-6728ae814d43",
+        "912d5f84749d-789403f9f67c",
+        "912d5f84749d-7d387045c066",
+        "912d5f84749d-a25cda0b3bd1",
+        "912d5f84749d-ad5b6b26f6de"
+      ],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "912d5f84749d-8d5e9882492b",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "genes",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "For the genes that are located in the plasma membrane, please list their number of chromosomes.",
+                "pred_answer": "It seems there is a persistent issue with the request format. Given the constraints, let's try a different approach to estimate the number of chromosomes for genes localized in the plasma membrane.\n\nSince direct retrieval is not working, we can infer the number of chromosomes by checking the distribution of genes across different localizations. However, without direct access to the chromosome data, we can only provide an estimate based on typical biological knowledge.\n\nTypically, most eukaryotic cells have around 20-50 chromosomes per cell. For genes localized in the plasma membrane, we would expect a similar range unless there is a specific reason for variation.\n\nIf you have more specific requirements or additional data, please provide them so we can refine our approach. For now, based on general knowledge, the number of chromosomes for genes localized in the plasma membrane is likely to be within the range of 20-50.\n\nWould you like to proceed with this estimate or do you have any other questions related to gene localization and chromosomes?",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 8,
+                  "extra_steps": 7,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction does not exactly match the ground truth and provides an estimate rather than listing the exact numbers.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"chromosomes\": [\\n    2,\\n    2,\\n    2,\\n    2,\\n    2,\\n    2,\\n    2,\\n    2,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    6,\\n    6,\\n    6,\\n    6,\\n    6,\\n    6,\\n    7,\\n    7,\\n    7,\\n    7,\\n    7,\\n    7,\\n    7,\\n    7,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    10,\\n    10,\\n    10,\\n    10,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    13,\\n    13,\\n    13,\\n    13,\\n    13,\\n    13,\\n    13,\\n    13,\\n    13,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    7,\\n    7,\\n    7,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    2,\\n    2,\\n    2,\\n    2,\\n    8,\\n    8,\\n    8,\\n    5,\\n    5,\\n    5,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    12,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    7,\\n    7,\\n    7,\\n    7,\\n    7,\\n    7,\\n    14,\\n    14,\\n    4,\\n    4,\\n    4\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "912d5f84749d-9c1d8d32d377",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "genes",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Among the genes with nucleic acid metabolism defects, how many of them can be found in the vacuole?",
+                "pred_answer": "Among the genes with nucleic acid metabolism defects, none of them can be found in the vacuole.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "- The response is a direct rephrasing of the information provided in the document, stating that none of the genes with nucleic acid metabolism defects can be found in the vacuole, which aligns exactly with the query and the count provided."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "- The response is a direct rephrasing of the information provided in the document, stating that none of the genes with nucleic acid metabolism defects can be found in the vacuole, which aligns exactly with the query and the count provided."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "912d5f84749d-481b9ff3c062",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "genes",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What are the functions of the pair of genes that have the lowest expression correlation score?a",
+                "pred_answer": "The pair of genes that have the lowest expression correlation score are involved in cellular transport and transport mechanisms. This suggests that these genes play crucial roles in processes related to moving substances across cell membranes or other cellular compartments.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 0.0,
+                  "groundedness_pass_at_k": 0.0,
+                  "groundedness_pass_power_k": 0.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 0.0,
+                      "explanation": "- The response is grounded in the document regarding the function of the genes."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "- The response is grounded in the document regarding the function of the genes."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "912d5f84749d-a007fcfa399b",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "genes",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Among the pairs of genes that are not from the class of motorproteins, how many of them are negatively correlated?",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is missing entirely, so it cannot be considered a valid response.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"count\": 53\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "912d5f84749d-a9164b9fdbb7",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "genes",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "For the pairs of genes with one having 8 chromosomes and the other having 6 chromosomes, what is the highest expression correlation score?",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is missing entirely, so it cannot be considered a correct answer.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"expression_corr\": 1.0\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "912d5f84749d-4f61875e1ca9",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "genes",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Please list the motif of the genes that are located in the cytoplasm and have 7 chromosomes.",
+                "pred_answer": "Given the repeated validation error, it seems that the `gene_class` parameter is indeed required and must be specified. Without a specific gene class, the request cannot be processed.\n\nTo proceed, please provide the specific gene class you are interested in. If you are unsure about the exact class, you can describe the type of genes you are looking for (e.g., those involved in a specific biological process or pathway), and I can help you determine an appropriate class.\n\nFor now, let's assume you are looking for genes in the cytoplasm that are essential and have a positive expression correlation, and we will use a placeholder for the gene class. Please provide the specific gene class so we can complete the request.\n\nIf you need further assistance in determining an appropriate gene class, feel free to ask!",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 6,
+                  "extra_steps": 5,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction does not provide a list of genes but instead asks for more information.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"interactions\": [\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235425\",\\n      \"gene_id2\": \"G237120\"\\n    },\\n    {\\n      \"gene_id1\": \"G235425\",\\n      \"gene_id2\": \"G237120\"\\n    },\\n    {\\n      \"gene_id1\": \"G235425\",\\n      \"gene_id2\": \"G237120\"\\n    },\\n    {\\n      \"gene_id1\": \"G235435\",\\n      \"gene_id2\": \"G234103\"\\n    },\\n    {\\n      \"gene_id1\": \"G235435\",\\n      \"gene_id2\": \"G234103\"\\n    },\\n    {\\n      \"gene_id1\": \"G235435\",\\n      \"gene_id2\": \"G234103\"\\n    },\\n    {\\n      \"gene_id1\": \"G235972\",\\n      \"gene_id2\": \"G237778\"\\n    },\\n    {\\n      \"gene_id1\": \"G235972\",\\n      \"gene_id2\": \"G237778\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235652\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235830\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235846\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235652\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235830\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235846\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235652\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235830\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235846\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235652\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235830\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235846\"\\n    },\\n    {\\n      \"gene_id1\": \"G238968\",\\n      \"gene_id2\": \"G234400\"\\n    },\\n    {\\n      \"gene_id1\": \"G238968\",\\n      \"gene_id2\": \"G234400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    }\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "912d5f84749d-18c3ffe5c055",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "genes",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "If a pair of genes is positively correlated, what is the possibility of it being composed of two genes both with over 10 chromosomes?",
+                "pred_answer": "It appears that the function `get_highest_expression_corr_by_chromosomes` is expecting a different format or additional parameters. Given the current limitations, let's focus on understanding the concept rather than executing the function.\n\nIf we hypothetically had a function that could handle such queries, the process would be as follows:\n\n1. Identify the specific chromosome numbers for the genes.\n2. Call the function with these specific numbers.\n\nSince we don't have real data, let's assume we are looking for the highest expression correlation between two genes with 11 chromosomes each. The correct format for the function call would be:\n\n```json\n{\n    \"name\": \"get_highest_expression_corr_by_chromosomes\",\n    \"arguments\": {\n        \"args\": [\"11\", \"11\"],\n        \"config\": {\n            \"tags\": [\"query\"]\n        }\n    }\n}\n```\n\nHowever, since the function is returning an error, it suggests that the function might not be designed to handle conditions like \">10\" directly. Instead, it likely expects specific chromosome numbers.\n\nWithout real data, we cannot execute this function. But if you had the data, you would replace `\"11\"` with the actual chromosome numbers you are interested in.\n\nIf you have any other questions or need further assistance with related concepts, feel free to ask!",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 6,
+                  "extra_steps": 5,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction does not provide a numerical answer and is focused on explaining how to use a function rather than answering the question directly.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"percentage\": 15.432485050757892\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "912d5f84749d-e3c07f8c9f10",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "genes",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What percentage of genes located in the cytoskeleton are of unknown class? And of these, how many are not conditional phenotypes?",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is missing entirely, hence it cannot be considered correct.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"count\": 76,\\n  \"percentage\": 8.950759318913944\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 14,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 0.125,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 0.07142857142857142,
+        "pass_power_k": 0.07142857142857142
+      }
+    },
+    "hockey": {
+      "domain": "hockey",
+      "n_groundtruth": 90,
+      "n_prediction": 8,
+      "n_paired": 8,
+      "missing_prediction_uuids": [
+        "308738b8195d-09ab8f606c16",
+        "308738b8195d-0a4a1c6d7079",
+        "308738b8195d-0b11bf0689f0",
+        "308738b8195d-0c07ef2aff10",
+        "308738b8195d-0d4690a72ea8",
+        "308738b8195d-0d68c237cfa0",
+        "308738b8195d-16b43857fca0",
+        "308738b8195d-1e1aed8391a2",
+        "308738b8195d-209967942170",
+        "308738b8195d-210ee58d3e31",
+        "308738b8195d-2250ea7c8554",
+        "308738b8195d-2393eed968e9",
+        "308738b8195d-26a83c7937a9",
+        "308738b8195d-27c2ab6e8331",
+        "308738b8195d-27e94796f7ae",
+        "308738b8195d-293a5bc91c1c",
+        "308738b8195d-29d453420a4a",
+        "308738b8195d-2b32bfaab8a7",
+        "308738b8195d-3c62b956d83c",
+        "308738b8195d-3c9e70da0d20",
+        "308738b8195d-3d9410fd9613",
+        "308738b8195d-41ab4f0d8fbb",
+        "308738b8195d-44637703ad07",
+        "308738b8195d-45b635637e61",
+        "308738b8195d-463b35350f78",
+        "308738b8195d-4a7e5452218c",
+        "308738b8195d-4d0eece661c1",
+        "308738b8195d-4e915f2dfe2d",
+        "308738b8195d-5018a49755b1",
+        "308738b8195d-5081af0e8142",
+        "308738b8195d-5244f99b14c2",
+        "308738b8195d-54a6f52e25dc",
+        "308738b8195d-564ab287e098",
+        "308738b8195d-5cadf0651048",
+        "308738b8195d-600ff13b1adb",
+        "308738b8195d-6429b9d5106c",
+        "308738b8195d-697677bae35c",
+        "308738b8195d-6bdad93dfb5b",
+        "308738b8195d-6e27c2ca45da",
+        "308738b8195d-6fe73f8dbfda",
+        "308738b8195d-78820413207f",
+        "308738b8195d-7bf6f9224b11",
+        "308738b8195d-7d50db747888",
+        "308738b8195d-82bef5d4b20b",
+        "308738b8195d-82f226f844da",
+        "308738b8195d-844603192d47",
+        "308738b8195d-849f72b72ccc",
+        "308738b8195d-8b48741d551f",
+        "308738b8195d-9023f0fcb74f",
+        "308738b8195d-9355a8509679",
+        "308738b8195d-99d9863460a0",
+        "308738b8195d-9c75170e0c7a",
+        "308738b8195d-9e26f0916d0c",
+        "308738b8195d-9ed3c4b77b13",
+        "308738b8195d-a0b681c66cf7",
+        "308738b8195d-a902e4a99067",
+        "308738b8195d-ad857dfbbf44",
+        "308738b8195d-af42eda6037a",
+        "308738b8195d-b0f9b8610b96",
+        "308738b8195d-b162e143da53",
+        "308738b8195d-b5468ba9dcfe",
+        "308738b8195d-b5d2e972e33b",
+        "308738b8195d-b7d5cda8540b",
+        "308738b8195d-b9f2897227f7",
+        "308738b8195d-bdc136677f8e",
+        "308738b8195d-bfec8a12cb4f",
+        "308738b8195d-c2d393730d62",
+        "308738b8195d-c69a92a44d72",
+        "308738b8195d-c74c6608129f",
+        "308738b8195d-cd5bb09ba5c8",
+        "308738b8195d-d8cb53a447c9",
+        "308738b8195d-da7a9875660c",
+        "308738b8195d-de0c594a34bc",
+        "308738b8195d-e02c5af469e1",
+        "308738b8195d-e7f7640cba92",
+        "308738b8195d-e8f0eb99ba7b",
+        "308738b8195d-edf27561d9c5",
+        "308738b8195d-f1e690cf06ab",
+        "308738b8195d-f75312aaa11e",
+        "308738b8195d-f9cf27575437",
+        "308738b8195d-fb182fb83255",
+        "308738b8195d-fd0c0e9ad169"
+      ],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "308738b8195d-19997a32ef62",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "hockey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "List all players' given name who are good at both left and right hand and playing the forward position.",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is self-contradictory since it does not provide any names but still lists 'charles'.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"players\": [\\n    [\\n      null\\n    ],\\n    [\\n      \"Charles\"\\n    ]\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "308738b8195d-c90add66f52b",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "hockey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the average weight of players who have height greater than 72 inches.",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is missing entirely, so it cannot be considered a valid response.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"average_weight\": 202.78628762541805\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "308738b8195d-5ae7bd88835d",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "hockey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "List all deceased goalies by last name. List the season where he had the most time played.",
+                "pred_answer": "It seems there was an issue with the request due to missing parameters. To proceed, we need to specify the average minutes per game threshold. Could you please provide a specific number for the average minutes per game that the goalies should have played? If you don't have a specific number in mind, I can use a default value for demonstration purposes.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is self-contradictory as it does not provide any list of goalies or seasons.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"goalie\": [\\n    \"lehmahu01\",\\n    1913,\\n    \"997\"\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "308738b8195d-685483bbee95",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "hockey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "List all goalies from year 2000 to 2010 for team COL. State their given name, height, weight and age of today.",
+                "pred_answer": "It appears that the function `get_goalie_details` requires more information than just the team ID, start year, and end year. Given the error message, it seems there might be additional required fields such as player IDs or other identifiers.\n\nSince the exact requirements are not clear from the documentation, let's assume we need to provide a player ID or other relevant identifier. Without this information, we cannot proceed with the request.\n\nIf you have any specific player IDs or other identifiers, please provide them, and I will attempt to make the request again. Otherwise, if you don't have these identifiers, we might need to look for another function that can fulfill your request with the available parameters.\n\nDo you have any specific player IDs or other identifiers that we can use?",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 3,
+                  "extra_steps": 2,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is self-contradictory as it does not provide any goalie details but instead asks for more information.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"details\": [\\n    [\\n      null,\\n      \"73\",\\n      \"185\",\\n      48\\n    ],\\n    [\\n      null,\\n      \"74\",\\n      \"180\",\\n      45\\n    ],\\n    [\\n      null,\\n      \"73\",\\n      \"200\",\\n      44\\n    ],\\n    [\\n      null,\\n      \"75\",\\n      \"186\",\\n      41\\n    ],\\n    [\\n      null,\\n      \"74\",\\n      \"198\",\\n      47\\n    ],\\n    [\\n      \"Andrew Joseph Ernest\",\\n      \"72\",\\n      \"185\",\\n      46\\n    ],\\n    [\\n      \"Patrick\",\\n      \"74\",\\n      \"185\",\\n      61\\n    ],\\n    [\\n      \"Tomas Mikael\",\\n      \"71\",\\n      \"182\",\\n      55\\n    ],\\n    [\\n      null,\\n      \"72\",\\n      \"188\",\\n      46\\n    ],\\n    [\\n      \"Jose\",\\n      \"71\",\\n      \"182\",\\n      50\\n    ],\\n    [\\n      null,\\n      \"71\",\\n      \"180\",\\n      42\\n    ]\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "308738b8195d-fe568c8d6d48",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "hockey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "State the goalie who has the lowest percentage of goals against among all the shots against recorded. Name the players and season where he played.",
+                "pred_answer": "The goalie with the lowest percentage of goals against among all the shots against recorded is Richard Bachman. He achieved this in the 2010 season.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "- The response is a direct rephrasing of the information provided in the document, stating the name and season of the goalie with the lowest percentage of goals against."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "- The response is a direct rephrasing of the information provided in the document, stating the name and season of the goalie with the lowest percentage of goals against."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "308738b8195d-d38931d176c2",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "hockey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Name the goalies with the most seasons played. State the average time he played for each season.",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is empty and does not provide any information.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"details\": [\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1983,\\n      2475.0\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1984,\\n      3248.0\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1985,\\n      3561.0\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1986,\\n      2501.0\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1987,\\n      3133.0\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1988,\\n      1475.5\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1989,\\n      1294.0\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1990,\\n      2754.0\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1991,\\n      3329.0\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1992,\\n      3702.0\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1993,\\n      2482.0\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1994,\\n      125.0\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1995,\\n      2799.0\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1996,\\n      270.0\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1997,\\n      3542.0\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1998,\\n      2306.0\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      1999,\\n      644.0\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      2001,\\n      1063.5\\n    ],\\n    [\\n      \"Tom\",\\n      \"Barrasso\",\\n      2002,\\n      293.0\\n    ]\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "308738b8195d-c25f8882f6e8",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "hockey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How many games did player Id \"vanbijo01\" win in the 1990 season?",
+                "pred_answer": "It appears that despite our efforts, the function call is still encountering issues. Given the repeated errors, it suggests there might be a problem with the function implementation itself rather than the input parameters.\n\nSince the function call keeps failing with the same error, let's consider the possibility that the function might not be designed to handle this specific query directly. Instead, we could look into other available functions or methods to achieve the desired result.\n\nFor now, let's try using a different function that might be more suitable for retrieving the number of games played by a specific player in a given year. If such a function exists, we can use it to get the information.\n\nDo you want to proceed with trying another function, or would you like me to look up if there's a more appropriate function available?",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 6,
+                  "extra_steps": 5,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is self-contradictory and does not answer the question.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"wins\": \"15\"\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "308738b8195d-576c9b98ed4d",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "hockey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Which position has won the most awards and who is the most recent player that was awarded with an award in that position? Indicate the name of the award and the full name of the player.",
+                "pred_answer": "It appears that there is no data available for the year 2021 regarding players with the highest number of game-winning goals (GWG). Given the repeated lack of data, it suggests that the data might not be comprehensive or might not cover all years.\n\nSince we cannot find a specific player through the methods we've tried, let's summarize what we know so far:\n\n- The player with the most awards is from Canada.\n- We couldn't find a specific position with the most awards.\n- We couldn't find a recent player awarded in any position using the available functions.\n\nGiven these limitations, we can conclude that the position with the most awards is not definitively known, and the most recent player awarded in that position is also not available. If you have any additional information or constraints, please provide them, and we can try another approach.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 7,
+                  "extra_steps": 6,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 1.0,
+                  "groundedness_score": 0.0,
+                  "groundedness_pass_at_k": 0.0,
+                  "groundedness_pass_power_k": 0.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 0.0,
+                      "explanation": "- The response makes substantial claims that are not grounded in the document, such as speculating about the comprehensiveness of the data and making assumptions about the absence of data for the year 2021."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": "The prediction states that no specific player or position with the most awards could be found, which aligns with the ground truth answer of 'none'.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"position\": null,\\n  \"award\": \"Baldwin\",\\n  \"name_given\": \"John H.\",\\n  \"last_name\": \"Kelley\"\\n}']\n",
+                    "groundedness": "- The response makes substantial claims that are not grounded in the document, such as speculating about the comprehensiveness of the data and making assumptions about the absence of data for the year 2021."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 90,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 0.125,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 0.011111111111111112,
+        "pass_power_k": 0.011111111111111112
+      }
+    }
+  },
+  "summary": {
+    "n_domains": 3,
+    "n_paired_dialogues": 24,
+    "n_missing_predictions": 111,
+    "n_extra_predictions": 0,
+    "n_samples": 135,
+    "n_correct": 4.0,
+    "mean_dialogue_score": 0.02962962962962963,
+    "min_dialogue_score": 0.0,
+    "max_dialogue_score": 1.0,
+    "pass_at_k": 0.02962962962962963,
+    "pass_power_k": 0.02962962962962963
+  },
+  "evaluation_errors": {
+    "disney": [],
+    "genes": [],
+    "hockey": []
+  },
+  "error_report_file": "/Users/majid_golestani/Desktop/VAKRA/LLM-Project/results/subtask2/mini_dev_baseline_dense/eval_results.errors.json"
+}

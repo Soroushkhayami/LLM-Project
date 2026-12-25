@@ -1,0 +1,15 @@
+{
+  "variant": "hybrid_rrf_compact",
+  "model": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+  "provider": "openai",
+  "top_k": 20,
+  "use_hybrid_rrf": true,
+  "use_compaction": true,
+  "max_obs_chars": 2400,
+  "max_obs_items": 12,
+  "domains": [
+    "disney",
+    "genes",
+    "hockey"
+  ]
+}

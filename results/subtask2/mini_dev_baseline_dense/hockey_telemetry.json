@@ -1,0 +1,186 @@
+[
+  {
+    "uuid": "308738b8195d-19997a32ef62",
+    "domain": "hockey",
+    "status": "error",
+    "error": "GraphRecursionError: Recursion limit of 17 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT",
+    "duration_s": 25.0,
+    "n_all_tools": 206,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 0,
+    "token_usage": {
+      "llm_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "308738b8195d-c90add66f52b",
+    "domain": "hockey",
+    "status": "error",
+    "error": "ValidationError: 1 validation error for AIMessage\ntool_calls.0.args\n  Input should be a valid dictionary [type=dict_type, input_value=[72], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/dict_type",
+    "duration_s": 4.864,
+    "n_all_tools": 206,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 0,
+    "token_usage": {
+      "llm_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "308738b8195d-5ae7bd88835d",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.707,
+    "n_all_tools": 206,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 18837,
+      "completion_tokens": 98,
+      "total_tokens": 18935
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "308738b8195d-685483bbee95",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 11.325,
+    "n_all_tools": 206,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 3,
+    "token_usage": {
+      "llm_calls": 4,
+      "prompt_tokens": 38546,
+      "completion_tokens": 478,
+      "total_tokens": 39024
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "308738b8195d-fe568c8d6d48",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 1.777,
+    "n_all_tools": 206,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 19023,
+      "completion_tokens": 53,
+      "total_tokens": 19076
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "308738b8195d-d38931d176c2",
+    "domain": "hockey",
+    "status": "error",
+    "error": "ValidationError: 1 validation error for AIMessage\ntool_calls.0.args\n  Input should be a valid dictionary [type=dict_type, input_value=['GOALIE1'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/dict_type",
+    "duration_s": 36.324,
+    "n_all_tools": 206,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 0,
+    "token_usage": {
+      "llm_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "308738b8195d-c25f8882f6e8",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 22.685,
+    "n_all_tools": 206,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 6,
+    "token_usage": {
+      "llm_calls": 7,
+      "prompt_tokens": 67794,
+      "completion_tokens": 800,
+      "total_tokens": 68594
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "308738b8195d-576c9b98ed4d",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 32.0,
+    "n_all_tools": 206,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 7,
+    "token_usage": {
+      "llm_calls": 8,
+      "prompt_tokens": 79557,
+      "completion_tokens": 1226,
+      "total_tokens": 80783
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

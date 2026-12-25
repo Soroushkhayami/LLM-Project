@@ -1,0 +1,186 @@
+[
+  {
+    "uuid": "912d5f84749d-8d5e9882492b",
+    "domain": "genes",
+    "status": "success",
+    "error": "",
+    "duration_s": 24.252,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 8,
+    "token_usage": {
+      "llm_calls": 8,
+      "prompt_tokens": 78374,
+      "completion_tokens": 1025,
+      "total_tokens": 79399
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "912d5f84749d-9c1d8d32d377",
+    "domain": "genes",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.215,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 18765,
+      "completion_tokens": 74,
+      "total_tokens": 18839
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "912d5f84749d-481b9ff3c062",
+    "domain": "genes",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.001,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 18760,
+      "completion_tokens": 63,
+      "total_tokens": 18823
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "912d5f84749d-a007fcfa399b",
+    "domain": "genes",
+    "status": "error",
+    "error": "ValidationError: 1 validation error for AIMessage\ntool_calls.0.args\n  Input should be a valid dictionary [type=dict_type, input_value=['motorprotein'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/dict_type",
+    "duration_s": 0.851,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 0,
+    "token_usage": {
+      "llm_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "912d5f84749d-a9164b9fdbb7",
+    "domain": "genes",
+    "status": "error",
+    "error": "GraphRecursionError: Recursion limit of 17 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT",
+    "duration_s": 25.509,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 0,
+    "token_usage": {
+      "llm_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "912d5f84749d-4f61875e1ca9",
+    "domain": "genes",
+    "status": "success",
+    "error": "",
+    "duration_s": 28.915,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 6,
+    "token_usage": {
+      "llm_calls": 7,
+      "prompt_tokens": 68911,
+      "completion_tokens": 1113,
+      "total_tokens": 70024
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "912d5f84749d-18c3ffe5c055",
+    "domain": "genes",
+    "status": "success",
+    "error": "",
+    "duration_s": 33.539,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 6,
+    "token_usage": {
+      "llm_calls": 7,
+      "prompt_tokens": 69014,
+      "completion_tokens": 1319,
+      "total_tokens": 70333
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "912d5f84749d-e3c07f8c9f10",
+    "domain": "genes",
+    "status": "error",
+    "error": "ValidationError: 1 validation error for AIMessage\ntool_calls.0.args\n  Input should be a valid dictionary [type=dict_type, input_value=[{'localization': 'cytosk...': {'tags': ['query']}}], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/dict_type",
+    "duration_s": 18.976,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 0,
+    "token_usage": {
+      "llm_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

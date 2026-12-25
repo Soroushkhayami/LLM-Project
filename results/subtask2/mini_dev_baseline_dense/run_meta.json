@@ -1,0 +1,15 @@
+{
+  "variant": "baseline_dense",
+  "model": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+  "provider": "openai",
+  "top_k": 20,
+  "use_hybrid_rrf": false,
+  "use_compaction": false,
+  "max_obs_chars": 2400,
+  "max_obs_items": 12,
+  "domains": [
+    "disney",
+    "genes",
+    "hockey"
+  ]
+}

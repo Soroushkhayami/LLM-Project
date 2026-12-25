@@ -1,0 +1,243 @@
+[
+  {
+    "uuid": "308738b8195d-19997a32ef62",
+    "domain": "hockey",
+    "status": "error",
+    "error": "GraphRecursionError: Recursion limit of 17 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT",
+    "duration_s": 24.999843915982638,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "List all players' given name who are good at both left and right hand and playing the forward position.",
+        "answer": "",
+        "sequence": {
+          "tool_call": []
+        }
+      }
+    ]
+  },
+  {
+    "uuid": "308738b8195d-c90add66f52b",
+    "domain": "hockey",
+    "status": "error",
+    "error": "ValidationError: 1 validation error for AIMessage\ntool_calls.0.args\n  Input should be a valid dictionary [type=dict_type, input_value=[72], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/dict_type",
+    "duration_s": 4.864485208992846,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "What is the average weight of players who have height greater than 72 inches.",
+        "answer": "",
+        "sequence": {
+          "tool_call": []
+        }
+      }
+    ]
+  },
+  {
+    "uuid": "308738b8195d-5ae7bd88835d",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.7066724579781294,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "List all deceased goalies by last name. List the season where he had the most time played.",
+        "answer": "It seems there was an issue with the request due to missing parameters. To proceed, we need to specify the average minutes per game threshold. Could you please provide a specific number for the average minutes per game that the goalies should have played? If you don't have a specific number in mind, I can use a default value for demonstration purposes.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_goalies_with_average_minutes_per_game_who_have_died",
+              "arguments": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "uuid": "308738b8195d-685483bbee95",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 11.325374124979135,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "List all goalies from year 2000 to 2010 for team COL. State their given name, height, weight and age of today.",
+        "answer": "It appears that the function `get_goalie_details` requires more information than just the team ID, start year, and end year. Given the error message, it seems there might be additional required fields such as player IDs or other identifiers.\n\nSince the exact requirements are not clear from the documentation, let's assume we need to provide a player ID or other relevant identifier. Without this information, we cannot proceed with the request.\n\nIf you have any specific player IDs or other identifiers, please provide them, and I will attempt to make the request again. Otherwise, if you don't have these identifiers, we might need to look for another function that can fulfill your request with the available parameters.\n\nDo you have any specific player IDs or other identifiers that we can use?",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_goalie_details",
+              "arguments": {}
+            },
+            {
+              "name": "get_goalie_details",
+              "arguments": {}
+            },
+            {
+              "name": "get_goalie_details",
+              "arguments": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "uuid": "308738b8195d-fe568c8d6d48",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 1.7772161250177305,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "State the goalie who has the lowest percentage of goals against among all the shots against recorded. Name the players and season where he played.",
+        "answer": "The goalie with the lowest percentage of goals against among all the shots against recorded is Richard Bachman. He achieved this in the 2010 season.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_best_save_percentage_goalie",
+              "arguments": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "uuid": "308738b8195d-d38931d176c2",
+    "domain": "hockey",
+    "status": "error",
+    "error": "ValidationError: 1 validation error for AIMessage\ntool_calls.0.args\n  Input should be a valid dictionary [type=dict_type, input_value=['GOALIE1'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/dict_type",
+    "duration_s": 36.32372620800743,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "Name the goalies with the most seasons played. State the average time he played for each season.",
+        "answer": "",
+        "sequence": {
+          "tool_call": []
+        }
+      }
+    ]
+  },
+  {
+    "uuid": "308738b8195d-c25f8882f6e8",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 22.68450400000438,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "How many games did player Id \"vanbijo01\" win in the 1990 season?",
+        "answer": "It appears that despite our efforts, the function call is still encountering issues. Given the repeated errors, it suggests there might be a problem with the function implementation itself rather than the input parameters.\n\nSince the function call keeps failing with the same error, let's consider the possibility that the function might not be designed to handle this specific query directly. Instead, we could look into other available functions or methods to achieve the desired result.\n\nFor now, let's try using a different function that might be more suitable for retrieving the number of games played by a specific player in a given year. If such a function exists, we can use it to get the information.\n\nDo you want to proceed with trying another function, or would you like me to look up if there's a more appropriate function available?",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_goalie_games_played",
+              "arguments": {
+                "player_id": "vanbijo01",
+                "year": 1990
+              }
+            },
+            {
+              "name": "get_goalie_games_played",
+              "arguments": {
+                "player_id": "vanbijo01",
+                "year": 1990
+              }
+            },
+            {
+              "name": "get_goalie_games_played",
+              "arguments": {
+                "player_id": "vanbijo01",
+                "year": 1990
+              }
+            },
+            {
+              "name": "get_goalie_games_played",
+              "arguments": {
+                "player_id": "vanbijo01",
+                "year": 1990
+              }
+            },
+            {
+              "name": "get_goalie_games_played",
+              "arguments": {
+                "player_id": "vanbijo01",
+                "year": 1990
+              }
+            },
+            {
+              "name": "get_goalie_games_played",
+              "arguments": {
+                "player_id": "vanbijo01",
+                "year": 1990
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "uuid": "308738b8195d-576c9b98ed4d",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 31.999527042004047,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "Which position has won the most awards and who is the most recent player that was awarded with an award in that position? Indicate the name of the award and the full name of the player.",
+        "answer": "It appears that there is no data available for the year 2021 regarding players with the highest number of game-winning goals (GWG). Given the repeated lack of data, it suggests that the data might not be comprehensive or might not cover all years.\n\nSince we cannot find a specific player through the methods we've tried, let's summarize what we know so far:\n\n- The player with the most awards is from Canada.\n- We couldn't find a specific position with the most awards.\n- We couldn't find a recent player awarded in any position using the available functions.\n\nGiven these limitations, we can conclude that the position with the most awards is not definitively known, and the most recent player awarded in that position is also not available. If you have any additional information or constraints, please provide them, and we can try another approach.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_positions_by_country_award",
+              "arguments": {}
+            },
+            {
+              "name": "get_birth_country_most_awards",
+              "arguments": {}
+            },
+            {
+              "name": "get_positions_by_country_award",
+              "arguments": {
+                "birth_country": "Canada"
+              }
+            },
+            {
+              "name": "get_top_player_by_plus_minus",
+              "arguments": {
+                "year": 2023
+              }
+            },
+            {
+              "name": "get_top_player_by_gwg",
+              "arguments": {
+                "year": 2023
+              }
+            },
+            {
+              "name": "get_top_player_by_plus_minus",
+              "arguments": {
+                "year": 2022
+              }
+            },
+            {
+              "name": "get_top_player_by_gwg",
+              "arguments": {
+                "year": 2021
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

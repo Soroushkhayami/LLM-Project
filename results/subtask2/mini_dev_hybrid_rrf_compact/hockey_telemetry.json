@@ -1,0 +1,186 @@
+[
+  {
+    "uuid": "308738b8195d-19997a32ef62",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 16.81,
+    "n_all_tools": 206,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 4,
+    "token_usage": {
+      "llm_calls": 5,
+      "prompt_tokens": 47366,
+      "completion_tokens": 570,
+      "total_tokens": 47936
+    },
+    "compaction": {
+      "calls": 4,
+      "compacted_calls": 0,
+      "raw_chars": 208,
+      "compacted_chars": 208,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "308738b8195d-c90add66f52b",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 22.681,
+    "n_all_tools": 206,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 6,
+    "token_usage": {
+      "llm_calls": 7,
+      "prompt_tokens": 67441,
+      "completion_tokens": 822,
+      "total_tokens": 68263
+    },
+    "compaction": {
+      "calls": 6,
+      "compacted_calls": 0,
+      "raw_chars": 354,
+      "compacted_chars": 354,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "308738b8195d-5ae7bd88835d",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 5.872,
+    "n_all_tools": 206,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 19059,
+      "completion_tokens": 92,
+      "total_tokens": 19151
+    },
+    "compaction": {
+      "calls": 1,
+      "compacted_calls": 0,
+      "raw_chars": 58,
+      "compacted_chars": 58,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "308738b8195d-685483bbee95",
+    "domain": "hockey",
+    "status": "error",
+    "error": "ValidationError: 1 validation error for AIMessage\ntool_calls.0.args\n  Input should be a valid dictionary [type=dict_type, input_value=['COL', 2000, 2010], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/dict_type",
+    "duration_s": 4.14,
+    "n_all_tools": 206,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 0,
+    "token_usage": {
+      "llm_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "308738b8195d-fe568c8d6d48",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 5.178,
+    "n_all_tools": 206,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 19019,
+      "completion_tokens": 54,
+      "total_tokens": 19073
+    },
+    "compaction": {
+      "calls": 1,
+      "compacted_calls": 0,
+      "raw_chars": 61,
+      "compacted_chars": 61,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "308738b8195d-d38931d176c2",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 16.118,
+    "n_all_tools": 206,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 19653,
+      "completion_tokens": 571,
+      "total_tokens": 20224
+    },
+    "compaction": {
+      "calls": 1,
+      "compacted_calls": 0,
+      "raw_chars": 1328,
+      "compacted_chars": 1328,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "308738b8195d-c25f8882f6e8",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 5.286,
+    "n_all_tools": 206,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 19048,
+      "completion_tokens": 61,
+      "total_tokens": 19109
+    },
+    "compaction": {
+      "calls": 1,
+      "compacted_calls": 0,
+      "raw_chars": 18,
+      "compacted_chars": 18,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "308738b8195d-576c9b98ed4d",
+    "domain": "hockey",
+    "status": "error",
+    "error": "GraphRecursionError: Recursion limit of 17 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT",
+    "duration_s": 32.66,
+    "n_all_tools": 206,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 0,
+    "token_usage": {
+      "llm_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

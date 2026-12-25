@@ -1,0 +1,867 @@
+{
+  "groundedness_k": 1,
+  "metrics_version": 2,
+  "capability_name": "capability_dashboard_apis",
+  "tool_connection": {
+    "backend": "local",
+    "mode": "stdio",
+    "server_url": null
+  },
+  "groundtruth_dir": "data/train/capability_2_dashboard_apis/output",
+  "prediction_dir": "output/subtask2_baseline_raw",
+  "domains": {
+    "disney": {
+      "domain": "disney",
+      "n_groundtruth": 31,
+      "n_prediction": 5,
+      "n_paired": 5,
+      "missing_prediction_uuids": [
+        "34a533dfd727-134e0daabb5f",
+        "34a533dfd727-14a3452db407",
+        "34a533dfd727-14fe13dac201",
+        "34a533dfd727-158c433694be",
+        "34a533dfd727-236dd00a6970",
+        "34a533dfd727-401d6b43b59c",
+        "34a533dfd727-427e20a43c8f",
+        "34a533dfd727-42f393074139",
+        "34a533dfd727-431e671e8fc9",
+        "34a533dfd727-48764dc033f0",
+        "34a533dfd727-57119ff6520a",
+        "34a533dfd727-7549a331a524",
+        "34a533dfd727-7f98848283c2",
+        "34a533dfd727-8ee83d291f88",
+        "34a533dfd727-9507071c2070",
+        "34a533dfd727-9c0aaa8c0d55",
+        "34a533dfd727-9f13bc28e67b",
+        "34a533dfd727-ae06dff74c6c",
+        "34a533dfd727-ae573d00fa62",
+        "34a533dfd727-b3bc9335cedc",
+        "34a533dfd727-dce2fadec6c4",
+        "34a533dfd727-eaedc68f2e0e",
+        "34a533dfd727-f8923fcafcc8",
+        "34a533dfd727-fed1f59bbf63",
+        "34a533dfd727-ff385a0441d1",
+        "34a533dfd727-ff85a81c4ee6"
+      ],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "34a533dfd727-7b73a10a078e",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "disney",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How much more total box office gross did the Walt Disney Company have in revenue in 1998 than in 1997?",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is missing entirely, so it cannot be considered a correct answer.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"difference\": 503\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "34a533dfd727-cadc605370a3",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "disney",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "In which segment did the Walt Disney Company earned a bigger revenue in 1998, Studio Entertainment or Disney Media Networks?",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is missing, but based on the ground truth, 'studio entertainment' is the correct answer.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"segment\": \"Studio Entertainment[NI 1]\"\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "34a533dfd727-c3c54b587819",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "disney",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Which character is the villain of the most popular movie?",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is empty, which means it does not provide any answer.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"villain\": \"Hades\"\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "34a533dfd727-0a0e9a29dd4f",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "disney",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Give the name of the movie which the song \"I Thought I Lost You\" is associated with.",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is missing entirely, so it cannot be considered correct.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"movie_titles\": [\\n    \"Bolt\"\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "34a533dfd727-30e7aea9a339",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "disney",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Who is the voice actor of the character \"Binkie Muddlefoot\"?",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is empty, which means it does not provide any answer.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"voice_actor\": \"Susan Tolsky\"\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 31,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "genes": {
+      "domain": "genes",
+      "n_groundtruth": 14,
+      "n_prediction": 5,
+      "n_paired": 5,
+      "missing_prediction_uuids": [
+        "912d5f84749d-18c3ffe5c055",
+        "912d5f84749d-304add394274",
+        "912d5f84749d-4f61875e1ca9",
+        "912d5f84749d-6728ae814d43",
+        "912d5f84749d-789403f9f67c",
+        "912d5f84749d-7d387045c066",
+        "912d5f84749d-a25cda0b3bd1",
+        "912d5f84749d-ad5b6b26f6de",
+        "912d5f84749d-e3c07f8c9f10"
+      ],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "912d5f84749d-8d5e9882492b",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "genes",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "For the genes that are located in the plasma membrane, please list their number of chromosomes.",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is missing entirely, so it cannot be evaluated.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"chromosomes\": [\\n    2,\\n    2,\\n    2,\\n    2,\\n    2,\\n    2,\\n    2,\\n    2,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    4,\\n    6,\\n    6,\\n    6,\\n    6,\\n    6,\\n    6,\\n    7,\\n    7,\\n    7,\\n    7,\\n    7,\\n    7,\\n    7,\\n    7,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    8,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    9,\\n    10,\\n    10,\\n    10,\\n    10,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    13,\\n    13,\\n    13,\\n    13,\\n    13,\\n    13,\\n    13,\\n    13,\\n    13,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    14,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    7,\\n    7,\\n    7,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    12,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    10,\\n    2,\\n    2,\\n    2,\\n    2,\\n    8,\\n    8,\\n    8,\\n    5,\\n    5,\\n    5,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    3,\\n    12,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    15,\\n    7,\\n    7,\\n    7,\\n    7,\\n    7,\\n    7,\\n    14,\\n    14,\\n    4,\\n    4,\\n    4\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "912d5f84749d-9c1d8d32d377",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "genes",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Among the genes with nucleic acid metabolism defects, how many of them can be found in the vacuole?",
+                "pred_answer": "Among the genes with nucleic acid metabolism defects, none of them can be found in the vacuole.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "- The response is a direct rephrasing of the information provided in the document, stating that none of the genes with nucleic acid metabolism defects can be found in the vacuole, which aligns exactly with the query and the count provided."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "- The response is a direct rephrasing of the information provided in the document, stating that none of the genes with nucleic acid metabolism defects can be found in the vacuole, which aligns exactly with the query and the count provided."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "912d5f84749d-481b9ff3c062",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "genes",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What are the functions of the pair of genes that have the lowest expression correlation score?a",
+                "pred_answer": "The pair of genes that have the lowest expression correlation score are involved in cellular transport and transport mechanisms. These genes likely play crucial roles in the movement of substances across cell membranes, which is fundamental to many cellular processes.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 0.0,
+                  "groundedness_pass_at_k": 0.0,
+                  "groundedness_pass_power_k": 0.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 0.0,
+                      "explanation": "- The response is grounded in the document regarding the function of the genes."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "- The response is grounded in the document regarding the function of the genes."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "912d5f84749d-a007fcfa399b",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "genes",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Among the pairs of genes that are not from the class of motorproteins, how many of them are negatively correlated?",
+                "pred_answer": "The response indicates that there are no genes that are not from the motorprotein class, have any function, are non-essential, and have a negative expression correlation of -0.5 or lower.\n\nGiven this result, it seems that there are no such pairs of genes in the database that meet all the specified criteria. This could indicate that the genes not belonging to the motorprotein class do not exhibit strong negative correlations in their expression levels.\n\nIf you have any additional criteria or thresholds you would like to explore, please let me know, and I can help you refine the search.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 11,
+                  "extra_steps": 10,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction states there are no such pairs of genes, which contradicts the ground truth of 53.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"count\": 53\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "912d5f84749d-a9164b9fdbb7",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "genes",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "For the pairs of genes with one having 8 chromosomes and the other having 6 chromosomes, what is the highest expression correlation score?",
+                "pred_answer": "The highest expression correlation score for the pairs of genes with one having 8 chromosomes and the other having 6 chromosomes is **1.0**. This indicates a perfect positive correlation between the expression levels of these genes.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 3,
+                  "extra_steps": 2,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "- The response directly quotes the highest expression correlation score (1.0) from the document and provides a common sense interpretation of what this score means."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "- The response directly quotes the highest expression correlation score (1.0) from the document and provides a common sense interpretation of what this score means."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 14,
+        "num_correct": 2.0,
+        "mean_dialogue_score": 0.4,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 0.14285714285714285,
+        "pass_power_k": 0.14285714285714285
+      }
+    },
+    "hockey": {
+      "domain": "hockey",
+      "n_groundtruth": 90,
+      "n_prediction": 5,
+      "n_paired": 5,
+      "missing_prediction_uuids": [
+        "308738b8195d-09ab8f606c16",
+        "308738b8195d-0a4a1c6d7079",
+        "308738b8195d-0b11bf0689f0",
+        "308738b8195d-0c07ef2aff10",
+        "308738b8195d-0d4690a72ea8",
+        "308738b8195d-0d68c237cfa0",
+        "308738b8195d-16b43857fca0",
+        "308738b8195d-1e1aed8391a2",
+        "308738b8195d-209967942170",
+        "308738b8195d-210ee58d3e31",
+        "308738b8195d-2250ea7c8554",
+        "308738b8195d-2393eed968e9",
+        "308738b8195d-26a83c7937a9",
+        "308738b8195d-27c2ab6e8331",
+        "308738b8195d-27e94796f7ae",
+        "308738b8195d-293a5bc91c1c",
+        "308738b8195d-29d453420a4a",
+        "308738b8195d-2b32bfaab8a7",
+        "308738b8195d-3c62b956d83c",
+        "308738b8195d-3c9e70da0d20",
+        "308738b8195d-3d9410fd9613",
+        "308738b8195d-41ab4f0d8fbb",
+        "308738b8195d-44637703ad07",
+        "308738b8195d-45b635637e61",
+        "308738b8195d-463b35350f78",
+        "308738b8195d-4a7e5452218c",
+        "308738b8195d-4d0eece661c1",
+        "308738b8195d-4e915f2dfe2d",
+        "308738b8195d-5018a49755b1",
+        "308738b8195d-5081af0e8142",
+        "308738b8195d-5244f99b14c2",
+        "308738b8195d-54a6f52e25dc",
+        "308738b8195d-564ab287e098",
+        "308738b8195d-576c9b98ed4d",
+        "308738b8195d-5cadf0651048",
+        "308738b8195d-600ff13b1adb",
+        "308738b8195d-6429b9d5106c",
+        "308738b8195d-697677bae35c",
+        "308738b8195d-6bdad93dfb5b",
+        "308738b8195d-6e27c2ca45da",
+        "308738b8195d-6fe73f8dbfda",
+        "308738b8195d-78820413207f",
+        "308738b8195d-7bf6f9224b11",
+        "308738b8195d-7d50db747888",
+        "308738b8195d-82bef5d4b20b",
+        "308738b8195d-82f226f844da",
+        "308738b8195d-844603192d47",
+        "308738b8195d-849f72b72ccc",
+        "308738b8195d-8b48741d551f",
+        "308738b8195d-9023f0fcb74f",
+        "308738b8195d-9355a8509679",
+        "308738b8195d-99d9863460a0",
+        "308738b8195d-9c75170e0c7a",
+        "308738b8195d-9e26f0916d0c",
+        "308738b8195d-9ed3c4b77b13",
+        "308738b8195d-a0b681c66cf7",
+        "308738b8195d-a902e4a99067",
+        "308738b8195d-ad857dfbbf44",
+        "308738b8195d-af42eda6037a",
+        "308738b8195d-b0f9b8610b96",
+        "308738b8195d-b162e143da53",
+        "308738b8195d-b5468ba9dcfe",
+        "308738b8195d-b5d2e972e33b",
+        "308738b8195d-b7d5cda8540b",
+        "308738b8195d-b9f2897227f7",
+        "308738b8195d-bdc136677f8e",
+        "308738b8195d-bfec8a12cb4f",
+        "308738b8195d-c25f8882f6e8",
+        "308738b8195d-c2d393730d62",
+        "308738b8195d-c69a92a44d72",
+        "308738b8195d-c74c6608129f",
+        "308738b8195d-cd5bb09ba5c8",
+        "308738b8195d-d38931d176c2",
+        "308738b8195d-d8cb53a447c9",
+        "308738b8195d-da7a9875660c",
+        "308738b8195d-de0c594a34bc",
+        "308738b8195d-e02c5af469e1",
+        "308738b8195d-e7f7640cba92",
+        "308738b8195d-e8f0eb99ba7b",
+        "308738b8195d-edf27561d9c5",
+        "308738b8195d-f1e690cf06ab",
+        "308738b8195d-f75312aaa11e",
+        "308738b8195d-f9cf27575437",
+        "308738b8195d-fb182fb83255",
+        "308738b8195d-fd0c0e9ad169"
+      ],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "308738b8195d-19997a32ef62",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "hockey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "List all players' given name who are good at both left and right hand and playing the forward position.",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is self-contradictory since it does not provide any names but still lists 'charles'.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"players\": [\\n    [\\n      null\\n    ],\\n    [\\n      \"Charles\"\\n    ]\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "308738b8195d-c90add66f52b",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "hockey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the average weight of players who have height greater than 72 inches.",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is missing entirely, so it cannot be considered a valid response.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"average_weight\": 202.78628762541805\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "308738b8195d-5ae7bd88835d",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "hockey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "List all deceased goalies by last name. List the season where he had the most time played.",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is empty, which means it does not provide any answer to the question.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"goalie\": [\\n    \"lehmahu01\",\\n    1913,\\n    \"997\"\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "308738b8195d-685483bbee95",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "hockey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "List all goalies from year 2000 to 2010 for team COL. State their given name, height, weight and age of today.",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is empty, which means it does not provide any information about the goalies.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"details\": [\\n    [\\n      null,\\n      \"73\",\\n      \"185\",\\n      48\\n    ],\\n    [\\n      null,\\n      \"74\",\\n      \"180\",\\n      45\\n    ],\\n    [\\n      null,\\n      \"73\",\\n      \"200\",\\n      44\\n    ],\\n    [\\n      null,\\n      \"75\",\\n      \"186\",\\n      41\\n    ],\\n    [\\n      null,\\n      \"74\",\\n      \"198\",\\n      47\\n    ],\\n    [\\n      \"Andrew Joseph Ernest\",\\n      \"72\",\\n      \"185\",\\n      46\\n    ],\\n    [\\n      \"Patrick\",\\n      \"74\",\\n      \"185\",\\n      61\\n    ],\\n    [\\n      \"Tomas Mikael\",\\n      \"71\",\\n      \"182\",\\n      55\\n    ],\\n    [\\n      null,\\n      \"72\",\\n      \"188\",\\n      46\\n    ],\\n    [\\n      \"Jose\",\\n      \"71\",\\n      \"182\",\\n      50\\n    ],\\n    [\\n      null,\\n      \"71\",\\n      \"180\",\\n      42\\n    ]\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        },
+        {
+          "uuid": "308738b8195d-fe568c8d6d48",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "hockey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "State the goalie who has the lowest percentage of goals against among all the shots against recorded. Name the players and season where he played.",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is missing entirely, hence it does not answer the question.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"details\": [\\n    \"Richard\",\\n    \"Bachman\",\\n    2010\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 90,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    }
+  },
+  "summary": {
+    "n_domains": 3,
+    "n_paired_dialogues": 15,
+    "n_missing_predictions": 120,
+    "n_extra_predictions": 0,
+    "n_samples": 135,
+    "n_correct": 2.0,
+    "mean_dialogue_score": 0.014814814814814815,
+    "min_dialogue_score": 0.0,
+    "max_dialogue_score": 1.0,
+    "pass_at_k": 0.014814814814814815,
+    "pass_power_k": 0.014814814814814815
+  },
+  "evaluation_errors": {
+    "disney": [],
+    "genes": [],
+    "hockey": []
+  },
+  "error_report_file": "output/subtask2_baseline_raw/eval_results.errors.json"
+}

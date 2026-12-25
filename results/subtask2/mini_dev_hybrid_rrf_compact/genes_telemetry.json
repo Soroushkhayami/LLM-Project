@@ -1,0 +1,186 @@
+[
+  {
+    "uuid": "912d5f84749d-8d5e9882492b",
+    "domain": "genes",
+    "status": "success",
+    "error": "",
+    "duration_s": 4.995,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 18735,
+      "completion_tokens": 58,
+      "total_tokens": 18793
+    },
+    "compaction": {
+      "calls": 1,
+      "compacted_calls": 0,
+      "raw_chars": 16,
+      "compacted_chars": 16,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "912d5f84749d-9c1d8d32d377",
+    "domain": "genes",
+    "status": "success",
+    "error": "",
+    "duration_s": 11.225,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 19035,
+      "completion_tokens": 346,
+      "total_tokens": 19381
+    },
+    "compaction": {
+      "calls": 1,
+      "compacted_calls": 0,
+      "raw_chars": 16,
+      "compacted_chars": 16,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "912d5f84749d-481b9ff3c062",
+    "domain": "genes",
+    "status": "success",
+    "error": "",
+    "duration_s": 5.28,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 18728,
+      "completion_tokens": 63,
+      "total_tokens": 18791
+    },
+    "compaction": {
+      "calls": 1,
+      "compacted_calls": 0,
+      "raw_chars": 62,
+      "compacted_chars": 62,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "912d5f84749d-a007fcfa399b",
+    "domain": "genes",
+    "status": "error",
+    "error": "ValidationError: 1 validation error for AIMessage\ntool_calls.0.args\n  Input should be a valid dictionary [type=dict_type, input_value=['negative', 'not_motorprotein'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/dict_type",
+    "duration_s": 4.149,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 0,
+    "token_usage": {
+      "llm_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "912d5f84749d-a9164b9fdbb7",
+    "domain": "genes",
+    "status": "success",
+    "error": "",
+    "duration_s": 13.154,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 4,
+    "token_usage": {
+      "llm_calls": 5,
+      "prompt_tokens": 47838,
+      "completion_tokens": 408,
+      "total_tokens": 48246
+    },
+    "compaction": {
+      "calls": 4,
+      "compacted_calls": 0,
+      "raw_chars": 208,
+      "compacted_chars": 208,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "912d5f84749d-4f61875e1ca9",
+    "domain": "genes",
+    "status": "success",
+    "error": "",
+    "duration_s": 7.441,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 19055,
+      "completion_tokens": 175,
+      "total_tokens": 19230
+    },
+    "compaction": {
+      "calls": 1,
+      "compacted_calls": 1,
+      "raw_chars": 19206,
+      "compacted_chars": 611,
+      "est_tokens_saved": 4648
+    }
+  },
+  {
+    "uuid": "912d5f84749d-18c3ffe5c055",
+    "domain": "genes",
+    "status": "success",
+    "error": "",
+    "duration_s": 23.402,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 4,
+    "token_usage": {
+      "llm_calls": 5,
+      "prompt_tokens": 49329,
+      "completion_tokens": 887,
+      "total_tokens": 50216
+    },
+    "compaction": {
+      "calls": 4,
+      "compacted_calls": 0,
+      "raw_chars": 229,
+      "compacted_chars": 229,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "912d5f84749d-e3c07f8c9f10",
+    "domain": "genes",
+    "status": "success",
+    "error": "",
+    "duration_s": 27.495,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 7,
+    "token_usage": {
+      "llm_calls": 8,
+      "prompt_tokens": 78981,
+      "completion_tokens": 1033,
+      "total_tokens": 80014
+    },
+    "compaction": {
+      "calls": 7,
+      "compacted_calls": 0,
+      "raw_chars": 417,
+      "compacted_chars": 417,
+      "est_tokens_saved": 0
+    }
+  }
+]

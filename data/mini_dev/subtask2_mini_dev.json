@@ -1,0 +1,252 @@
+{
+  "subtask": "capability_2_dashboard_apis",
+  "split": "train",
+  "total_samples": 24,
+  "buckets": {
+    "small": "genes (23 tools)",
+    "medium": "disney (104 tools)",
+    "large": "hockey (206 tools)"
+  },
+  "samples": [
+    {
+      "uuid": "912d5f84749d-8d5e9882492b",
+      "domain": "genes",
+      "tool_space_bucket": "small",
+      "n_domain_tools": 23,
+      "query": "For the genes that are located in the plasma membrane, please list their number of chromosomes.",
+      "gold_tools": [
+        "get_chromosome_by_localization"
+      ]
+    },
+    {
+      "uuid": "912d5f84749d-9c1d8d32d377",
+      "domain": "genes",
+      "tool_space_bucket": "small",
+      "n_domain_tools": 23,
+      "query": "Among the genes with nucleic acid metabolism defects, how many of them can be found in the vacuole?",
+      "gold_tools": [
+        "get_count_genes_by_localization_phenotype"
+      ]
+    },
+    {
+      "uuid": "912d5f84749d-481b9ff3c062",
+      "domain": "genes",
+      "tool_space_bucket": "small",
+      "n_domain_tools": 23,
+      "query": "What are the functions of the pair of genes that have the lowest expression correlation score?a",
+      "gold_tools": [
+        "get_function_lowest_expression_corr"
+      ]
+    },
+    {
+      "uuid": "912d5f84749d-a007fcfa399b",
+      "domain": "genes",
+      "tool_space_bucket": "small",
+      "n_domain_tools": 23,
+      "query": "Among the pairs of genes that are not from the class of motorproteins, how many of them are negatively correlated?",
+      "gold_tools": [
+        "get_count_genes_by_expression_corr_class"
+      ]
+    },
+    {
+      "uuid": "912d5f84749d-a9164b9fdbb7",
+      "domain": "genes",
+      "tool_space_bucket": "small",
+      "n_domain_tools": 23,
+      "query": "For the pairs of genes with one having 8 chromosomes and the other having 6 chromosomes, what is the highest expression correlation score?",
+      "gold_tools": [
+        "get_highest_expression_corr_by_chromosomes"
+      ]
+    },
+    {
+      "uuid": "912d5f84749d-4f61875e1ca9",
+      "domain": "genes",
+      "tool_space_bucket": "small",
+      "n_domain_tools": 23,
+      "query": "Please list the motif of the genes that are located in the cytoplasm and have 7 chromosomes.",
+      "gold_tools": [
+        "get_gene_interactions_by_localization_chromosome"
+      ]
+    },
+    {
+      "uuid": "912d5f84749d-18c3ffe5c055",
+      "domain": "genes",
+      "tool_space_bucket": "small",
+      "n_domain_tools": 23,
+      "query": "If a pair of genes is positively correlated, what is the possibility of it being composed of two genes both with over 10 chromosomes?",
+      "gold_tools": [
+        "get_percentage_chromosome_expression_corr"
+      ]
+    },
+    {
+      "uuid": "912d5f84749d-e3c07f8c9f10",
+      "domain": "genes",
+      "tool_space_bucket": "small",
+      "n_domain_tools": 23,
+      "query": "What percentage of genes located in the cytoskeleton are of unknown class? And of these, how many are not conditional phenotypes?",
+      "gold_tools": [
+        "get_count_and_percentage_localization_phenotype"
+      ]
+    },
+    {
+      "uuid": "34a533dfd727-7b73a10a078e",
+      "domain": "disney",
+      "tool_space_bucket": "medium",
+      "n_domain_tools": 104,
+      "query": "How much more total box office gross did the Walt Disney Company have in revenue in 1998 than in 1997?",
+      "gold_tools": [
+        "get_revenue_difference"
+      ]
+    },
+    {
+      "uuid": "34a533dfd727-cadc605370a3",
+      "domain": "disney",
+      "tool_space_bucket": "medium",
+      "n_domain_tools": 104,
+      "query": "In which segment did the Walt Disney Company earned a bigger revenue in 1998, Studio Entertainment or Disney Media Networks?",
+      "gold_tools": [
+        "compare_segments"
+      ]
+    },
+    {
+      "uuid": "34a533dfd727-c3c54b587819",
+      "domain": "disney",
+      "tool_space_bucket": "medium",
+      "n_domain_tools": 104,
+      "query": "Which character is the villain of the most popular movie?",
+      "gold_tools": [
+        "get_villain_from_highest_grossing_movie"
+      ]
+    },
+    {
+      "uuid": "34a533dfd727-0a0e9a29dd4f",
+      "domain": "disney",
+      "tool_space_bucket": "medium",
+      "n_domain_tools": 104,
+      "query": "Give the name of the movie which the song \"I Thought I Lost You\" is associated with.",
+      "gold_tools": [
+        "get_movies_by_song"
+      ]
+    },
+    {
+      "uuid": "34a533dfd727-30e7aea9a339",
+      "domain": "disney",
+      "tool_space_bucket": "medium",
+      "n_domain_tools": 104,
+      "query": "Who is the voice actor of the character \"Binkie Muddlefoot\"?",
+      "gold_tools": [
+        "get_voice_actor_by_character"
+      ]
+    },
+    {
+      "uuid": "34a533dfd727-14fe13dac201",
+      "domain": "disney",
+      "tool_space_bucket": "medium",
+      "n_domain_tools": 104,
+      "query": "Who is the hero character of the movie whose total gross was $222,527,828?",
+      "gold_tools": [
+        "get_hero_by_total_gross"
+      ]
+    },
+    {
+      "uuid": "34a533dfd727-ae06dff74c6c",
+      "domain": "disney",
+      "tool_space_bucket": "medium",
+      "n_domain_tools": 104,
+      "query": "What proportion of the total gross of all movies is from movies with songs?",
+      "gold_tools": [
+        "get_percentage_movies_with_songs"
+      ]
+    },
+    {
+      "uuid": "34a533dfd727-57119ff6520a",
+      "domain": "disney",
+      "tool_space_bucket": "medium",
+      "n_domain_tools": 104,
+      "query": "Calculate the percentage of directors whose films grossed over $100 million.",
+      "gold_tools": [
+        "get_percentage_directors_high_grossing_movies"
+      ]
+    },
+    {
+      "uuid": "308738b8195d-19997a32ef62",
+      "domain": "hockey",
+      "tool_space_bucket": "large",
+      "n_domain_tools": 206,
+      "query": "List all players' given name who are good at both left and right hand and playing the forward position.",
+      "gold_tools": [
+        "get_players_by_position_no_shoot_catch"
+      ]
+    },
+    {
+      "uuid": "308738b8195d-c90add66f52b",
+      "domain": "hockey",
+      "tool_space_bucket": "large",
+      "n_domain_tools": 206,
+      "query": "What is the average weight of players who have height greater than 72 inches.",
+      "gold_tools": [
+        "get_average_weight_by_height"
+      ]
+    },
+    {
+      "uuid": "308738b8195d-5ae7bd88835d",
+      "domain": "hockey",
+      "tool_space_bucket": "large",
+      "n_domain_tools": 206,
+      "query": "List all deceased goalies by last name. List the season where he had the most time played.",
+      "gold_tools": [
+        "get_top_goalie_minutes_deceased"
+      ]
+    },
+    {
+      "uuid": "308738b8195d-685483bbee95",
+      "domain": "hockey",
+      "tool_space_bucket": "large",
+      "n_domain_tools": 206,
+      "query": "List all goalies from year 2000 to 2010 for team COL. State their given name, height, weight and age of today.",
+      "gold_tools": [
+        "get_goalie_details"
+      ]
+    },
+    {
+      "uuid": "308738b8195d-fe568c8d6d48",
+      "domain": "hockey",
+      "tool_space_bucket": "large",
+      "n_domain_tools": 206,
+      "query": "State the goalie who has the lowest percentage of goals against among all the shots against recorded. Name the players and season where he played.",
+      "gold_tools": [
+        "get_best_save_percentage_goalie"
+      ]
+    },
+    {
+      "uuid": "308738b8195d-d38931d176c2",
+      "domain": "hockey",
+      "tool_space_bucket": "large",
+      "n_domain_tools": 206,
+      "query": "Name the goalies with the most seasons played. State the average time he played for each season.",
+      "gold_tools": [
+        "get_avg_minutes_most_games_goalie"
+      ]
+    },
+    {
+      "uuid": "308738b8195d-c25f8882f6e8",
+      "domain": "hockey",
+      "tool_space_bucket": "large",
+      "n_domain_tools": 206,
+      "query": "How many games did player Id \"vanbijo01\" win in the 1990 season?",
+      "gold_tools": [
+        "get_goalie_wins"
+      ]
+    },
+    {
+      "uuid": "308738b8195d-576c9b98ed4d",
+      "domain": "hockey",
+      "tool_space_bucket": "large",
+      "n_domain_tools": 206,
+      "query": "Which position has won the most awards and who is the most recent player that was awarded with an award in that position? Indicate the name of the award and the full name of the player.",
+      "gold_tools": [
+        "get_top_coach_by_awards"
+      ]
+    }
+  ]
+}

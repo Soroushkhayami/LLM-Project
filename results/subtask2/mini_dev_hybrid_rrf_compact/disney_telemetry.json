@@ -1,0 +1,186 @@
+[
+  {
+    "uuid": "34a533dfd727-7b73a10a078e",
+    "domain": "disney",
+    "status": "success",
+    "error": "",
+    "duration_s": 11.022,
+    "n_all_tools": 104,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 2,
+    "token_usage": {
+      "llm_calls": 3,
+      "prompt_tokens": 28778,
+      "completion_tokens": 314,
+      "total_tokens": 29092
+    },
+    "compaction": {
+      "calls": 2,
+      "compacted_calls": 0,
+      "raw_chars": 56,
+      "compacted_chars": 56,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "34a533dfd727-cadc605370a3",
+    "domain": "disney",
+    "status": "success",
+    "error": "",
+    "duration_s": 9.414,
+    "n_all_tools": 104,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 3,
+    "token_usage": {
+      "llm_calls": 4,
+      "prompt_tokens": 37923,
+      "completion_tokens": 241,
+      "total_tokens": 38164
+    },
+    "compaction": {
+      "calls": 3,
+      "compacted_calls": 0,
+      "raw_chars": 153,
+      "compacted_chars": 153,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "34a533dfd727-c3c54b587819",
+    "domain": "disney",
+    "status": "success",
+    "error": "",
+    "duration_s": 13.238,
+    "n_all_tools": 104,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 3,
+    "token_usage": {
+      "llm_calls": 4,
+      "prompt_tokens": 37872,
+      "completion_tokens": 407,
+      "total_tokens": 38279
+    },
+    "compaction": {
+      "calls": 3,
+      "compacted_calls": 0,
+      "raw_chars": 72,
+      "compacted_chars": 72,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "34a533dfd727-0a0e9a29dd4f",
+    "domain": "disney",
+    "status": "error",
+    "error": "ValidationError: 1 validation error for AIMessage\ntool_calls.0.args\n  Input should be a valid dictionary [type=dict_type, input_value=['I Thought I Lost You'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/dict_type",
+    "duration_s": 3.822,
+    "n_all_tools": 104,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 0,
+    "token_usage": {
+      "llm_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "34a533dfd727-30e7aea9a339",
+    "domain": "disney",
+    "status": "success",
+    "error": "",
+    "duration_s": 5.584,
+    "n_all_tools": 104,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 18434,
+      "completion_tokens": 83,
+      "total_tokens": 18517
+    },
+    "compaction": {
+      "calls": 1,
+      "compacted_calls": 0,
+      "raw_chars": 58,
+      "compacted_chars": 58,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "34a533dfd727-14fe13dac201",
+    "domain": "disney",
+    "status": "success",
+    "error": "",
+    "duration_s": 24.021,
+    "n_all_tools": 104,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 7,
+    "token_usage": {
+      "llm_calls": 8,
+      "prompt_tokens": 77940,
+      "completion_tokens": 872,
+      "total_tokens": 78812
+    },
+    "compaction": {
+      "calls": 7,
+      "compacted_calls": 0,
+      "raw_chars": 420,
+      "compacted_chars": 420,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "34a533dfd727-ae06dff74c6c",
+    "domain": "disney",
+    "status": "success",
+    "error": "",
+    "duration_s": 4.801,
+    "n_all_tools": 104,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 18978,
+      "completion_tokens": 44,
+      "total_tokens": 19022
+    },
+    "compaction": {
+      "calls": 1,
+      "compacted_calls": 0,
+      "raw_chars": 37,
+      "compacted_chars": 37,
+      "est_tokens_saved": 0
+    }
+  },
+  {
+    "uuid": "34a533dfd727-57119ff6520a",
+    "domain": "disney",
+    "status": "error",
+    "error": "ValidationError: 1 validation error for AIMessage\ntool_calls.0.args\n  Input should be a valid dictionary [type=dict_type, input_value=['100000000'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/dict_type",
+    "duration_s": 4.203,
+    "n_all_tools": 104,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 0,
+    "token_usage": {
+      "llm_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

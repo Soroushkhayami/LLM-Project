@@ -1,0 +1,314 @@
+[
+  {
+    "uuid": "fe971e7f850a-50a120074e10",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For how many times has player no.41 won the \"man of the match\" award?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-a5f491ddb001",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the IDs of all the matches in the year 2008."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-0c78480e1e4c",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which country is the oldest player from?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-8e56a89d2cac",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the names of the players who use the right hand as their batting hand and are from Australia."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-d2c0982ba770",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the genes that are located in the plasma membrane, please list their number of chromosomes."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-312780d3b08b",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many non-essential genes are located in the nucleus?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-2cae827e21f0",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the location of the genes that have the most chromosomes."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-1c4e380e14a8",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the functions of the pair of genes that have the lowest expression correlation score?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3e2b8f7655a2-2a2dbf31ec8b",
+    "domain": "trains",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many trains are there that run in the east direction?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3e2b8f7655a2-4d6b7914ec48",
+    "domain": "trains",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cars are there on train no.1?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3e2b8f7655a2-15ce047f309f",
+    "domain": "trains",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cars on train no.1 have the roof open?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3e2b8f7655a2-4c991a959c9a",
+    "domain": "trains",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the IDs of all the cars on train no.1 that have 2 wheels."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-4c0c5ef5f800",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the cars with 8 cylinders, what is the name of the one that's the most expensive?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-c8c0ee76f1fe",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the cars over 3000lbs, how many of them cost less than $30000?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-49f2b72eddcb",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the acceleration of the most expensive car?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-01d20bb1cfe7",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How much US dollars does a Ford Torino cost?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-cbeb409ebf12",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among all the dishes that were once free, what is the name of the dish that had appeared on most menus?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-6724e3910981",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many menus with the name \"Waldorf Astoria\" have 4 pages?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-6cb7f45c3021",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the prices of the dish \"Clear green turtle\" on every menu page it appeared on."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-bf85ff5e73c7",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the highest price of the dish \"Clear green turtle\" on a menu page?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-61938482e0e1",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the books published by publisher ID 1929, how many of them have over 500 pages?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-188808fc950e",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the publication date of the book with the most pages?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-4d1bb0884650",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the name of the publisher of the book \"The Illuminati\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-e63d574860b0",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many books were published by publisher \"Thomas Nelson\"?"
+        }
+      ]
+    }
+  }
+]

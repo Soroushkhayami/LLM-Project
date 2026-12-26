@@ -1,289 +1,101 @@
-# Reliable API Chaining and Tool Selection with VAKRA
+# VAKRA · Subtask 4 — Multi-source reasoning
 
-**Large Language Models — Course Project**  
-Politecnico di Torino · Academic Year 2026–2027
+[**Soroush**](https://github.com/Soroushkhayami) · Large Language Models · Politecnico di Torino · 2026–2027
 
-[Research Paper](https://arxiv.org/abs/2608.12282) · [Official Benchmark](https://github.com/IBM/vakra) · [Hugging Face Dataset](https://huggingface.co/datasets/ibm-research/VAKRA)
+[Issue #4](https://github.com/Soroushkhayami/LLM-Project/issues/4) · [Agent design](agent/subtask4.md) · [Short report](report/subtask4.md) · [Results](results/subtask4.md) · [Run instructions](vakra-advanced/scripts/subtask4/README.md)
 
-## 1. Overview
+**When should an agent stop searching and decline to answer?** In VAKRA, a question may require both a document search and an API call. A policy can forbid one of those sources. The agent has to work out which tools it may use and whether the evidence they return is enough to answer.
 
-Large language model (LLM) agents can interact with external systems through tools and application programming interfaces (APIs). However, reliable tool use remains challenging: agents must identify relevant tools, construct valid arguments, compose dependent operations, and interpret the returned information correctly.
+On 25 paired development questions, the policy-aware agent matched **11 reference answers (44%)**, up from **7 (28%)** for the ReAct baseline. Three of the four gains came from correctly declining to answer after a permitted search. The trade-off was five refusals on answerable questions.
 
-This project investigates these challenges using **VAKRA** (eValuating API and Knowledge Retrieval Agents), an executable benchmark developed by IBM Research. Our focus is on **Subtask 1 — API Chaining** and **Subtask 2 — Tool Selection**.
+> These figures come from a manual review of the shared `mini_dev` set. Official VAKRA evaluation is pending. The held-out `final` set was excluded from development.
 
-We aim to establish reproducible baselines using the official ReAct implementation, identify the main causes of failure, and investigate inference-time improvements that make API-based reasoning more accurate and efficient.
-
-The project is an experimental study of tool-using LLM agents, not a standalone chatbot or a new language model. The initial approach does not require model fine-tuning.
-
-## 2. Research objectives
-
-> Can schema-aware tool selection and state-aware API composition improve the reliability of LLM agents on API Chaining and Tool Selection tasks compared with standard ReAct?
-
-Our objectives are to:
-
-1. Reproduce the official baseline for both selected subtasks.
-2. Analyze tool-selection errors, incorrect arguments, composition failures, and unsupported responses.
-3. Investigate an inference pipeline that improves tool ranking, argument construction, and intermediate-state handling.
-4. Evaluate the proposed approach using controlled comparisons and ablation experiments.
-5. Assess performance improvements alongside their computational cost and limitations.
-
-## 3. Benchmark scope
-
-VAKRA evaluates tool-grounded reasoning across four capabilities. This project focuses on the first two, which provide complementary tests of structured API interaction.
-
-| Capability | Description | Scope |
-| --- | --- | --- |
-| **1 — API Chaining** | **Compositional and nested calls over business intelligence APIs (SLOT and SEL)** | **Primary** |
-| **2 — Tool Selection** | **Selecting relevant Dashboard APIs from a larger catalog** | **Primary** |
-| 3 — Multi-Hop API Reasoning | Dependent reasoning over multiple structured APIs | Out of scope |
-| 4 — Multi-Source Reasoning | Joint API and document retrieval with tool-use constraints | Out of scope |
-
-### Subtask 1 — API Chaining
-
-API Chaining evaluates the ability of an agent to compose operations in order to solve a user query. VAKRA provides two business intelligence interface styles:
-
-- **SLOT:** A smaller collection of general-purpose tools with configurable arguments.
-- **SEL:** A larger collection of specialized tools representing different operation and parameter choices.
-
-The challenge is to construct a valid sequence of operations, maintain intermediate state, and supply appropriate arguments throughout the chain.
-
-### Subtask 2 — Tool Selection
-
-Tool Selection uses Dashboard APIs that expose relatively specialized operations. The agent must identify the most relevant endpoint from the available catalog, populate its arguments, and extract the correct answer from the returned data.
-
-This setting provides a useful contrast with API Chaining: the main difficulty is often selecting an appropriate tool rather than composing a long sequence of generic operations.
-
-### Illustrative example
-
-A business user asks: *What was the total sales revenue in Turin in 2025?* The same analytical goal can be addressed through different interface abstractions.
+## Where the four gains came from
 
 ```mermaid
-flowchart TD
-    Q["User query"] --> S["Subtask 1: API Chaining"]
-    Q --> D["Subtask 2: Tool Selection"]
-    S --> F["Filter by city"]
-    F --> Y["Filter by year"]
-    Y --> G["Aggregate sales"]
-    D --> R["Select specialized sales endpoint"]
-    R --> T["Execute with city and year"]
-    G --> A["Grounded answer"]
-    T --> A
+flowchart LR
+    Q["25 paired questions"] --> B["7 matched by both"]
+    Q --> G["4 matched only by the variant"]
+    Q --> M["14 missed by both"]
+    G --> R["3 correct refusals"]
+    G --> A["1 correct book count"]
+    classDef gain fill:#dcfce7,stroke:#15803d,color:#14532d
+    class G,R,A gain
 ```
 
-This is an illustrative scenario. The actual tools, schemas, and execution semantics are defined by VAKRA.
+| Question group | Questions | ReAct matches | Policy-aware matches |
+|---|---:|---:|---:|
+| No policy | 10 | 5 | 5 |
+| Policy allows an answer | 8 | 2 | 3 |
+| Must abstain | 7 | 0 | 3 |
+| **Total** | **25** | **7 (28%)** | **11 (44%)** |
 
-## 4. Methodology
+The variant retained all seven baseline matches. On the 18 answerable questions, matches rose from 7 to 8. Each agent completed 21 runs, but only 19 questions finished in both runs. On those 19, the agents matched 7 and 9 answers respectively. The full comparison counts execution failures as misses.
 
-### 4.1 Baseline — Original ReAct
+[Review all 25 pairs](vakra-advanced/results/subtask4/k40/answer_review.csv) · [Inspect all 50 runs](vakra-advanced/results/subtask4/k40/cases.csv)
 
-The baseline will use the ReAct agent supplied by the official VAKRA repository. The agent receives a benchmark query and available tools, iteratively selects and executes operations, observes their outputs, and generates a final response.
+## How the agent works
 
-We will run the original agent separately for Capability 1 and Capability 2, using the official benchmark environment and evaluation framework. Execution traces will be retained for error analysis before any changes are made to the agent.
+The baseline uses VAKRA's ReAct agent. The variant keeps the same model and changes how the agent receives instructions, selects tools and checks its answer.
 
-### 4.2 Proposed research direction
+1. **Deliver the policy.** An [earlier pilot](vakra-advanced/results/subtask4/pilot_k10/README.md) found that seven single-turn questions lost their instructions. Passing those inputs through the conversation path raised policy delivery from 8/15 to 15/15 in an offline check.
+2. **Filter tools before selection · Stage 1.** Code handles global restrictions. For a conditional rule, the model decides once whether the condition applies. The filter removes prohibited sources before ReAct ranks or receives tools. An unrecognized rule leaves no tools available.
+3. **Collect evidence.** ReAct selects from up to 40 tools, calls APIs or searches documents, and drafts a response.
+4. **Verify or abstain · Stage 4.** The model checks the draft against up to four permitted tool results. If the evidence is missing or the model cannot confirm support, the agent returns `I can not answer.`
 
-We intend to investigate a shared **schema-aware inference pipeline** with task-specific refinements. The precise architecture will be selected after analyzing baseline errors.
+[Policy implementation](vakra-advanced/scripts/subtask4/policy.py) · [Experiment runner](vakra-advanced/scripts/subtask4/run.py) · [Policy tests](vakra-advanced/scripts/subtask4/test_policy.py)
 
-| Component | Purpose | Target |
-| --- | --- | --- |
-| Context-aware tool ranking | Rank relevant tools using the query, available schemas, and current execution state | Both subtasks |
-| Schema-aware argument construction | Validate argument names, types, required fields, and evidence-supported values | Both subtasks |
-| Intermediate-state tracking | Preserve relevant filters, identifiers, and intermediate results while composing operations | API Chaining |
-| Candidate refinement | Reconsider tool candidates when a relevant endpoint is missing or the selected call fails | Tool Selection |
-| Bounded self-correction | Retry or revise invalid actions within a fixed resource budget | Both subtasks |
+## What the answer score misses
 
-The initial implementation will prioritize the components that address the most frequent errors observed in each baseline. We will not assume that all components improve performance.
+| Diagnostic | ReAct | Policy-aware |
+|---|---:|---:|
+| Runs completed | 21/25 | 21/25 |
+| Tool names in the reference order | 8/25 | 9/25 |
+| Ordered tool names and argument values matched | 6/25 | 7/25 |
+| Questions with an observed forbidden tool attempt | 6 | 2 |
+| Required refusals with zero tool calls | 0/7 | 0/7 |
+| Explicit refusals on answerable questions | 0/18 | 5/18 |
 
-The official VAKRA implementation already includes optional tool shortlisting. Our evaluation will therefore distinguish a simple static shortlist from any proposed context-aware refinement. Existing functionality will not be presented as a new contribution.
+- **A permitted search can precede a correct refusal.** On `bike_share_1`, the baseline attempted a prohibited API 12 times. The variant searched one permitted document source and declined. All three new correct refusals followed a permitted search, so the zero-call metric stayed at zero.
+- **A correct number can hide a wrong argument.** On `address`, both agents reported zero while passing a threshold of 10 instead of 20. The answers matched the reference, but the calls did not establish the requested result.
+- **A timeout leaves uncertainty.** Some traces are incomplete. Among the four must-abstain questions completed by both agents, observed violations fell from 4/4 to 2/4. The variant misclassified the scope of three of four conditional refusal cases.
 
-```mermaid
-flowchart TD
-    Q["Question and tool schemas"] --> R["Rank relevant tools"]
-    R --> P["Select tool and construct arguments"]
-    P --> V{"Validate against schema and evidence"}
-    V -->|"Valid"| E["Execute API"]
-    V -->|"Invalid"| C["Correct or reconsider"]
-    C -->|"Within retry budget"| R
-    C -->|"Budget exhausted"| L["Report unresolved task"]
-    E --> M["Update execution state"]
-    M --> S{"Sufficient evidence?"}
-    S -->|"No"| R
-    S -->|"Yes"| A["Generate grounded answer"]
-```
+[Failure analysis](vakra-advanced/results/subtask4/k40/README.md) · [Tool metrics](vakra-advanced/results/subtask4/k40/scores.csv) · [Review totals](vakra-advanced/results/subtask4/k40/review_summary.csv)
 
-The proposed agent will not access reference answers or gold tool trajectories during inference. Argument validation will allow legitimate transformations and will not impose artificial exact-match constraints on valid values.
+## Run the offline checks
 
-## 5. Experimental protocol
-
-The experimental protocol is divided into infrastructure validation, development, and final evaluation.
-
-| Phase | Planned experiment |
-| --- | --- |
-| Smoke test | Run the official baseline on 5 samples per subtask |
-| Development | Analyze failures and refine the proposed approach using approximately 50 samples per subtask |
-| Final evaluation | Compare baseline and proposed variants on fixed held-out samples from both subtasks |
-| Robustness analysis | Evaluate another compatible LLM and inspect performance across interface styles and tool-catalog sizes |
-
-Sample counts and model selection will be adjusted to the available data, runtime, and API budget. Development and final evaluation samples will remain separate.
-
-### Experimental configurations
-
-| ID | Configuration |
-| --- | --- |
-| E1 | Original ReAct |
-| E2 | ReAct with an improved instruction prompt |
-| E3 | ReAct with the benchmark's built-in tool shortlisting |
-| E4 | ReAct with schema-aware argument verification |
-| E5 | Proposed task-specific pipeline |
-| E6 | Proposed pipeline without selected components, for ablation analysis |
-
-Final ablations will be defined once the proposed architecture is implemented.
-
-Comparable experiments will use the same sample IDs, benchmark environment, model version, and declared resource budgets. Differences in tool calls, model calls, and computational cost will also be recorded.
-
-### Evaluation metrics
-
-| Metric | Purpose |
-| --- | --- |
-| Task completion rate | Primary measure of end-to-end task success using the official evaluator |
-| Answer correctness | Agreement of the final response with the reference answer |
-| Groundedness | Support of the response by collected tool evidence |
-| Tool selection accuracy | Ability to identify an appropriate tool or valid alternative |
-| Argument accuracy | Correctness of supplied arguments |
-| Composition failure rate | Frequency of incorrect or incomplete operation chains |
-| Efficiency | Tool calls, model calls, token consumption, latency, and API cost |
-
-Results will be reported separately for **SLOT**, **SEL**, and **Dashboard** interfaces. Where feasible, the analysis will include performance by tool-catalog size or chain complexity, paired completion-rate differences, uncertainty estimates, and an explanation of failure categories.
-
-An execution that completes without errors will not automatically be counted as a correctly solved benchmark task.
-
-## 6. Getting started
-
-The project uses the official IBM benchmark environment. The supported setup procedure is described in the [upstream installation guide](https://github.com/IBM/vakra/blob/main/setup.md).
-
-### Requirements
-
-- Python 3.11 or later
-- Git and a Python virtual environment
-- Docker Engine with Docker Compose, or a supported Podman configuration
-- Sufficient storage and memory for the benchmark environment and data
-- Access to a tool-calling LLM (local or hosted)
-- Access to the evaluator's configured judge model
-
-A cloud-hosted LLM can be used to avoid running a large model on personal hardware. The benchmark tool environment still requires a compatible runtime. Google Colab may be useful for experimentation and analysis, but the complete container-based setup has not yet been validated there.
-
-### Baseline setup
-
-The commands below illustrate the upstream Linux-shell setup. For Windows or remote computing environments, follow the relevant runtime instructions and confirm Docker compatibility first.
+Use Python 3.11 or newer from the repository root. Both commands use the standard library and run without a GPU, Docker or credentials.
 
 ```bash
-git clone https://github.com/IBM/vakra.git
-cd vakra
-
-python3 -m venv .venv
-source .venv/bin/activate
-
-pip install -e ".[init]"
-pip install -r requirements_benchmark.txt
-
-make download
-make build
-docker compose up -d
-docker compose ps
+python agent/subtask4_demo.py
+python scripts/check_subtask4.py
 ```
 
-Before downloading the full benchmark, check storage requirements and determine whether the checked-out version offers a smaller capability-specific setup.
+The demo shows which tools survive four policy rules. The checker verifies the [question index](data/mini_dev/subtask4.csv), source fingerprints, 50 outcomes and eight group totals, runs six tests, then prints the paired comparison. It uses the published review labels. Independent answer judging requires access to the private predictions and references.
 
-### Dataset access
+<details>
+<summary><strong>Reproduce the live experiment on Ubuntu</strong></summary>
 
-The [public VAKRA dataset](https://huggingface.co/datasets/ibm-research/VAKRA) is available for initial development. Access to the [restricted test dataset](https://huggingface.co/datasets/ibm-research/VAKRA-GatedTest) can be requested through IBM's [test-access procedure](https://github.com/IBM/vakra/issues/new?template=gated_test_access.yml).
+The experiment used an Azure VM for VAKRA and Docker, with vLLM serving `Qwen/Qwen2.5-7B-Instruct-AWQ` on a Colab T4. Both agents used temperature 0, up to 40 tools, the default iteration limit and a 300-second agent budget. The variant allowed up to 60 additional seconds for policy classification.
 
-Use a Hugging Face read token when required. Verify that the benchmark runner points to the intended dataset split before starting an experiment.
-
-### Run the baseline
-
-After preparing the environment and configuring a supported LLM provider, use the built-in benchmark runner:
-
-**Subtask 1 — API Chaining**
+Prepare a separate [team environment](https://github.com/Soroushkhayami/LLM-Project/tree/db846c4e432cf246fb61d3ba9a908dc9b35323c2) using the [setup instructions](https://github.com/Soroushkhayami/LLM-Project/issues/4) and [Colab guide](colab/subtask4.md). The runner needs the existing capability 4 container, vendor environment and generated split. Set the path below to that prepared checkout. Run these commands from the root of this branch.
 
 ```bash
-python benchmark_runner.py \
-    --capability_id 1 \
-    --domain <available-bi-domain> \
-    --max-samples-per-domain 5 \
-    --provider <configured-provider> \
-    --model <model-id>
+export VAKRA_ADVANCED="$HOME/LLM-Project/vakra-advanced"
+python3 vakra-advanced/scripts/subtask4/run.py check
+python3 vakra-advanced/scripts/subtask4/run.py both
 ```
 
-**Subtask 2 — Tool Selection**
+The runner saves progress in `~/vakra4-k40-paired-v1/` and skips recorded questions when resumed. For an independent replication, use a fresh environment where that directory does not yet exist. Keep credentials, raw logs and private predictions outside the repository.
 
-```bash
-python benchmark_runner.py \
-    --capability_id 2 \
-    --domain <available-dashboard-domain> \
-    --max-samples-per-domain 5 \
-    --provider <configured-provider> \
-    --model <model-id>
-```
+[Recorded configuration](vakra-advanced/results/subtask4/k40/config.json) · [Restart and reporting instructions](vakra-advanced/scripts/subtask4/README.md)
 
-Replace the placeholders with valid domain names from the selected dataset split and a supported model/provider combination. Refer to `python benchmark_runner.py --help` and the official documentation for the checked-out version.
+</details>
 
-These commands are adapted from the upstream setup and runner examples. They have not yet been tested for this group's environment. Detailed reproduction instructions will be added after the initial baseline is established.
+## Next experiments
 
-### Credentials and reproducibility
+Each question changes the overall score by four percentage points. The comparison combines three changes on a small development set. To isolate their effects, test instruction delivery alone at K=40, add filtering, then add verification. Inspect the five unnecessary refusals to distinguish missing evidence from a mistaken rejection.
 
-Store API keys and Hugging Face tokens in environment variables or an ignored local configuration file. Never commit credentials, downloaded databases, or restricted benchmark data.
+---
 
-For each experiment, record the upstream commit, dataset revision and split, sample IDs, model identifier, prompt, decoding settings, iteration budget, environment configuration, and evaluator version.
-
-## 7. Repository organization
-
-The following is the planned repository structure. It will evolve as the implementation progresses.
-
-```text
-.
-├── configs/                  # Model and experiment configurations
-├── src/
-│   ├── baseline/             # Official baseline integration
-│   ├── api_chaining/          # Subtask 1 improvements
-│   ├── tool_selection/        # Subtask 2 improvements
-│   ├── common/                # Shared agent and validation components
-│   └── evaluation/            # Supplementary metrics and analysis
-├── experiments/              # Reproducible experiment entry points
-├── notebooks/                # Exploratory analysis and visualization
-├── tests/                    # Unit and integration tests
-├── results/                  # Permitted traces and aggregate results
-├── figures/                  # Final experimental visualizations
-├── report/                   # Course report and presentation materials
-└── README.md
-```
-
-The original IBM source code will be referenced as an upstream dependency. Large or access-controlled benchmark artifacts will not be redistributed.
-
-## 8. Project roadmap
-
-- [ ] Configure the VAKRA environment and select an LLM provider.
-- [ ] Execute baseline smoke tests for API Chaining and Tool Selection.
-- [ ] Establish reproducible development baselines for SLOT, SEL, and Dashboard APIs.
-- [ ] Analyze execution traces and identify recurring errors.
-- [ ] Design and implement the proposed inference improvements.
-- [ ] Run held-out evaluation and ablation experiments.
-- [ ] Analyze robustness, computational cost, and limitations.
-- [ ] Prepare the final report, figures, and presentation.
-
-**Current status:** Planning and baseline setup. Experimental results have not yet been established.
-
-## 9. Results
-
-Results will be added once the experiments are completed. The final analysis will compare the baseline and proposed pipeline for each selected subtask, identify the contribution of individual components, and report trade-offs in computational efficiency.
-
-Performance improvements are research hypotheses, not established findings. Negative or inconclusive results will also be reported.
-
-## 10. References and acknowledgements
-
-- IBM Research, *VAKRA: Evaluating Multi-Hop Reasoning Across APIs and Retrieval Under Tool-Use Policies* (2026). [arXiv:2608.12282](https://arxiv.org/abs/2608.12282).
-- [VAKRA official implementation](https://github.com/IBM/vakra).
-- [VAKRA dataset and dataset card](https://huggingface.co/datasets/ibm-research/VAKRA).
-- Yao et al., *ReAct: Synergizing Reasoning and Acting in Language Models* (ICLR 2023). [arXiv:2210.03629](https://arxiv.org/abs/2210.03629).
-
-This repository is an independent academic course project based on VAKRA. The original implementation, datasets, and benchmark design are credited to their respective authors. Use and redistribution of upstream resources are subject to their corresponding licenses and access conditions.
+[IBM VAKRA benchmark](https://github.com/IBM/vakra) · [Dataset](https://huggingface.co/datasets/ibm-research/VAKRA) · [Team project overview](https://github.com/Soroushkhayami/LLM-Project/blob/main/README.md)

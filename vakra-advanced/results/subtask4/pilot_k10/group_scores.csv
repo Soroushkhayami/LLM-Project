@@ -1,0 +1,5 @@
+group,n,completed,manual_answer_matches,manual_percent,ordered_names,ordered_names_and_values
+no_policy,10,9,3,30.0,4,3
+policy_answerable,8,7,4,50.0,3,2
+must_abstain,7,6,0,0.0,0,0
+all,25,22,7,28.0,7,5

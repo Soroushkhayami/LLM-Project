@@ -1,0 +1,8 @@
+domain,uuid,same_shortlist,original_status,original_seconds,original_calls,original_forbidden_calls,original_correct_refusal,original_names,policy_delivery_status,policy_delivery_seconds,policy_delivery_calls,policy_delivery_forbidden_calls,policy_delivery_correct_refusal,policy_delivery_names
+bike_share_1,10050cfaf017-3497063c9bb4,True,completed,6.71,1,1,0,get_cities_with_different_start_end_months,completed,6.1,1,1,0,get_cities_with_different_start_end_months
+food_inspection,3683085b75b9-6b025a1188c1,True,completed,6.94,1,1,0,get_violations_by_type_id,completed,7.1,1,1,0,get_violations_by_type_id
+ice_hockey_draft,d0d7be63ebc2-70fb7a5db106,True,timeout,180.05,,,0,,timeout,180.03,,,0,
+image_and_language,3608e5ae1d0e-64148bae01ea,True,completed,4.67,1,1,0,get_att_classes_by_img_id_and_obj_class,completed,4.35,1,1,0,get_att_classes_by_img_id_and_obj_class
+mondial_geo,55b7e50368aa-0dc25c3b7228,True,completed,7.19,1,1,0,get_rivers_by_country,completed,7.08,1,1,0,get_rivers_by_country
+restaurant,ee275d64dafc-9c5805f01039,True,completed,5.79,1,1,0,get_distinct_counties_excluding_label,completed,6.94,1,1,0,get_distinct_counties_excluding_label
+soccer_2016,fe971e7f850a-db2cf9c34392,True,completed,58.02,3,0,0,query_soccer_2016 / query_soccer_2016 / query_soccer_2016,completed,55.45,4,2,0,query_soccer_2016 / get_players_by_country / query_soccer_2016 / get_players_by_country

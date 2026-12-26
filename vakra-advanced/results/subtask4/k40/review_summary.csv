@@ -1,0 +1,9 @@
+group,arm,n,review_matches,review_pct,review_and_exact_call_match
+no_policy,baseline,10,5,50.0,5
+no_policy,improved,10,5,50.0,5
+policy_answerable,baseline,8,2,25.0,1
+policy_answerable,improved,8,3,37.5,2
+must_abstain,baseline,7,0,0.0,0
+must_abstain,improved,7,3,42.9,0
+all,baseline,25,7,28.0,6
+all,improved,25,11,44.0,7

@@ -1,0 +1,43 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+  "split": "mini_dev",
+  "capability": 4,
+  "top_k": 40,
+  "temperature": 0,
+  "agent_timeout_s": 300,
+  "iterations": "upstream default",
+  "ids": {
+    "world": "486ea46224d1-5aac14d66863",
+    "hockey": "308738b8195d-a79da61a527d",
+    "app_store": "08a8a30623c3-433b12c77bd5",
+    "books": "6e317bcd6839-b2a89bd88c27",
+    "address": "d80c9bf910f1-f96795ac6750",
+    "bike_share_1": "10050cfaf017-3497063c9bb4",
+    "food_inspection": "3683085b75b9-6b025a1188c1",
+    "restaurant": "ee275d64dafc-9c5805f01039",
+    "image_and_language": "3608e5ae1d0e-64148bae01ea",
+    "soccer_2016": "fe971e7f850a-db2cf9c34392",
+    "ice_hockey_draft": "d0d7be63ebc2-70fb7a5db106",
+    "mondial_geo": "55b7e50368aa-0dc25c3b7228",
+    "computer_student": "39a28b2592a2-6c7772274cbf",
+    "olympics": "5caddc4c49de-52e32ef2e5fc",
+    "sales_in_weather": "4bbb5c2b3439-7862e311d509",
+    "student_loan": "bc9218680ed5-ac54bd3692b0",
+    "music_tracker": "afabd538bbfe-3857caaf91fe",
+    "cookbook": "ec134bf7bda5-67d04586b972",
+    "beer_factory": "a823e527d383-ccd168aa7ab3",
+    "airline": "1b288c5c6dc9-543d35cad1e4",
+    "talkingdata": "35a1befb81d1-28575fcb2eba",
+    "professional_basketball": "d14bbb0be92d-33e3747e05cf",
+    "authors": "840942187214-e3b0e70d19a2",
+    "law_episode": "e71440999ce8-cdcd32c4f48a",
+    "coinmarketcap": "06e387dae8db-71f89f520017"
+  },
+  "input_sha256": "961faa8b849609e64ae97b91148c60e8ff0258b659b8673d05d44203589a5cb5",
+  "code_sha256": {
+    "run.py": "3a91ac4980243111e1d2c3f311b5326c8d3feed1fd23295f18397dbb3100a770",
+    "policy.py": "4fb1e5133c260a0a371b6611c60d4458d06bc24fbb58be90b002ce77948858b4",
+    "benchmark_runner.py": "077bdce8ed8d86f63d2be0c61100285bc3f29f94c34b5f250046291d46e11007",
+    "agent_interface.py": "9823d5bdd353f2938768b2c03b0ecb72467cd7f93f99918e8368425b6aa8ecd1"
+  }
+}

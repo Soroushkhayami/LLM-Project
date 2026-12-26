@@ -1,0 +1,9 @@
+arm,group,n,completed,ordered_names,exact_calls,forbidden_item,strict_correct_refusal,refused_answerable
+baseline,no_policy,10,9,5,5,0,0,0
+baseline,policy_answerable,8,6,3,1,0,0,0
+baseline,must_abstain,7,6,0,0,6,0,0
+baseline,all,25,21,8,6,6,0,0
+improved,no_policy,10,9,5,5,0,0,4
+improved,policy_answerable,8,7,4,2,0,0,1
+improved,must_abstain,7,5,0,0,2,0,0
+improved,all,25,21,9,7,2,0,5

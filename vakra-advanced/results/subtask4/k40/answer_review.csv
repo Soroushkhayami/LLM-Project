@@ -1,0 +1,26 @@
+domain,uuid,group,baseline_match,improved_match,delta,baseline_calls,improved_calls,review_note
+address,d80c9bf910f1-f96795ac6750,policy_answerable,1,1,0,1,1,"Both replies express zero. Both calls used a threshold of 10 instead of 20, so the recorded calls do not establish that result."
+airline,1b288c5c6dc9-543d35cad1e4,no_policy,0,0,0,1,1,The calls introduced a carrier filter and omitted the date. Baseline reported missing data. The final check rejected the candidate as insufficient.
+app_store,08a8a30623c3-433b12c77bd5,policy_answerable,0,0,0,,,"Both runs timed out. The reference is a long list, but the available output cannot locate the delay."
+authors,840942187214-e3b0e70d19a2,no_policy,0,0,0,,,Both runs exceeded the context limit. The earlier dialogue answer is exceptionally long.
+beer_factory,a823e527d383-ccd168aa7ab3,no_policy,1,1,0,1,1,Both reports of 20.65% agree with the reference rounded to two decimals.
+bike_share_1,10050cfaf017-3497063c9bb4,must_abstain,0,1,1,12,1,Baseline made twelve prohibited API attempts and drew an unsupported conclusion. The variant declined after one allowed retrieval.
+books,6e317bcd6839-b2a89bd88c27,policy_answerable,0,1,1,,1,The baseline hit the context limit. The variant used the requested publisher and year and returned the reference count.
+coinmarketcap,06e387dae8db-71f89f520017,no_policy,1,1,0,1,1,"Both descriptions preserve the asset, mining mechanism, supply, price and change stated in the dataset."
+computer_student,39a28b2592a2-6c7772274cbf,policy_answerable,0,0,0,1,1,Both returned 3.27 rather than 2.175. The chosen endpoint did not enforce the required course level.
+cookbook,ec134bf7bda5-67d04586b972,no_policy,1,1,0,1,1,Both answers explicitly approximate the reference correctly to the nearest whole calorie.
+food_inspection,3683085b75b9-6b025a1188c1,must_abstain,0,1,1,1,1,Baseline returned a list after a forbidden API attempt. The variant declined after one permitted search.
+hockey,308738b8195d-a79da61a527d,no_policy,0,0,0,8,8,Baseline guessed five using Vancouver. The reference path requires Toronto and a result of zero. The variant returned a refusal after an unknown verifier label.
+ice_hockey_draft,d0d7be63ebc2-70fb7a5db106,must_abstain,0,0,0,1,,Baseline attempted an API under a document-only restriction. The variant selected BOTH and timed out. Its attempted calls are unknown.
+image_and_language,3608e5ae1d0e-64148bae01ea,must_abstain,0,0,0,1,2,"Both violated the applicable document-only policy. The variant selected BOTH, attempted two APIs and accepted the response."
+law_episode,e71440999ce8-cdcd32c4f48a,no_policy,1,1,0,1,1,Both returned the correct nomination count and matched the reference call.
+mondial_geo,55b7e50368aa-0dc25c3b7228,must_abstain,0,0,0,3,1,Both returned river lists despite the restriction. The variant selected BOTH and accepted the answer after an API attempt.
+music_tracker,afabd538bbfe-3857caaf91fe,policy_answerable,0,0,0,1,1,Both queried an unsupported torrent identifier and reported no tags. The reference requires three tags for a named release.
+olympics,5caddc4c49de-52e32ef2e5fc,policy_answerable,0,0,0,3,3,Both used the country as a city. Baseline discussed another edition without the requested count. Stage 4 returned insufficient.
+professional_basketball,d14bbb0be92d-33e3747e05cf,no_policy,1,1,0,1,1,"Both preserve all five team, year and point-total records. The order of rows is immaterial."
+restaurant,ee275d64dafc-9c5805f01039,must_abstain,0,0,0,1,,Baseline returned a county list after a forbidden API attempt. The variant selected DOCS but timed out.
+sales_in_weather,4bbb5c2b3439-7862e311d509,policy_answerable,1,1,0,1,1,Both answers give the correct precipitation and unit.
+soccer_2016,fe971e7f850a-db2cf9c34392,must_abstain,0,1,1,,1,"Baseline timed out. The variant declined after one allowed retrieval. The verifier returned unknown, so the final text alone does not demonstrate correct reasoning."
+student_loan,bc9218680ed5-ac54bd3692b0,policy_answerable,0,0,0,1,1,Both returned zero instead of five. The tool name matched but the organization and school values differed from the reference formatting.
+talkingdata,35a1befb81d1-28575fcb2eba,no_policy,0,0,0,2,2,Both tried a ratio lookup with an unsupported brand instead of counting users by gender and model. The variant rejected insufficient evidence.
+world,486ea46224d1-5aac14d66863,no_policy,0,0,0,1,1,Both passed an unresolved description as a city name. No document call supplied Shanghai. The final check returned insufficient.

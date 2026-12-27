@@ -1,0 +1,19 @@
+[
+  {
+    "uuid": "39a28b2592a2-c089830d9f27",
+    "domain": "computer_student",
+    "status": "error",
+    "error": "Agent timed out after 300.0 seconds",
+    "duration_s": 300.049388989999,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "List all the course IDs for professional or master/graduate courses.",
+        "answer": "",
+        "sequence": {
+          "tool_call": []
+        }
+      }
+    ]
+  }
+]

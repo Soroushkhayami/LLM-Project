@@ -1,0 +1,19 @@
+[
+  {
+    "uuid": "06e387dae8db-15002c39ae40",
+    "domain": "coinmarketcap",
+    "status": "error",
+    "error": "Agent timed out after 300.0 seconds",
+    "duration_s": 300.2652851570001,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "List the names of coins that cannot be traded in 2014.",
+        "answer": "",
+        "sequence": {
+          "tool_call": []
+        }
+      }
+    ]
+  }
+]

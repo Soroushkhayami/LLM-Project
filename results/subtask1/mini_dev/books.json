@@ -1,0 +1,19 @@
+[
+  {
+    "uuid": "6e317bcd6839-8f174b8bf941",
+    "domain": "books",
+    "status": "error",
+    "error": "ValidationError 1 validation error for AIMessage\ntool_calls.1.args\n  Input should be a valid dictionary [type=dict_type, input_value=[['filtered_retrieved_ord...count', 'order_id'], {}], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/dict_type",
+    "duration_s": 14.032667549000507,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "How many books were ordered in the last month of the year 2020?",
+        "answer": "",
+        "sequence": {
+          "tool_call": []
+        }
+      }
+    ]
+  }
+]

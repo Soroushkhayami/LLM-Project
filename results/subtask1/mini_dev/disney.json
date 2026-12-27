@@ -1,0 +1,19 @@
+[
+  {
+    "uuid": "34a533dfd727-1bd5ad982571",
+    "domain": "disney",
+    "status": "error",
+    "error": "Agent timed out after 300.0 seconds",
+    "duration_s": 300.18155851700067,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "How many horror movies are there?",
+        "answer": "",
+        "sequence": {
+          "tool_call": []
+        }
+      }
+    ]
+  }
+]

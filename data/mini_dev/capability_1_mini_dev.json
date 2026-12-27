@@ -1,314 +1,127 @@
 [
   {
-    "uuid": "fe971e7f850a-50a120074e10",
-    "domain": "soccer_2016",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "For how many times has player no.41 won the \"man of the match\" award?"
-        }
-      ]
-    }
+    "uuid": "55b7e50368aa-a06e76a0726d",
+    "domain": "mondial_geo",
+    "stratum": "slot"
   },
   {
-    "uuid": "fe971e7f850a-a5f491ddb001",
-    "domain": "soccer_2016",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "Please list the IDs of all the matches in the year 2008."
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "fe971e7f850a-0c78480e1e4c",
-    "domain": "soccer_2016",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "Which country is the oldest player from?"
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "fe971e7f850a-8e56a89d2cac",
-    "domain": "soccer_2016",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "Please list the names of the players who use the right hand as their batting hand and are from Australia."
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "912d5f84749d-d2c0982ba770",
-    "domain": "genes",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "For the genes that are located in the plasma membrane, please list their number of chromosomes."
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "912d5f84749d-312780d3b08b",
-    "domain": "genes",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "How many non-essential genes are located in the nucleus?"
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "912d5f84749d-2cae827e21f0",
-    "domain": "genes",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "Please list the location of the genes that have the most chromosomes."
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "912d5f84749d-1c4e380e14a8",
-    "domain": "genes",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "What are the functions of the pair of genes that have the lowest expression correlation score?"
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "3e2b8f7655a2-2a2dbf31ec8b",
-    "domain": "trains",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "How many trains are there that run in the east direction?"
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "3e2b8f7655a2-4d6b7914ec48",
-    "domain": "trains",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "How many cars are there on train no.1?"
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "3e2b8f7655a2-15ce047f309f",
-    "domain": "trains",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "How many cars on train no.1 have the roof open?"
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "3e2b8f7655a2-4c991a959c9a",
-    "domain": "trains",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "Please list the IDs of all the cars on train no.1 that have 2 wheels."
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "1f58b1e965af-4c0c5ef5f800",
-    "domain": "cars",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "Among the cars with 8 cylinders, what is the name of the one that's the most expensive?"
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "1f58b1e965af-c8c0ee76f1fe",
-    "domain": "cars",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "Among the cars over 3000lbs, how many of them cost less than $30000?"
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "1f58b1e965af-49f2b72eddcb",
-    "domain": "cars",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "What is the acceleration of the most expensive car?"
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "1f58b1e965af-01d20bb1cfe7",
-    "domain": "cars",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "How much US dollars does a Ford Torino cost?"
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "398991009da1-cbeb409ebf12",
-    "domain": "menu",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "Among all the dishes that were once free, what is the name of the dish that had appeared on most menus?"
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "398991009da1-6724e3910981",
-    "domain": "menu",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "How many menus with the name \"Waldorf Astoria\" have 4 pages?"
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "398991009da1-6cb7f45c3021",
-    "domain": "menu",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "Please list the prices of the dish \"Clear green turtle\" on every menu page it appeared on."
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "398991009da1-bf85ff5e73c7",
-    "domain": "menu",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "What is the highest price of the dish \"Clear green turtle\" on a menu page?"
-        }
-      ]
-    }
-  },
-  {
-    "uuid": "6e317bcd6839-61938482e0e1",
+    "uuid": "6e317bcd6839-8f174b8bf941",
     "domain": "books",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "Among the books published by publisher ID 1929, how many of them have over 500 pages?"
-        }
-      ]
-    }
+    "stratum": "slot"
   },
   {
-    "uuid": "6e317bcd6839-188808fc950e",
-    "domain": "books",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "What is the publication date of the book with the most pages?"
-        }
-      ]
-    }
+    "uuid": "39a28b2592a2-c089830d9f27",
+    "domain": "computer_student",
+    "stratum": "slot"
   },
   {
-    "uuid": "6e317bcd6839-4d1bb0884650",
-    "domain": "books",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "What is the name of the publisher of the book \"The Illuminati\"?"
-        }
-      ]
-    }
+    "uuid": "ee275d64dafc-2507f0fbbcca",
+    "domain": "restaurant",
+    "stratum": "slot"
   },
   {
-    "uuid": "6e317bcd6839-e63d574860b0",
-    "domain": "books",
-    "num_turns": 1,
-    "dialogue": {
-      "turns": [
-        {
-          "turn_id": 0,
-          "query": "How many books were published by publisher \"Thomas Nelson\"?"
-        }
-      ]
-    }
+    "uuid": "06e387dae8db-15002c39ae40",
+    "domain": "coinmarketcap",
+    "stratum": "slot"
+  },
+  {
+    "uuid": "6d05804bb8d7-ce9c739adff4",
+    "domain": "european_football_1",
+    "stratum": "slot"
+  },
+  {
+    "uuid": "1b288c5c6dc9-4b1523dfe516",
+    "domain": "airline",
+    "stratum": "slot"
+  },
+  {
+    "uuid": "afabd538bbfe-b95775431438",
+    "domain": "music_tracker",
+    "stratum": "slot"
+  },
+  {
+    "uuid": "398991009da1-46b627593b44",
+    "domain": "menu",
+    "stratum": "slot"
+  },
+  {
+    "uuid": "e71440999ce8-0cabbb1b3885",
+    "domain": "law_episode",
+    "stratum": "slot"
+  },
+  {
+    "uuid": "d80c9bf910f1-7b744d74a88a",
+    "domain": "address",
+    "stratum": "slot"
+  },
+  {
+    "uuid": "adba6c0ec8a8-ed30570addcf",
+    "domain": "university",
+    "stratum": "slot"
+  },
+  {
+    "uuid": "840942187214-2831cfb2d99a",
+    "domain": "authors",
+    "stratum": "sel"
+  },
+  {
+    "uuid": "2ffd766bcf59-bbadd6012d19",
+    "domain": "world_development_indicators",
+    "stratum": "sel"
+  },
+  {
+    "uuid": "ac8f8d8803cd-ff24d176e3af",
+    "domain": "shakespeare",
+    "stratum": "sel"
+  },
+  {
+    "uuid": "1960f609e439-e2b0d07a9c7c",
+    "domain": "codebase_comments",
+    "stratum": "sel"
+  },
+  {
+    "uuid": "fe971e7f850a-7ea21d155f66",
+    "domain": "soccer_2016",
+    "stratum": "sel"
+  },
+  {
+    "uuid": "35a1befb81d1-1bd0be018db0",
+    "domain": "talkingdata",
+    "stratum": "sel"
+  },
+  {
+    "uuid": "5661cd917583-3db42fe063eb",
+    "domain": "book_publishing_company",
+    "stratum": "sel"
+  },
+  {
+    "uuid": "486ea46224d1-c6678e44d30a",
+    "domain": "world",
+    "stratum": "sel"
+  },
+  {
+    "uuid": "34a533dfd727-1bd5ad982571",
+    "domain": "disney",
+    "stratum": "sel"
+  },
+  {
+    "uuid": "5caddc4c49de-95b66cea17d7",
+    "domain": "olympics",
+    "stratum": "sel"
+  },
+  {
+    "uuid": "10050cfaf017-e0a24798f9e8",
+    "domain": "bike_share_1",
+    "stratum": "sel"
+  },
+  {
+    "uuid": "1f58b1e965af-29698d7878a1",
+    "domain": "cars",
+    "stratum": "sel"
+  },
+  {
+    "uuid": "a823e527d383-640fed4063ec",
+    "domain": "beer_factory",
+    "stratum": "sel"
   }
 ]

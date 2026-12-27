@@ -1,0 +1,13 @@
+{
+  "started": "2026-12-27T13:20:00+01:00",
+  "evaluator": "VAKRA evaluator/evaluator.py",
+  "vakra_commit": "0e42cfd095692ea95248c8bd7afab963a0ba865b",
+  "capability_name": "capability_bi_apis",
+  "split": "mini_dev",
+  "judge_model": "openai/gpt-oss-120b",
+  "judge_backend": "groq",
+  "judge_temperature": 0,
+  "k": 1,
+  "predictions": "results/subtask1/mini_dev",
+  "command": "bash scripts/evaluate_subtask1_mini_dev.sh"
+}

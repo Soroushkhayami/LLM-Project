@@ -1,0 +1,19 @@
+[
+  {
+    "uuid": "6d05804bb8d7-ce9c739adff4",
+    "domain": "european_football_1",
+    "status": "error",
+    "error": "Agent timed out after 300.0 seconds",
+    "duration_s": 300.1794217630013,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "What's the name of the football division in the Netherlands?",
+        "answer": "",
+        "sequence": {
+          "tool_call": []
+        }
+      }
+    ]
+  }
+]

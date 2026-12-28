@@ -23,7 +23,7 @@ set has not been used for results.
 | S1-2 | 12-27 | 1 | Corrected failure analysis of `soccer_2016` #5 | done |
 | S1-3 | 12-28 | 1 | `max_tokens` experiment | requested |
 | S1-4 | 12-28 | 1 | Full-result check | proposed, test requested |
-| S1-5 | 12-28 | 1 | Handle tool calls written as text | proposed |
+| S1-5 | 12-28 | 1 | Handle tool calls written as text | proposed, test requested if it remains after G3 |
 | S1-6 | 12-28 | 1 | Show argument names and real column values | names on hold (G3), test of values requested |
 | S2-1 | 12-25 | 2 | Hybrid RRF tool shortlister | done |
 | S2-2 | 12-25 | 2 | `compact_observation` for long outputs | done, fix requested |
@@ -145,10 +145,46 @@ Subtask 3 has no changes yet.
 - **Source:** [comment on issue 1](https://github.com/Soroushkhayami/LLM-Project/issues/1#issuecomment-8159229564).
 
 ### S1-5. Tool calls written as text
+- **Problem:** the model writes a tool call as text, no tool runs, and the agent takes
+  the text as the final answer. If one call in a reply has broken JSON, vLLM's `hermes`
+  parser turns all calls in that reply into text. There is no error message.
+- **Evidence:** 7 of the 18 answers in his two runs (25 + 10 questions) are a tool call
+  written as text.
 
-| ID | Problem | Proposal | Review |
-|---|---|---|---|
-| S1-5 | `world`: tool calls returned as text, no tool ran | Send them back to the tool executor | Ask for one valid call instead of running the text, at most twice |
+  | Form | Count |
+  |---|---|
+  | Broken JSON inside the `<tool_call>` tag | 4 |
+  | A `json` code block instead of the tag | 2 |
+  | Call cut off in the middle | 1 |
+
+- **Likely cause:** G3, not the model. 6 of the 7 contain `config`, which comes from the
+  `mcp` problem. In [Retry, Repeat or Quit](https://arxiv.org/abs/2612.08648)
+  (Table VIII), Qwen2.5-7B wrote 0.0% of its calls as text.
+- **Related error:** arguments sent as a list crash the run (`ValidationError`): `books`
+  in subtask 1, and 7 of 24 (baseline) and 4 of 24 questions in subtask 2. The error is
+  raised inside the model call, so a check on the final answer alone would miss it.
+- **His proposal:** send the text back to the tool executor. **Review:** ask for one
+  valid call instead of running the text.
+- **Hypothesis:** a precise error and at most two retries recover some of these questions.
+- **Planned test, same questions:** **A** new baseline after G3 (shared with S1-3, S1-4
+  and S1-6), and stop if the error is almost gone; **B** precise error, at most two
+  retries; **C** automatic repair, only as a comparison. If C is ever used, the report
+  must say so.
+- **Report for each run:** text calls and list crashes, how many were recovered, Gnd, time.
+- **Limits:** only 2 of the 25 questions ended this way, plus `books`, so Gnd can hardly
+  change. The count may rise once the 13 timeouts are fixed. A low `max_tokens` (S1-3)
+  can also cut a call in half, so keep the same limit in all runs.
+- **VAKRA's own fallback does not help:** it is off in capability 1, works only if no
+  tool was called before, and returns the raw tool output as the answer. It would have
+  helped in none of the 7 cases.
+- **References:** [The Parser Is Part of the Agent](https://neurips.cc/virtual/2026/171301)
+  (silent repair can inflate the score, a schema fix worked better),
+  [Retry, Repeat or Quit](https://arxiv.org/abs/2612.08648) (precise errors beat generic
+  ones), [Feedback That Backfires](https://arxiv.org/abs/2608.23651) (very small models
+  repeat failed calls). None tests VAKRA.
+- **Result:** not tested. The silent failure and the list crash were reproduced with a
+  fake model server.
+- **Source:** [comment on issue 1](https://github.com/Soroushkhayami/LLM-Project/issues/1#issuecomment-8159647437).
 
 ### S1-6. Argument names and real column values
 Two separate ideas.

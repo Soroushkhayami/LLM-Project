@@ -19,15 +19,19 @@ set has not been used for results.
 | G3 | 12-28 | all | Keep `mcp` below version 2 | setup script done, reruns requested |
 | G4 | 12-28 | all | Write a short note for every change | requested |
 | G5 | 12-26 | 1, 4 | Official evaluator with `gpt-oss-120b` | done in 1, requested in 4 |
+| G6 | 12-28 | all | Checked the dataset numbers for the report | done |
+| G7 | 12-28 | all | Use one VAKRA version for everyone | proposed |
 | S1-1 | 12-27 | 1 | Baseline rerun on the shared questions | done, may need a rerun (G3) |
 | S1-2 | 12-27 | 1 | Corrected failure analysis of `soccer_2016` #5 | done |
 | S1-3 | 12-28 | 1 | `max_tokens` experiment | requested |
 | S1-4 | 12-28 | 1 | Full-result check | proposed, test requested |
 | S1-5 | 12-28 | 1 | Handle tool calls written as text | proposed, test requested if it remains after G3 |
 | S1-6 | 12-28 | 1 | Show argument names and real column values | names on hold (G3), test of values requested |
+| S1-7 | 12-27 | 1 | Limit on repeated tool calls | proposed, not analysed yet |
 | S2-1 | 12-25 | 2 | Hybrid RRF tool shortlister | done |
 | S2-2 | 12-25 | 2 | `compact_observation` for long outputs | done, fix requested |
 | S2-3 | 12-25 | 2 | Rerun on the shared set, independent judge | requested |
+| S3-1 | 12-28 | 3 | Corrected the number of calls per question | done |
 | S4-1 | 12-26 | 4 | Deliver the policy text (IBM bug) | done |
 | S4-2 | 12-26 | 4 | Remove forbidden tools before the agent starts | done |
 | S4-3 | 12-26 | 4 | Final check, refuse if not supported | done |
@@ -36,7 +40,7 @@ set has not been used for results.
 | S4-6 | 12-26 | 4 | Separate test of each change | requested |
 | S4-7 | 12-26 | 4 | Fix document tool names in `score.py` | requested |
 
-Subtask 3 has no changes yet.
+Subtask 3 has no agent changes yet.
 
 ## All subtasks
 
@@ -51,6 +55,20 @@ Subtask 3 has no changes yet.
 ### G2. Save the settings of every run
 - **Change:** a config file with model, settings, question IDs and file hashes.
 - **Based on:** Soroush's `config.json`; [arXiv:2605.23950](https://arxiv.org/abs/2605.23950).
+- **Settings of the saved runs.** They differ, so don't compare scores between subtasks:
+
+  | | Subtask 1 | Subtask 2 | Subtask 4 |
+  |---|---|---|---|
+  | Questions | 25 `mini_dev` | 24 own | 25 `mini_dev` |
+  | Tools shown to the model | 40 | 20 | 40 |
+  | Time limit per question | 300 s | 120 s (script default) | 300 s |
+  | Step limit | not set (VAKRA default) | 8 (script default) | not set (VAKRA default) |
+  | Graded by | official, `gpt-oss-120b` | official, Qwen as judge | hand |
+  | Questions without an answer | 14/25 | 9/24, then 5/24 | 4/25 in both runs |
+  | VAKRA commit | `0e42cfd` | `565784f` | not recorded |
+  | `mcp` version | not recorded | not recorded | not recorded, has the alias (G3) |
+
+  The model is the same everywhere: `Qwen/Qwen2.5-7B-Instruct-AWQ`, temperature 0.
 
 ### G3. `mcp` 2.x hides the argument names
 - **Problem:** VAKRA (commit `0e42cfd`) reads `inputSchema`, which `mcp` 2.x
@@ -77,6 +95,31 @@ Subtask 3 has no changes yet.
 - **Change:** `openai/gpt-oss-120b`, the judge VAKRA uses, with `--k 1`.
 - **Open:** VAKRA's policy check is off, because its file is not public.
 
+### G6. Dataset numbers for the report
+IBM's sources do not always agree. Checked on 2026-12-28, dataset revision `563d9cd`.
+
+| Number | Sources | For the report |
+|---|---|---|
+| Subtask 3, tuning questions | 346 in the paper and on the dataset page, **339 in the files** | 339 for our work, and mention the published 346 |
+| Subtask 1, test questions | 1,946 in the paper (Table 2), 2,077 in the README and on the dataset page | name the source |
+| Subtask 4, test questions | 644 in Table 2 and the README, 664 in the paper's text | 644 |
+| Subtask 3, calls per question | 1 to 3 in the README, 2 to 5 in the paper's text | see S3-1 |
+
+- The other tuning sizes match the files: 1,324, 1,860 and 898.
+- The test questions are in a gated dataset, so we have not checked the test numbers. IBM
+  plans the SemEval test release for January 10, 2027 (VAKRA README).
+- Our README and the issue texts use the paper's numbers (346 and 1,946).
+
+### G7. One VAKRA version for everyone
+- **Problem:** our setup script installs the newest VAKRA, so versions differ (table in G2).
+- **Why it matters:** before `565784f` (2026-12-22), choosing the domain `world` also showed
+  147 tools of `world_development_indicators`
+  ([IBM issue 78](https://github.com/IBM/vakra/issues/78)). `mini_dev` has one `world`
+  question in each of subtasks 2, 3 and 4. Subtask 1 uses a different tool server.
+- **Proposal:** fix one commit in the setup script. Old installs also need a new Docker
+  image, because the tools run inside it.
+- **Result:** not done. The effect on our scores is unknown.
+
 ## Subtask 1: API chaining (Mohammadreza)
 
 ### S1-1. Baseline on the shared questions
@@ -89,6 +132,8 @@ Subtask 3 has no changes yet.
 - **Main failure:** 13 of 25 questions reached the 300 s limit. In 7 of them one
   request also got an HTTP 524 from the tunnel, so the score partly reflects the setup.
 - **Caution:** if G3 applies, these are not valid baseline numbers.
+- **Changed decision:** we first asked him to keep this baseline and to try `max_tokens` on
+  7 questions only. After G3 we asked for a new baseline and a test on all 25 (S1-3).
 - **Source:** `origin/issue-1`, commit `a0a20ac`.
 
 ### S1-2. Corrected failure analysis
@@ -230,8 +275,20 @@ Two separate ideas.
 - **Result:** not tested.
 - **Source:** [comment on issue 1](https://github.com/Soroushkhayami/LLM-Project/issues/1#issuecomment-8159416541).
 
-He also proposed limiting repeated tool calls. He was asked to add references to all
-four of his proposals.
+### S1-7. Limit on repeated tool calls
+- **Problem:** in 6 of the 13 timeouts there was no server error. The model replied 20 to
+  45 times in 300 s without finishing. Example: `disney` needs only a filter and a count.
+- **His proposal:** stop repeated calls. VAKRA sets no step limit by default.
+- **Hint, not proof:** subtask 2 used an 8-step limit and had no timeouts in 48 runs; 3 runs
+  reached the limit. The questions and tools were different.
+- **Unknown:** the arguments of timed-out questions are not saved, so we cannot say which
+  calls were repeated. G3 may also be part of the cause.
+- **Reference:** [Retry, Repeat or Quit](https://arxiv.org/abs/2612.08648): a loop guard did
+  not change success significantly.
+- **Result:** not analysed and not tested yet.
+- **Source:** `results/subtask1/mini_dev_analysis.md` on `origin/issue-1`.
+
+He was asked to add references to all four of his proposals.
 
 ## Subtask 2: Tool selection (Majid)
 
@@ -253,6 +310,29 @@ four of his proposals.
 
 No results yet. The `mcp` warning (G3) was posted before the baseline.
 
+### S3-1. Number of calls per question
+- **Raised by:** Satine-Ayan. Issue 3 said 2 to 5 calls, VAKRA's README says 1 to 3.
+- **Cause:** our text matched the paper, which says 2 to 5 for the test set. The paper's own
+  Figure 4 also shows 79 test questions with only one call.
+- **Real numbers:**
+
+  | Questions | 1 call | 2 calls | 3 or more | Source |
+  |---|---|---|---|---|
+  | `mini_dev` (25) | 1 | 22 | 2 | counted |
+  | Tuning without `final` (289) | 7 (2%) | 266 (92%) | 16 (6%), all exactly 3 | counted |
+  | Test (869) | 79 (9%) | 681 (78%) | 109 (13%), at most 5 calls | paper, Figure 4 and Table 2 |
+
+- **4 or 5 calls are very rare:** at most about 8 of the 869 test questions. This is our
+  calculation from the average of 2.04 calls, not a published number.
+- **For the agent:** don't fix the number of calls, and judge "stopped too early" against
+  each question's reference.
+- **For the report:** the test set has about twice the share of long chains, and they are
+  harder. Qwen2.5-72B drops from about 40% (1 call) to 19% (2) and 12% (3 or more), read
+  from the chart in Figure 3. With 2 long chains, `mini_dev` cannot show progress on them.
+- **Change:** issue 3 corrected.
+- **Source:** [comment on issue 3](https://github.com/Soroushkhayami/LLM-Project/issues/3#issuecomment-8162000262);
+  [VAKRA paper](https://arxiv.org/abs/2608.12282).
+
 ## Subtask 4: Multi-source and policy (Soroush)
 
 ### S4-1 to S4-3. Policy delivery, tool filtering, final check
@@ -265,7 +345,17 @@ No results yet. The `mcp` warning (G3) was posted before the baseline.
 | Questions with a forbidden attempt | 6 | 2 |
 
 - **IBM bug:** for single-turn questions the agent never receives the policy text.
-  Confirmed in `agents/agent_interface.py`.
+  Confirmed in `agents/agent_interface.py`. It affects 143 of the 403 tuning questions with
+  a policy, and 7 of 15 in `mini_dev`. All 7 are questions that must be refused.
+- **Delivery alone did not help:** in a separate pilot (10 tools, 6 steps, 180 s), restoring
+  the policy text gave 0/7 correct refusals before and after. Don't mix the pilot with the
+  table above.
+- **Where the gain comes from:** `bike_share_1`, `food_inspection` and `soccer_2016` are new
+  correct refusals, `books` is a new correct answer. The baseline had crashed or timed out
+  on `books` and `soccer_2016`, and in `soccer_2016` the check gave no valid label. So
+  answerable questions only went from 7/18 to 8/18.
+- **Needless refusals:** `airline`, `hockey`, `olympics`, `talkingdata` and `world`. The
+  baseline had all five wrong too, so no correct answer was lost.
 - **Caution:** 4 questions improved and none got worse (exact McNemar p = 0.125),
   so chance cannot be ruled out. The three changes were tested together. There is
   no official score yet.

@@ -24,7 +24,7 @@ set has not been used for results.
 | S1-3 | 12-28 | 1 | `max_tokens` experiment | requested |
 | S1-4 | 12-28 | 1 | Full-result check | proposed, test requested |
 | S1-5 | 12-28 | 1 | Handle tool calls written as text | proposed |
-| S1-6 | 12-28 | 1 | Show argument names and real column values | proposed, on hold |
+| S1-6 | 12-28 | 1 | Show argument names and real column values | names on hold (G3), test of values requested |
 | S2-1 | 12-25 | 2 | Hybrid RRF tool shortlister | done |
 | S2-2 | 12-25 | 2 | `compact_observation` for long outputs | done, fix requested |
 | S2-3 | 12-25 | 2 | Rerun on the shared set, independent judge | requested |
@@ -144,12 +144,55 @@ Subtask 3 has no changes yet.
 - **Result:** not tested. Call it a promising hypothesis, not an improvement.
 - **Source:** [comment on issue 1](https://github.com/Soroushkhayami/LLM-Project/issues/1#issuecomment-8159229564).
 
-### S1-5 and S1-6. Other proposed agent changes
+### S1-5. Tool calls written as text
 
 | ID | Problem | Proposal | Review |
 |---|---|---|---|
 | S1-5 | `world`: tool calls returned as text, no tool ran | Send them back to the tool executor | Ask for one valid call instead of running the text, at most twice |
-| S1-6 | `talkingdata`: "Finance" instead of "Financial Information" | Show exact names and real values | Wait: G3 may fix the names, and VAKRA already lists the columns |
+
+### S1-6. Argument names and real column values
+Two separate ideas.
+
+**Names: on hold until G3 is checked**
+- **Problem:** 17 questions in his two runs have recorded calls. In 7 of them the
+  model sent empty arguments or invented names (`column`, `column_name`, `where`).
+- **Why wait:** in the [VAKRA paper](https://arxiv.org/abs/2608.12282) (Table 4),
+  Qwen-2.5-72B loses only 1.7 to 2.0 points between Tool and ArgN in capability 1.
+  VAKRA also lists the valid columns when a column name is wrong.
+
+**Values: test requested**
+- **Problem:** VAKRA gives no hint when a value is wrong. Examples: "Finance" instead
+  of "Financial Information" (`talkingdata`), "1993" instead of a full sentence
+  (`world_development_indicators`), "Right" instead of "Right-hand bat"
+  (`soccer_2016` #4, first test). In `talkingdata` the right value was in the
+  question, and "Finance" also exists, so the filter returned 2,208 rows.
+- **Hypothesis:** showing the real values closest to the question, before the call,
+  improves ArgV, mainly in SLOT.
+
+  | Qwen-2.5-72B (paper) | Tool | ArgN | ArgV |
+  |---|---|---|---|
+  | SEL | 43.0 | 41.0 | 41.0 |
+  | SLOT | 78.7 | 77.0 | 51.5 |
+
+- **Planned test, same questions:** **A** new baseline after G3 (shared with S1-3 and
+  S1-4); **B** compare question phrases with the text columns and show at most 3 to 5
+  close values per column; **C** show close values only when a filter returns 0 rows.
+  C is cheaper but would miss "Finance".
+- **Fairness:** get the values with VAKRA's own tools, never from the reference
+  answers, and count the extra calls.
+- **Report for each run:** ArgV first, then Gnd, time and tokens, separately for SLOT
+  and SEL.
+- **Limits:** only 2 clear value errors in the 25 questions, but the calls of the 13
+  timed-out questions were not saved. There are only 12 SLOT questions, so more are
+  needed from the training data, outside `mini_dev` and `final`.
+- **References:** text-to-SQL work is close, because VAKRA is built from the BIRD
+  databases. [MAG-SQL](https://arxiv.org/abs/2408.07930) (value retrieval helps, but
+  little), [DIVER](https://arxiv.org/abs/2602.12064) (value linking),
+  [CHESS](https://arxiv.org/abs/2405.16755) (too much context hurts),
+  [The Constraint Tax](https://arxiv.org/abs/2605.26128) (forced schemas can hurt small
+  models). None tests this idea on VAKRA with our model.
+- **Result:** not tested.
+- **Source:** [comment on issue 1](https://github.com/Soroushkhayami/LLM-Project/issues/1#issuecomment-8159416541).
 
 He also proposed limiting repeated tool calls. He was asked to add references to all
 four of his proposals.

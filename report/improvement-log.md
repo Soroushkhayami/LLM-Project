@@ -22,7 +22,7 @@ set has not been used for results.
 | S1-1 | 12-27 | 1 | Baseline rerun on the shared questions | done, may need a rerun (G3) |
 | S1-2 | 12-27 | 1 | Corrected failure analysis of `soccer_2016` #5 | done |
 | S1-3 | 12-28 | 1 | `max_tokens` experiment | requested |
-| S1-4 | 12-28 | 1 | Full-result check | proposed |
+| S1-4 | 12-28 | 1 | Full-result check | proposed, test requested |
 | S1-5 | 12-28 | 1 | Handle tool calls written as text | proposed |
 | S1-6 | 12-28 | 1 | Show argument names and real column values | proposed, on hold |
 | S2-1 | 12-25 | 2 | Hybrid RRF tool shortlister | done |
@@ -106,15 +106,53 @@ Subtask 3 has no changes yet.
   [Correct Chains, Wrong Answers](https://arxiv.org/abs/2604.13065). None tests
   VAKRA or a limit of 1024.
 
-### S1-4 to S1-6. Proposed agent changes
+### S1-4. Full-result check
+- **Problem:** after each table step the model gets only a label, the row count and
+  the first 3 values, and it treats this preview as the full answer. Example:
+  `music_tracker`, 3 of 55 releases.
+- **Hypothesis:** if the final answer is blocked until the full list is retrieved,
+  more list questions will be correct.
+- **Evidence in the 25-question run (S1-1):** five list questions finished, and none
+  of them retrieved the list.
+
+  | Question | Values in the reference | Result |
+  |---|---|---|
+  | `beer_factory`, `mondial_geo` | 2 each | both correct |
+  | `cars` | 4 | wrong |
+  | `soccer_2016` | 11 | wrong |
+  | `music_tracker` | 55 | wrong |
+
+- **Caution:** five cases are few (Fisher's exact test, p = 0.10). `cars` is
+  debatable ("USA" against "USA" four times), and in `soccer_2016` the
+  `select_unique_values` calls kept failing. G3 may also be part of the cause.
+- **Possible gain:** 8 of the 25 reference answers have more than 3 values, but 5 of
+  those questions timed out. So at most 3 questions could improve now.
+- **Rule:** "more than 3 rows" alone is too simple. Skip count questions and
+  questions where the first row of a sorted table is enough.
+- **Planned test, same questions:** **A** new baseline after G3 (shared with S1-3);
+  **B** only add "Showing 3 of 55 rows" to the preview; **C** a check in code that
+  asks the model once to retrieve the list. If B is enough, C is not needed.
+- **Report for each run:** Gnd, share of correct values in the answer, extra calls
+  and time, answers that became wrong. Gnd alone is not enough: if the retrieved
+  list matches the reference, the evaluator skips the correctness judge.
+- **Sample size:** at least 6 of the 25 must improve and none get worse for p < 0.05
+  (exact McNemar test), but only 8 can benefit. More list questions from the training
+  data are needed, outside `mini_dev` and `final`.
+- **References:** [Agents Don't Paginate](https://arxiv.org/abs/2608.26130),
+  [When Tools Fail, Agents Fabricate](https://arxiv.org/abs/2611.28341),
+  [Evidence-Carrying Termination](https://arxiv.org/abs/2608.23623). None tests VAKRA.
+- **Result:** not tested. Call it a promising hypothesis, not an improvement.
+- **Source:** [comment on issue 1](https://github.com/Soroushkhayami/LLM-Project/issues/1#issuecomment-8159229564).
+
+### S1-5 and S1-6. Other proposed agent changes
 
 | ID | Problem | Proposal | Review |
 |---|---|---|---|
-| S1-4 | `music_tracker`: 3 of 55 releases, read from the preview | Retrieve the full result before answering | Good; skip it for count questions |
 | S1-5 | `world`: tool calls returned as text, no tool ran | Send them back to the tool executor | Ask for one valid call instead of running the text, at most twice |
 | S1-6 | `talkingdata`: "Finance" instead of "Financial Information" | Show exact names and real values | Wait: G3 may fix the names, and VAKRA already lists the columns |
 
-He also proposed limiting repeated tool calls. References for these four were requested.
+He also proposed limiting repeated tool calls. He was asked to add references to all
+four of his proposals.
 
 ## Subtask 2: Tool selection (Majid)
 

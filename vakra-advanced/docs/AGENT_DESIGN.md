@@ -37,3 +37,23 @@ as clearer tool descriptions. That part is still open.
 ## Not now
 
 Fine-tuning (QLoRA), until we know what the stages achieve without it.
+
+## References
+
+Benchmark:
+- A. R. Naik et al., "VAKRA: Evaluating Multi-Hop Reasoning Across APIs and Retrieval Under Tool-Use Policies," 2026. [arXiv:2608.12282](https://arxiv.org/abs/2608.12282)
+
+Stage 1, policy check:
+- C. Winston, C. Winston, and R. Just, "Solver-Aided Verification of Policy Compliance in Tool-Augmented LLM Agents," 2026. [arXiv:2603.20449](https://arxiv.org/abs/2603.20449)
+
+Stage 2, tool search:
+- W. Fang and J. Glass, "Beyond Single-Shot: Multi-step Tool Retrieval via Query Planning" (ToolQP), 2026. [arXiv:2601.07782](https://arxiv.org/abs/2601.07782)
+
+Stage 3, step by step:
+- T. Zhe et al., "Robust and Efficient Tool Orchestration via Layered Execution Structures with Reflective Correction" (RETO), 2026. [arXiv:2602.18968](https://arxiv.org/abs/2602.18968)
+
+Stages 3 and 4:
+- IBM Research, "Harness Engineering Through Configuration: What VAKRA Taught CUGA," Hugging Face blog, 2026. [Link](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra)
+
+Stage 4, final check:
+- S. A. McClendon, J. Gallego-Feliciano, S. Zervoudakis, and A. Saravanos, "Scaffolding a Single Frozen Small Language Model in Three Roles at Inference Time" (cited above as "Three Roles, One Model"), 2026. [arXiv:2604.11465](https://arxiv.org/abs/2604.11465)

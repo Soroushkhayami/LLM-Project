@@ -26,7 +26,8 @@ python3 -m venv .venv
 . .venv/bin/activate
 pip install --upgrade pip
 pip install -e ".[init]"
-pip install -r requirements_benchmark.txt
+# mcp 2.x renamed inputSchema, so VAKRA silently hides the real tool argument names from the model.
+pip install -r requirements_benchmark.txt "mcp<2"
 
 with_docker "make download"   # SQLite DBs + ChromaDB indices (~30 GB) into data/
 with_docker "make build"      # unified image (downloads the Granite embedding model once)

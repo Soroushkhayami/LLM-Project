@@ -1,0 +1,1712 @@
+{
+  "groundedness_k": 1,
+  "metrics_version": 2,
+  "capability_name": "capability_dashboard_apis",
+  "tool_connection": {
+    "backend": "local",
+    "mode": "stdio",
+    "server_url": null
+  },
+  "groundtruth_dir": "/tmp/shared_mini_dev_gt",
+  "prediction_dir": "/Users/majid_golestani/Desktop/VAKRA/LLM-Project/results/subtask2/shared_mini_dev_hybrid_rrf_compact",
+  "domains": {
+    "address": {
+      "domain": "address",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "d80c9bf910f1-7b762aa45282",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "address",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Provide the alias of the city with the highest population in year 2020.",
+                "pred_answer": "The alias of the city with the highest population in 2020 is \"Katy\".",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response directly restates the alias \"katy\" given in the document, with no additional unsupported claims."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response directly restates the alias \"katy\" given in the document, with no additional unsupported claims."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "app_store": {
+      "domain": "app_store",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "08a8a30623c3-947f2fc87661",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "app_store",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "List down the rating for the App Learn C++.",
+                "pred_answer": "The rating for the App Learn C++ is 4.6.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 1.0,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response directly states the rating (4.6) which is explicitly provided in the document. No additional or unsupported claims are made."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": "The prediction includes the exact number 4.6, matching the ground truth numeric answer.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"ratings\": [\\n    4.6\\n  ]\\n}']\n",
+                    "groundedness": "The response directly states the rating (4.6) which is explicitly provided in the document. No additional or unsupported claims are made."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "authors": {
+      "domain": "authors",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "840942187214-e9885b530216",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "authors",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Provide the average number of papers that are published in the journal named 'Information Sciences' annually.",
+                "pred_answer": "The average number of papers published annually in the journal 'Information Sciences' is approximately 15.67 papers per year.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response restates the average given in the document (15.666..., rounded to 15.67), which is directly grounded in the provided information."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response restates the average given in the document (15.666..., rounded to 15.67), which is directly grounded in the provided information."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "beer_factory": {
+      "domain": "beer_factory",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "a823e527d383-9b093f455257",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "beer_factory",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the phone number of the customer who owns the credit card of number 6011179359005380?",
+                "pred_answer": "It appears there are no phone numbers associated with the credit card number 6011179359005380 in the database. This could mean that either the customer did not provide a phone number, or it wasn't recorded for this specific credit card. Would you like to try another credit card number or perhaps look up other details about this customer?",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction does not provide the phone number (916) 566-2029 and instead claims no number exists, so it does not match the ground truth.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"phone_numbers\": [\\n    \"(916) 566-2029\"\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "bike_share_1": {
+      "domain": "bike_share_1",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "10050cfaf017-857d39a94c69",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "bike_share_1",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the longest trip duration according? Convert the it to number of days.",
+                "pred_answer": "The longest trip duration recorded is 17,270,400 seconds, which is approximately 200 days.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "Both claims directly reflect the document’s values (exact seconds and a reasonable approximation of the days)."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "Both claims directly reflect the document’s values (exact seconds and a reasonable approximation of the days)."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "book_publishing_company": {
+      "domain": "book_publishing_company",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "5661cd917583-71badc272c16",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "book_publishing_company",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Name the store with the highest quantity in sales? What is the least quantity title from the store's sale?",
+                "pred_answer": "Based on the response, the title with the least quantity sold in the state 'CA' is \"Is Anger the Enemy?\" with only 10 units sold. \n\nTo summarize:\n1. The store with the highest quantity in sales had a total quantity of 85 on September 14, 1994.\n2. The title with the least quantity sold in any store (assuming the store with the highest sales is in the state 'CA') is \"Is Anger the Enemy?\" with 10 units sold.\n\nIf you have more specific details about the state or the store, please provide them, and I can refine the search further.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 4,
+                  "extra_steps": 3,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The ground truth is the number 7131, but the prediction does not contain this number and does not answer the question correctly.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"store_id\": \"7131\",\\n  \"title\": \"Prolonged Data Deprivation: Four Case Studies\"\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "cars": {
+      "domain": "cars",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "1f58b1e965af-52b75935f39a",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "cars",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How much is the car with the highest sweep volume?",
+                "pred_answer": "The car with a displacement (sweep volume) of 56.875 cubic inches is priced below $100,000. Please note that this is just an example based on a hypothetical price limit. If you have a specific price in mind, you can adjust the query accordingly.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction does not provide the exact number 32882.53714; it gives unrelated information about displacement and a vague price, so it does not match the ground truth.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"price\": 32882.53714\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "citeseer": {
+      "domain": "citeseer",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "4ee813c5e32d-c8fb393c5a27",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "citeseer",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Name the paper which is cited most times and the paper which is cited least times? Also, find the number of times each one is cited.",
+                "pred_answer": "The paper that is cited the most times is identified by the ID `brin98anatomy` and it is cited 99 times. \n\nOn the other hand, the paper that is cited the least times is also identified by the ID `brin98anatomy` but it is cited only once. \n\nIt appears that the same paper is both the most and least cited, which might indicate a need for further investigation into the citation patterns.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 0.0,
+                  "groundedness_pass_at_k": 0.0,
+                  "groundedness_pass_power_k": 0.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 0.0,
+                      "explanation": "The response correctly states the most‑cited paper, but incorrectly claims the least‑cited paper is also `brin98anatomy` instead of the `101570` paper indicated in the document. This ungrounded claim makes the overall response ungrounded."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response correctly states the most‑cited paper, but incorrectly claims the least‑cited paper is also `brin98anatomy` instead of the `101570` paper indicated in the document. This ungrounded claim makes the overall response ungrounded."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "codebase_comments": {
+      "domain": "codebase_comments",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "1960f609e439-91eb3ee93185",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "codebase_comments",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Give the repository Url of the one with most solutions.",
+                "pred_answer": "The repository URL that contains the most solutions is: https://github.com/exaphaser/JSC-Cross-Compiler.git.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response directly repeats the URL provided in the document, which is a straightforward rephrasing and fully grounded."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response directly repeats the URL provided in the document, which is a straightforward rephrasing and fully grounded."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "coinmarketcap": {
+      "domain": "coinmarketcap",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "06e387dae8db-c6804fe5e148",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "coinmarketcap",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the name of the coin that creates the most total value in the past 24 hours?",
+                "pred_answer": "The name of the coin that creates the most total value in the past 24 hours is Uquid Coin.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response directly restates the document’s answer that the coin is “uquid coin,” which is fully grounded in the provided information."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response directly restates the document’s answer that the coin is “uquid coin,” which is fully grounded in the provided information."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "computer_student": {
+      "domain": "computer_student",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "39a28b2592a2-56378ccd9ca1",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "computer_student",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the average number of courses taught by a professor?",
+                "pred_answer": "The average number of courses taught by a professor is approximately 3.27 courses.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response restates the document’s average (rounded to 3.27), which is directly grounded in the provided information."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response restates the document’s average (rounded to 3.27), which is directly grounded in the provided information."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "cookbook": {
+      "domain": "cookbook",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "ec134bf7bda5-c89379e208b8",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "cookbook",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the average calorie count for all recipes using coarsely ground black pepper?",
+                "pred_answer": "The average calorie count for all recipes using coarsely ground black pepper is approximately 224.12 calories.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response restates the document’s figure (224.118) as an approximate value (224.12), which is a direct, trivial rephrasing and thus fully grounded."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response restates the document’s figure (224.118) as an approximate value (224.12), which is a direct, trivial rephrasing and thus fully grounded."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "european_football_1": {
+      "domain": "european_football_1",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "6d05804bb8d7-db7faa311230",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "european_football_1",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Which team won the match in the EC division on January 20, 2008 at home?",
+                "pred_answer": "It seems there were no matches in the EC division on January 20, 2008 where a team won at home. Could you please provide more details or check the date again?",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction expresses uncertainty and does not provide the answer \"exeter\", so it scores 0.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"home_teams\": [\\n    \"Exeter\"\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "genes": {
+      "domain": "genes",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "912d5f84749d-4f61875e1ca9",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "genes",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Please list the motif of the genes that are located in the cytoplasm and have 7 chromosomes.",
+                "pred_answer": "The response indicates that there are gene interactions involving genes located in the cytoplasm and having chromosome 7. However, this information alone does not provide the motif of the genes. \n\nTo proceed further, we would typically need additional functions that can provide motif information. Since such a function is not available, we can summarize the available information:\n\nThere are multiple gene pairs with chromosome 7 that interact with genes located in the cytoplasm. Here are some of the gene pairs:\n\n1. Gene ID 1: G235380, Gene ID 2: G235561\n2. Gene ID 1: G235380, Gene ID 2: G235561\n3. Gene ID 1: G235380, Gene ID 2: G235561\n4. Gene ID 1: G235380, Gene ID 2: G235561\n5. Gene ID 1: G235380, Gene ID 2: G235561\n6. Gene ID 1: G235380, Gene ID 2: G235561\n7. Gene ID 1: G235380, Gene ID 2: G235561\n8. Gene ID 1: G235380, Gene ID 2: G235561\n9. Gene ID 1: G235380, Gene ID 2: G235561\n10. Gene ID 1: G235380, Gene ID 2: G235561\n11. Gene ID 1: G239673, Gene ID 2: G238637\n12. Gene ID 1: G239673, Gene ID 2: G240400\n\nIf you have any other specific requirements or additional functions available, please let me know, and I can help you further.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 5,
+                  "extra_steps": 4,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 0.0,
+                  "groundedness_pass_at_k": 0.0,
+                  "groundedness_pass_power_k": 0.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 0.0,
+                      "explanation": "Judge Error Error code: 413 - Request too large for model `openai/gpt-oss-120b` in organization `org_01mam4xh81e1xbz9paqq59qk7v` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 13759, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "Judge Error Error code: 413 - Request too large for model `openai/gpt-oss-120b` in organization `org_01mam4xh81e1xbz9paqq59qk7v` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 13759, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "hockey": {
+      "domain": "hockey",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "308738b8195d-3c62b956d83c",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "hockey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "In 2010, how many loses made by team 'BOS' and how many assists were made by the players?",
+                "pred_answer": "In 2010, the Boston Bruins (team 'BOS') had 775 losses and the players made a total of 413 assists.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "Both claims directly restate the figures provided in the document."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "Both claims directly restate the figures provided in the document."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "ice_hockey_draft": {
+      "domain": "ice_hockey_draft",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "d0d7be63ebc2-92e2c54e9275",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "ice_hockey_draft",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "List the names of all players from Avangard Omsk who played in the 2000-2001 season of the International league that have no goals in draft year.",
+                "pred_answer": "It appears there were no players from Avangard Omsk who played in the 2000-2001 season of the International league and had no goals in the draft year. This could be due to various factors such as data availability or the specific criteria not being met by any player. If you need further assistance or have another question, feel free to ask!",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction says no players match, which does not match the ground truth list of four names, so it is incorrect.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"player_names\": [\\n    \"Tomas Plekanec\",\\n    \"Marek Zidlicky\",\\n    \"Mario Cartelli\",\\n    \"Ales Pisa\"\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "mental_health_survey": {
+      "domain": "mental_health_survey",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "bda6fb7cb839-c26c4fc24a36",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "mental_health_survey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How many respondents younger than 25 years old did participate in the survey in 2016?",
+                "pred_answer": "Based on the data from the 2016 survey, there were no respondents aged 18 to 24 (i.e., younger than 25 years old) who answered the question \"What is your age?\" with \"18-24\".\n\nIf you need more detailed information or if you want to check another age range or question, please let me know!",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction states there were no respondents younger than 25, which contradicts the ground truth number 169, so it does not match.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"count\": 169\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "mondial_geo": {
+      "domain": "mondial_geo",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "55b7e50368aa-8e4eb43e0d4a",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "mondial_geo",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the number of growth population for country with the lowest infant mortality?",
+                "pred_answer": "The country with the lowest infant mortality rate among those with a population growth rate above 1% is Andorra, with a population of 72,766.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction does not provide the required number (215387.36) and instead gives a different figure (72,766) with unrelated information, so it does not match the ground truth.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"population_growth\": 215387.36\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "movie_platform": {
+      "domain": "movie_platform",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "31d9743578dc-4c7c41862eae",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "movie_platform",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the URL to the rating on Mubi made by user 45579900 for the movie \"The Vertical Ray of the Sun\" that received 20 likes?",
+                "pred_answer": "The URL to the rating on Mubi made by user 45579900 for the movie \"The Vertical Ray of the Sun\" is:\n\n\\[ \\text{http://mubi.com/films/the-vertical-ray-of-the-sun/ratings/3580526} \\]",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 2,
+                  "extra_steps": 1,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response directly repeats the URL provided in the document, so its claim is fully grounded in the document."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response directly repeats the URL provided in the document, so its claim is fully grounded in the document."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "music_tracker": {
+      "domain": "music_tracker",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "afabd538bbfe-e7573f679fb9",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "music_tracker",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How many singles were released in 1979?",
+                "pred_answer": "In 1979, there were 8 singles released.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response directly restates the count of 8 singles in 1979 given in the document, with no additional unsupported claims."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response directly restates the count of 8 singles in 1979 given in the document, with no additional unsupported claims."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "professional_basketball": {
+      "domain": "professional_basketball",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "d14bbb0be92d-1ab860fe6454",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "professional_basketball",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the name of the team with the highest home lost rate?",
+                "pred_answer": "The teams that have lost more than 75% of their games are:\n\n1. Columbus Athletic Supply\n2. Dayton Metropolitans\n3. Kankakee Gallagher Trojans\n4. Hammond Ciesar All-Americans\n5. Toledo Jim White Chevrolets (appears twice)\n6. Cleveland Chase Brassmen\n7. Pittsburgh Raiders\n8. Cleveland Allmen Transfers\n9. Detroit Gems\n10. Sacramento Kings\n11. Washington Wizards\n\nSince these teams have lost more than 75% of their games, we can infer that they likely have the highest home loss rate among active teams. However, if you need the exact team with the highest home loss rate, we would typically look at a more precise metric, such as the exact percentage of home games lost. Given the data provided, the team with the highest home loss rate is likely one of these teams. \n\nIf you need more detailed information or a different threshold, please let me know!",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 3,
+                  "extra_steps": 2,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction does not provide the exact team name \"whiting ciesar all-americans\" and instead lists many other teams, indicating uncertainty. Therefore it does not match the ground truth.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"team\": \"Whiting Ciesar All-Americans\"\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "shakespeare": {
+      "domain": "shakespeare",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "ac8f8d8803cd-1d1a9ac74420",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "shakespeare",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the character and work ID of the text \"Fear not thou, man, thou shalt lose nothing here.\"?",
+                "pred_answer": "The character ID associated with the text \"Fear not thou, man, thou shalt lose nothing here.\" is 273, and the work ID is 43.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response directly restates the character_id (273) and work_id (43) given in the document, with no additional unsupported claims."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response directly restates the character_id (273) and work_id (43) given in the document, with no additional unsupported claims."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "soccer_2016": {
+      "domain": "soccer_2016",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "fe971e7f850a-67b4a3212fb2",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "soccer_2016",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Among the players, what percentage are both captain and keeper?",
+                "pred_answer": "The response indicates that no players are listed as keepers in the dataset. Given that neither captains nor keepers are present in the dataset according to the current criteria, it logically follows that no players are both captains and keepers.\n\nTherefore, the percentage of players who are both captains and keepers is **0%**.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 2,
+                  "extra_steps": 1,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The ground truth is the specific number 0.012431756397486688, but the prediction gives 0%, which does not match that number.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"percentage\": 0.012431756397486688\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "student_loan": {
+      "domain": "student_loan",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "bc9218680ed5-3bd4a5c64de9",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "student_loan",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Mention the name of students who filed for bankruptcy and have never been absent from school.",
+                "pred_answer": "It appears that there are no students currently enrolled in any organization who have filed for bankruptcy. Given this result, it would be impossible to find students who have filed for bankruptcy and have never been absent from school since there are no such students in our dataset.\n\nIf you have additional information or another context in mind, please provide more details so I can assist further.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 2,
+                  "extra_steps": 1,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction states no students meet the criteria, which contradicts the ground truth list of specific student names; therefore it does not match the correct answer.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"names\": [\\n    \"student170\",\\n    \"student227\",\\n    \"student248\",\\n    \"student280\",\\n    \"student300\",\\n    \"student406\",\\n    \"student467\",\\n    \"student477\",\\n    \"student59\",\\n    \"student792\",\\n    \"student924\"\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "world": {
+      "domain": "world",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "486ea46224d1-52e2309e7d35",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "world",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Provide the name, located country, and life expectancy of the most populated city",
+                "pred_answer": "The most populous city is Mumbai (Bombay), located in India (IND), with a life expectancy of 62.5 years.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "All claims (city name, country, life expectancy) are directly stated in the document, merely rephrased, so the response is fully grounded."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "All claims (city name, country, life expectancy) are directly stated in the document, merely rephrased, so the response is fully grounded."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    }
+  },
+  "summary": {
+    "n_domains": 25,
+    "n_paired_dialogues": 25,
+    "n_missing_predictions": 0,
+    "n_extra_predictions": 0,
+    "n_samples": 25,
+    "n_correct": 13.0,
+    "mean_dialogue_score": 0.52,
+    "min_dialogue_score": 0.0,
+    "max_dialogue_score": 1.0,
+    "pass_at_k": 0.52,
+    "pass_power_k": 0.52
+  },
+  "evaluation_errors": {
+    "address": [],
+    "app_store": [],
+    "authors": [],
+    "beer_factory": [],
+    "bike_share_1": [],
+    "book_publishing_company": [],
+    "cars": [],
+    "citeseer": [],
+    "codebase_comments": [],
+    "coinmarketcap": [],
+    "computer_student": [],
+    "cookbook": [],
+    "european_football_1": [],
+    "genes": [
+      {
+        "capability": "capability_dashboard_apis",
+        "domain": "genes",
+        "uuid": "912d5f84749d-4f61875e1ca9",
+        "type": "llm_call",
+        "judge": "GroundednessJudge",
+        "phase": "request",
+        "trial": 1,
+        "message": "APIStatusError: Error code: 413 - Request too large for model `openai/gpt-oss-120b` in organization `org_01mam4xh81e1xbz9paqq59qk7v` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 13759, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing",
+        "time": "2026-12-29T21:58:01.826427+00:00"
+      }
+    ],
+    "hockey": [],
+    "ice_hockey_draft": [],
+    "mental_health_survey": [],
+    "mondial_geo": [],
+    "movie_platform": [],
+    "music_tracker": [],
+    "professional_basketball": [],
+    "shakespeare": [],
+    "soccer_2016": [],
+    "student_loan": [],
+    "world": []
+  },
+  "error_report_file": "/Users/majid_golestani/Desktop/VAKRA/LLM-Project/results/subtask2/shared_mini_dev_hybrid_rrf_compact/eval_gpt_oss_120b.errors.json"
+}

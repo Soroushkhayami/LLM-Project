@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "1f58b1e965af-52b75935f39a",
+    "domain": "cars",
+    "status": "success",
+    "error": "",
+    "duration_s": 5.718,
+    "n_all_tools": 75,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 4195,
+      "completion_tokens": 233,
+      "total_tokens": 4428
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

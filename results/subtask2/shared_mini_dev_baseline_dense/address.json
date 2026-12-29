@@ -1,0 +1,24 @@
+[
+  {
+    "uuid": "d80c9bf910f1-7b762aa45282",
+    "domain": "address",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.6586808339925483,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "Provide the alias of the city with the highest population in year 2020.",
+        "answer": "The alias of the city with the highest population in 2020 is \"New York\" and the congress representative for this district is Nydia M Velazquez.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_most_populous_district_congress_rep",
+              "arguments": {}
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

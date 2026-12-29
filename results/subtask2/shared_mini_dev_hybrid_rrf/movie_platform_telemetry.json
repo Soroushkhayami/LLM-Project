@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "31d9743578dc-4c7c41862eae",
+    "domain": "movie_platform",
+    "status": "success",
+    "error": "",
+    "duration_s": 10.586,
+    "n_all_tools": 156,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 2,
+    "token_usage": {
+      "llm_calls": 3,
+      "prompt_tokens": 8594,
+      "completion_tokens": 262,
+      "total_tokens": 8856
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

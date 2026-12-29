@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "d80c9bf910f1-7b762aa45282",
+    "domain": "address",
+    "status": "success",
+    "error": "",
+    "duration_s": 1.711,
+    "n_all_tools": 139,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 4444,
+      "completion_tokens": 44,
+      "total_tokens": 4488
+    },
+    "compaction": {
+      "calls": 1,
+      "compacted_calls": 0,
+      "raw_chars": 21,
+      "compacted_chars": 21,
+      "est_tokens_saved": 0
+    }
+  }
+]

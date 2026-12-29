@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "55b7e50368aa-8e4eb43e0d4a",
+    "domain": "mondial_geo",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.415,
+    "n_all_tools": 283,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 4540,
+      "completion_tokens": 50,
+      "total_tokens": 4590
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

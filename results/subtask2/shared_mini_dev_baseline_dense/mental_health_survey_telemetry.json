@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "bda6fb7cb839-c26c4fc24a36",
+    "domain": "mental_health_survey",
+    "status": "success",
+    "error": "",
+    "duration_s": 5.766,
+    "n_all_tools": 45,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 6641,
+      "completion_tokens": 208,
+      "total_tokens": 6849
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

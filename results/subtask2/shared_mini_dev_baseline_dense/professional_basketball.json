@@ -1,0 +1,26 @@
+[
+  {
+    "uuid": "d14bbb0be92d-1ab860fe6454",
+    "domain": "professional_basketball",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.243670124997152,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "What is the name of the team with the highest home lost rate?",
+        "answer": "The name of the team with the highest home loss rate is the Whiting Ciesar All-Americans.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_team_highest_home_win_percentage",
+              "arguments": {
+                "limit": 1
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

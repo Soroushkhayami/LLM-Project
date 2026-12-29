@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "39a28b2592a2-56378ccd9ca1",
+    "domain": "computer_student",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.243,
+    "n_all_tools": 66,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 4862,
+      "completion_tokens": 47,
+      "total_tokens": 4909
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

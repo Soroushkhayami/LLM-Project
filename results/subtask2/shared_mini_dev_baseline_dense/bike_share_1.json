@@ -1,0 +1,24 @@
+[
+  {
+    "uuid": "10050cfaf017-857d39a94c69",
+    "domain": "bike_share_1",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.4717134590027854,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "What is the longest trip duration according? Convert the it to number of days.",
+        "answer": "The longest trip duration in the bike share system is 17,270,400 seconds, which is approximately 200 days.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_max_trip_duration",
+              "arguments": {}
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "bda6fb7cb839-c26c4fc24a36",
+    "domain": "mental_health_survey",
+    "status": "success",
+    "error": "",
+    "duration_s": 7.732440833002329,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "How many respondents younger than 25 years old did participate in the survey in 2016?",
+        "answer": "Based on the data from the 2016 survey, there were no respondents aged 18 to 24 (i.e., younger than 25 years old) who answered the question \"What is your age?\" with \"18-24\".\n\nIf you need more detailed information or if you want to check another age range or question, please let me know!",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_count_users_specific_answer",
+              "arguments": {
+                "question_text": "What is your age?",
+                "survey_id": 2016,
+                "answer_text": "18-24"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

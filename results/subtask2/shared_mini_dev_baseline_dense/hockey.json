@@ -1,0 +1,27 @@
+[
+  {
+    "uuid": "308738b8195d-3c62b956d83c",
+    "domain": "hockey",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.702179084008094,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "In 2010, how many loses made by team 'BOS' and how many assists were made by the players?",
+        "answer": "In 2010, the Boston Bruins (team 'BOS') had a total of 775 losses and 413 assists made by the players.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_sum_losses_assists",
+              "arguments": {
+                "tm_id": "BOS",
+                "year": 2010
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

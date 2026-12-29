@@ -1,0 +1,138 @@
+{
+  "source": "origin/setup/project-structure:vakra-advanced/eval/splits.json",
+  "split": "mini_dev",
+  "capability": "capability_2_dashboard_apis",
+  "n_samples": 25,
+  "strata_counts": {
+    "small": 8,
+    "medium": 9,
+    "large": 8
+  },
+  "samples": [
+    {
+      "uuid": "06e387dae8db-c6804fe5e148",
+      "domain": "coinmarketcap",
+      "stratum": "small"
+    },
+    {
+      "uuid": "ec134bf7bda5-c89379e208b8",
+      "domain": "cookbook",
+      "stratum": "small"
+    },
+    {
+      "uuid": "afabd538bbfe-e7573f679fb9",
+      "domain": "music_tracker",
+      "stratum": "small"
+    },
+    {
+      "uuid": "bda6fb7cb839-c26c4fc24a36",
+      "domain": "mental_health_survey",
+      "stratum": "small"
+    },
+    {
+      "uuid": "08a8a30623c3-947f2fc87661",
+      "domain": "app_store",
+      "stratum": "small"
+    },
+    {
+      "uuid": "912d5f84749d-4f61875e1ca9",
+      "domain": "genes",
+      "stratum": "small"
+    },
+    {
+      "uuid": "6d05804bb8d7-db7faa311230",
+      "domain": "european_football_1",
+      "stratum": "small"
+    },
+    {
+      "uuid": "4ee813c5e32d-c8fb393c5a27",
+      "domain": "citeseer",
+      "stratum": "small"
+    },
+    {
+      "uuid": "d0d7be63ebc2-92e2c54e9275",
+      "domain": "ice_hockey_draft",
+      "stratum": "medium"
+    },
+    {
+      "uuid": "39a28b2592a2-56378ccd9ca1",
+      "domain": "computer_student",
+      "stratum": "medium"
+    },
+    {
+      "uuid": "1960f609e439-91eb3ee93185",
+      "domain": "codebase_comments",
+      "stratum": "medium"
+    },
+    {
+      "uuid": "1f58b1e965af-52b75935f39a",
+      "domain": "cars",
+      "stratum": "medium"
+    },
+    {
+      "uuid": "486ea46224d1-52e2309e7d35",
+      "domain": "world",
+      "stratum": "medium"
+    },
+    {
+      "uuid": "10050cfaf017-857d39a94c69",
+      "domain": "bike_share_1",
+      "stratum": "medium"
+    },
+    {
+      "uuid": "a823e527d383-9b093f455257",
+      "domain": "beer_factory",
+      "stratum": "medium"
+    },
+    {
+      "uuid": "5661cd917583-71badc272c16",
+      "domain": "book_publishing_company",
+      "stratum": "medium"
+    },
+    {
+      "uuid": "ac8f8d8803cd-1d1a9ac74420",
+      "domain": "shakespeare",
+      "stratum": "medium"
+    },
+    {
+      "uuid": "308738b8195d-3c62b956d83c",
+      "domain": "hockey",
+      "stratum": "large"
+    },
+    {
+      "uuid": "31d9743578dc-4c7c41862eae",
+      "domain": "movie_platform",
+      "stratum": "large"
+    },
+    {
+      "uuid": "840942187214-e9885b530216",
+      "domain": "authors",
+      "stratum": "large"
+    },
+    {
+      "uuid": "55b7e50368aa-8e4eb43e0d4a",
+      "domain": "mondial_geo",
+      "stratum": "large"
+    },
+    {
+      "uuid": "fe971e7f850a-67b4a3212fb2",
+      "domain": "soccer_2016",
+      "stratum": "large"
+    },
+    {
+      "uuid": "d14bbb0be92d-1ab860fe6454",
+      "domain": "professional_basketball",
+      "stratum": "large"
+    },
+    {
+      "uuid": "d80c9bf910f1-7b762aa45282",
+      "domain": "address",
+      "stratum": "large"
+    },
+    {
+      "uuid": "bc9218680ed5-3bd4a5c64de9",
+      "domain": "student_loan",
+      "stratum": "large"
+    }
+  ]
+}

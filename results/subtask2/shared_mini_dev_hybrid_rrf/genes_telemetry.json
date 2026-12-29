@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "912d5f84749d-4f61875e1ca9",
+    "domain": "genes",
+    "status": "success",
+    "error": "",
+    "duration_s": 20.816,
+    "n_all_tools": 23,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 3,
+    "token_usage": {
+      "llm_calls": 4,
+      "prompt_tokens": 39567,
+      "completion_tokens": 495,
+      "total_tokens": 40062
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

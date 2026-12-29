@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "bda6fb7cb839-c26c4fc24a36",
+    "domain": "mental_health_survey",
+    "status": "success",
+    "error": "",
+    "duration_s": 5.765740584000014,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "How many respondents younger than 25 years old did participate in the survey in 2016?",
+        "answer": "Based on the data available, there were no respondents younger than 25 years old who participated in the 2016 survey. If you need more detailed information or if you have a different question format, please let me know!",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_count_users_specific_answer",
+              "arguments": {
+                "question_text": "What is your age?",
+                "survey_id": 2016,
+                "answer_text": "<25"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

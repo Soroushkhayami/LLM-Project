@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "08a8a30623c3-947f2fc87661",
+    "domain": "app_store",
+    "status": "success",
+    "error": "",
+    "duration_s": 1.31,
+    "n_all_tools": 63,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 4801,
+      "completion_tokens": 38,
+      "total_tokens": 4839
+    },
+    "compaction": {
+      "calls": 1,
+      "compacted_calls": 0,
+      "raw_chars": 19,
+      "compacted_chars": 19,
+      "est_tokens_saved": 0
+    }
+  }
+]

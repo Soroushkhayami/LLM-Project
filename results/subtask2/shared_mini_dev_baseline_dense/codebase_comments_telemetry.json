@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "1960f609e439-91eb3ee93185",
+    "domain": "codebase_comments",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.514,
+    "n_all_tools": 106,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 4138,
+      "completion_tokens": 47,
+      "total_tokens": 4185
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

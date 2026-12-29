@@ -1,0 +1,26 @@
+[
+  {
+    "uuid": "ec134bf7bda5-c89379e208b8",
+    "domain": "cookbook",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.835629874985898,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "What is the average calorie count for all recipes using coarsely ground black pepper?",
+        "answer": "The average calorie count for all recipes using coarsely ground black pepper is approximately 224.12 calories.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_average_calories_ingredient",
+              "arguments": {
+                "ingredient_name": "coarsely ground black pepper"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

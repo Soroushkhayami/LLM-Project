@@ -15,11 +15,15 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import hashlib
+import importlib.metadata
 import json
 import os
+import subprocess
 import sys
 import time
 from contextlib import AsyncExitStack
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, List, Optional
 
@@ -35,6 +39,42 @@ sys.path.insert(0, str(VAKRA_DIR))
 from agent.subtask2_agent import Subtask2Agent  # noqa: E402
 
 
+def _git_short_commit(repo_dir: Path) -> str:
+    try:
+        out = subprocess.check_output(
+            ["git", "-C", str(repo_dir), "rev-parse", "--short", "HEAD"],
+            stderr=subprocess.DEVNULL,
+            text=True,
+        ).strip()
+        return out
+    except Exception:
+        return "unknown"
+
+
+def _pkg_version(pkg: str) -> str:
+    try:
+        return importlib.metadata.version(pkg)
+    except Exception:
+        return "unknown"
+
+
+def _sha256_file(path: Path) -> str:
+    # Same hash on Windows, macOS, and Linux
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
+def _load_mini_dev_entries(mini_dev_path: Path) -> List[dict]:
+    """Load capability-2 sample entries from either shared_mini_dev.json or splits.json."""
+    raw = json.loads(mini_dev_path.read_text(encoding="utf-8"))
+    if isinstance(raw, dict) and "samples" in raw:
+        return list(raw["samples"])
+    if isinstance(raw, dict) and "mini_dev" in raw and isinstance(raw["mini_dev"], dict):
+        cap2 = raw["mini_dev"].get("capability_2_dashboard_apis")
+        if isinstance(cap2, list):
+            return list(cap2)
+    raise ValueError(f"Unrecognized mini-dev JSON format in {mini_dev_path}")
+
+
 async def run_experiment(
     variant: str,
     domains: List[str],
@@ -45,10 +85,18 @@ async def run_experiment(
     max_obs_chars: int,
     max_obs_items: int,
     timeout_s: float,
-    max_iterations: int,
+    max_iterations: Optional[int],
 ) -> None:
+    load_dotenv(REPO_ROOT / ".env", override=False)
+    load_dotenv(VAKRA_DIR / ".env", override=False)
+    if "CAPABILITY_2_DIR" not in os.environ:
+        test_cap2 = VAKRA_DIR / "data" / "test" / "capability_2_dashboard_apis"
+        train_cap2 = VAKRA_DIR / "data" / "train" / "capability_2_dashboard_apis"
+        if not test_cap2.exists() and train_cap2.exists():
+            os.environ["CAPABILITY_2_DIR"] = str(train_cap2)
+
     from agents.llm import create_llm
-    from agents.mcp_tool_wrapper import MCPToolWrapper
+    from agent.mcp_schema_fix import SchemaSafeMCPToolWrapper as MCPToolWrapper
     from benchmark.mcp_client import create_client_and_connect, load_mcp_config, stop_mcp_server
     from benchmark.runner_helpers import (
         BenchmarkItem,
@@ -58,19 +106,17 @@ async def run_experiment(
         save_tools_log,
     )
 
-    load_dotenv(VAKRA_DIR / ".env", override=False)
     model = os.environ.get("MODEL", "Qwen/Qwen2.5-7B-Instruct-AWQ")
     provider = os.environ.get("PROVIDER", "openai")
     llm = create_llm(provider=provider, model=model, temperature=0.0)
 
     mcp_cfg = load_mcp_config(str(VAKRA_DIR / "benchmark" / "mcp_connection_config.yaml"))[2]
 
-    # Load items either from mini_dev JSON or from VAKRA data dir
+    # Load items either from mini_dev JSON (or splits.json) or from VAKRA data dir
     items_by_domain: Dict[str, List[BenchmarkItem]] = {}
     selected_uuids_by_domain: Dict[str, List[str]] = {}
     if mini_dev_path is not None:
-        mini = json.loads(mini_dev_path.read_text(encoding="utf-8"))
-        for entry in mini["samples"]:
+        for entry in _load_mini_dev_entries(mini_dev_path):
             selected_uuids_by_domain.setdefault(entry["domain"], []).append(entry["uuid"])
         domains = sorted(selected_uuids_by_domain.keys())
 
@@ -183,18 +229,57 @@ async def run_experiment(
         )
         telemetry_all[domain] = domain_telemetry
 
-    meta = {
+    executed_question_ids = [
+        row["uuid"]
+        for dom in sorted(telemetry_all.keys())
+        for row in telemetry_all[dom]
+    ]
+    main_script_files = [
+        "scripts/run_subtask2_experiment.py",
+        "agent/subtask2_agent.py",
+        "agent/hybrid_shortlister.py",
+        "agent/compact_observation.py",
+        "agent/mcp_schema_fix.py",
+    ]
+    file_hashes = {
+        rel: _sha256_file(REPO_ROOT / rel)
+        for rel in main_script_files
+        if (REPO_ROOT / rel).exists()
+    }
+    if mini_dev_path is not None and mini_dev_path.exists():
+        try:
+            rel_mini = str(mini_dev_path.relative_to(REPO_ROOT))
+        except ValueError:
+            rel_mini = str(mini_dev_path)
+        file_hashes[rel_mini] = _sha256_file(mini_dev_path)
+
+    config_payload = {
+        "timestamp_utc": datetime.now(timezone.utc).isoformat(),
         "variant": variant,
         "model": model,
         "provider": provider,
+        "temperature": 0.0,
         "top_k": effective_top_k,
         "use_hybrid_rrf": use_hybrid_rrf,
         "use_compaction": use_compaction,
         "max_obs_chars": max_obs_chars,
         "max_obs_items": max_obs_items,
+        "timeout_s": timeout_s,
+        "max_iterations": max_iterations,
+        "vakra_commit": _git_short_commit(VAKRA_DIR),
+        "repo_commit": _git_short_commit(REPO_ROOT),
+        "mcp_version": _pkg_version("mcp"),
+        "langchain_core_version": _pkg_version("langchain-core"),
+        "langchain_openai_version": _pkg_version("langchain-openai"),
+        "mini_dev_path": str(mini_dev_path) if mini_dev_path is not None else None,
+        "n_samples": len(executed_question_ids),
         "domains": sorted(telemetry_all.keys()),
+        "question_ids": executed_question_ids,
+        "sha256": file_hashes,
     }
-    (output_dir / "run_meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
+    serialized_cfg = json.dumps(config_payload, indent=2) + "\n"
+    (output_dir / "config.json").write_text(serialized_cfg, encoding="utf-8")
+    (output_dir / "run_meta.json").write_text(serialized_cfg, encoding="utf-8")
     print(f"\nSaved outputs to {output_dir}")
 
 
@@ -211,8 +296,8 @@ def main() -> None:
     ap.add_argument("--top-k", type=int, default=20)
     ap.add_argument("--max-obs-chars", type=int, default=2400)
     ap.add_argument("--max-obs-items", type=int, default=12)
-    ap.add_argument("--timeout", type=float, default=120.0)
-    ap.add_argument("--max-iterations", type=int, default=8)
+    ap.add_argument("--timeout", type=float, default=300.0)
+    ap.add_argument("--max-iterations", type=int, default=None)
     ap.add_argument("--output", type=Path, required=True)
     args = ap.parse_args()
 

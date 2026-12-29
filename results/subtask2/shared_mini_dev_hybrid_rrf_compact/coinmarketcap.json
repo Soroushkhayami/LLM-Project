@@ -1,0 +1,24 @@
+[
+  {
+    "uuid": "06e387dae8db-c6804fe5e148",
+    "domain": "coinmarketcap",
+    "status": "success",
+    "error": "",
+    "duration_s": 3.1401192920166068,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "What is the name of the coin that creates the most total value in the past 24 hours?",
+        "answer": "The name of the coin that creates the most total value in the past 24 hours is Uquid Coin.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_name_by_max_volume",
+              "arguments": {}
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "a823e527d383-9b093f455257",
+    "domain": "beer_factory",
+    "status": "success",
+    "error": "",
+    "duration_s": 3.938,
+    "n_all_tools": 124,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 6069,
+      "completion_tokens": 119,
+      "total_tokens": 6188
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

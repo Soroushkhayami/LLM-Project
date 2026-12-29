@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "31d9743578dc-4c7c41862eae",
+    "domain": "movie_platform",
+    "status": "success",
+    "error": "",
+    "duration_s": 6.907868292008061,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "What is the URL to the rating on Mubi made by user 45579900 for the movie \"The Vertical Ray of the Sun\" that received 20 likes?",
+        "answer": "The URL to the rating on Mubi made by user 45579900 for the movie \"The Vertical Ray of the Sun\" that received 20 likes is: http://mubi.com/films/the-vertical-ray-of-the-sun/ratings/3580526.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_rating_url_by_user_movie",
+              "arguments": {
+                "user_id": 45579900,
+                "movie_title": "The Vertical Ray of the Sun",
+                "critic_likes": 20
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

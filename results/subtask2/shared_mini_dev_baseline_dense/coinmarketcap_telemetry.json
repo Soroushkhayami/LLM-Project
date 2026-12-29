@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "06e387dae8db-c6804fe5e148",
+    "domain": "coinmarketcap",
+    "status": "success",
+    "error": "",
+    "duration_s": 14.995,
+    "n_all_tools": 46,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 3,
+    "token_usage": {
+      "llm_calls": 4,
+      "prompt_tokens": 10308,
+      "completion_tokens": 461,
+      "total_tokens": 10769
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

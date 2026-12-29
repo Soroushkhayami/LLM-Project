@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "840942187214-e9885b530216",
+    "domain": "authors",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.203,
+    "n_all_tools": 133,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 5424,
+      "completion_tokens": 54,
+      "total_tokens": 5478
+    },
+    "compaction": {
+      "calls": 1,
+      "compacted_calls": 0,
+      "raw_chars": 35,
+      "compacted_chars": 35,
+      "est_tokens_saved": 0
+    }
+  }
+]

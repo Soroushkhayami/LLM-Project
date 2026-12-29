@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "486ea46224d1-52e2309e7d35",
+    "domain": "world",
+    "status": "success",
+    "error": "",
+    "duration_s": 1.638,
+    "n_all_tools": 89,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 4219,
+      "completion_tokens": 51,
+      "total_tokens": 4270
+    },
+    "compaction": {
+      "calls": 1,
+      "compacted_calls": 0,
+      "raw_chars": 82,
+      "compacted_chars": 82,
+      "est_tokens_saved": 0
+    }
+  }
+]

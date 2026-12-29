@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "5661cd917583-71badc272c16",
+    "domain": "book_publishing_company",
+    "status": "success",
+    "error": "",
+    "duration_s": 19.279933540994534,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "Name the store with the highest quantity in sales? What is the least quantity title from the store's sale?",
+        "answer": "Based on the response, the title with the least quantity sold in the state 'CA' is \"Is Anger the Enemy?\" with only 10 units sold. \n\nTo summarize:\n1. The store with the highest quantity in sales had a total quantity of 85 on September 14, 1994.\n2. The title with the least quantity sold in any store (assuming the store with the highest sales is in the state 'CA') is \"Is Anger the Enemy?\" with 10 units sold.\n\nIf you have more specific details about the state or the store, please provide them, and I can refine the search further.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_total_quantity_sold_by_state_and_type",
+              "arguments": {}
+            },
+            {
+              "name": "get_highest_sales_date",
+              "arguments": {}
+            },
+            {
+              "name": "get_titles_by_state_and_quantity",
+              "arguments": {
+                "qty": 1
+              }
+            },
+            {
+              "name": "get_titles_by_state_and_quantity",
+              "arguments": {
+                "qty": 1,
+                "state": "CA"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

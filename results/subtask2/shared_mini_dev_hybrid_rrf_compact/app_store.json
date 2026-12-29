@@ -1,0 +1,26 @@
+[
+  {
+    "uuid": "08a8a30623c3-947f2fc87661",
+    "domain": "app_store",
+    "status": "success",
+    "error": "",
+    "duration_s": 1.3101255419896916,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "List down the rating for the App Learn C++.",
+        "answer": "The rating for the App Learn C++ is 4.6.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_app_rating",
+              "arguments": {
+                "app": "Learn C++"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

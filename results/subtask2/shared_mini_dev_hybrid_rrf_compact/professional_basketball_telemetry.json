@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "d14bbb0be92d-1ab860fe6454",
+    "domain": "professional_basketball",
+    "status": "success",
+    "error": "",
+    "duration_s": 10.957,
+    "n_all_tools": 156,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 3,
+    "token_usage": {
+      "llm_calls": 3,
+      "prompt_tokens": 8299,
+      "completion_tokens": 487,
+      "total_tokens": 8786
+    },
+    "compaction": {
+      "calls": 3,
+      "compacted_calls": 2,
+      "raw_chars": 7263,
+      "compacted_chars": 821,
+      "est_tokens_saved": 1610
+    }
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "bc9218680ed5-3bd4a5c64de9",
+    "domain": "student_loan",
+    "status": "success",
+    "error": "",
+    "duration_s": 8.09452583399252,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "Mention the name of students who filed for bankruptcy and have never been absent from school.",
+        "answer": "It appears that there are no students currently enrolled in any organization who have filed for bankruptcy. Given this result, it would be impossible to find students who have filed for bankruptcy and have never been absent from school since there are no such students in our dataset.\n\nIf you have additional information or another context in mind, please provide more details so I can assist further.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_bankruptcy_enlisted_students",
+              "arguments": {}
+            },
+            {
+              "name": "get_bankruptcy_enlisted_students",
+              "arguments": {
+                "organ": ""
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

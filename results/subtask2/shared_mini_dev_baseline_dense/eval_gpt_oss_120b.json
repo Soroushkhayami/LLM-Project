@@ -1,0 +1,1700 @@
+{
+  "groundedness_k": 1,
+  "metrics_version": 2,
+  "capability_name": "capability_dashboard_apis",
+  "tool_connection": {
+    "backend": "local",
+    "mode": "stdio",
+    "server_url": null
+  },
+  "groundtruth_dir": "/tmp/shared_mini_dev_gt",
+  "prediction_dir": "/Users/majid_golestani/Desktop/VAKRA/LLM-Project/results/subtask2/shared_mini_dev_baseline_dense",
+  "domains": {
+    "address": {
+      "domain": "address",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "d80c9bf910f1-7b762aa45282",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "address",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Provide the alias of the city with the highest population in year 2020.",
+                "pred_answer": "The alias of the city with the highest population in 2020 is \"New York\" and the congress representative for this district is Nydia M Velazquez.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction states the alias is \"new york\", which does not match the ground truth answer \"katy\"; therefore it is incorrect.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"alias\": \"Katy\"\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "app_store": {
+      "domain": "app_store",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "08a8a30623c3-947f2fc87661",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "app_store",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "List down the rating for the App Learn C++.",
+                "pred_answer": "The rating for the app \"Learn C++\" is 4.6.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 1.0,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response directly restates the rating (4.6) given in the document, so it is fully grounded."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": "The prediction includes the exact number 4.6, matching the numeric ground truth, satisfying rule 5.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"ratings\": [\\n    4.6\\n  ]\\n}']\n",
+                    "groundedness": "The response directly restates the rating (4.6) given in the document, so it is fully grounded."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "authors": {
+      "domain": "authors",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "840942187214-e9885b530216",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "authors",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Provide the average number of papers that are published in the journal named 'Information Sciences' annually.",
+                "pred_answer": "The average number of papers published annually in the journal 'Information Sciences' is approximately 15.67 papers per year.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response restates the average given in the document (15.666..., rounded to 15.67), which is directly grounded in the document."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response restates the average given in the document (15.666..., rounded to 15.67), which is directly grounded in the document."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "beer_factory": {
+      "domain": "beer_factory",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "a823e527d383-9b093f455257",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "beer_factory",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the phone number of the customer who owns the credit card of number 6011179359005380?",
+                "pred_answer": "It appears there are no phone numbers associated with the credit card number 6011179359005380 in the system. This could mean that the customer has not provided any phone number linked to this credit card.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction says no phone number is associated, which does not match the ground truth phone number and shows uncertainty.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"phone_numbers\": [\\n    \"(916) 566-2029\"\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "bike_share_1": {
+      "domain": "bike_share_1",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "10050cfaf017-857d39a94c69",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "bike_share_1",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the longest trip duration according? Convert the it to number of days.",
+                "pred_answer": "The longest trip duration in the bike share system is 17,270,400 seconds, which is approximately 200 days.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "Both claims directly reflect the document’s values (exact seconds and the rounded days), requiring only trivial rounding."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "Both claims directly reflect the document’s values (exact seconds and the rounded days), requiring only trivial rounding."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "book_publishing_company": {
+      "domain": "book_publishing_company",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "5661cd917583-71badc272c16",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "book_publishing_company",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Name the store with the highest quantity in sales? What is the least quantity title from the store's sale?",
+                "pred_answer": "It appears there was a repetition in the response. Let me clarify: The title with the least quantity sold in the store with the highest total sales (store ID 7131) is \"Prolonged Data Deprivation: Four Case Studies\".\n\nIf you need further details or another store's information, please let me know!",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 2,
+                  "extra_steps": 1,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 0.0,
+                  "groundedness_pass_at_k": 0.0,
+                  "groundedness_pass_power_k": 0.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 0.0,
+                      "explanation": "The response asserts that store 7131 has the highest sales and that its title is the least‑quantity item, but the document provides no quantity or sales data to support these claims."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response asserts that store 7131 has the highest sales and that its title is the least‑quantity item, but the document provides no quantity or sales data to support these claims."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "cars": {
+      "domain": "cars",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "1f58b1e965af-52b75935f39a",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "cars",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How much is the car with the highest sweep volume?",
+                "pred_answer": "The car with the highest displacement-to-cylinders ratio has a price of approximately $32,882.54. While this doesn't directly give us the highest sweep volume, it indicates the car with the most significant displacement relative to its number of cylinders. If you need the exact car with the highest sweep volume, we would need additional information or a different function that specifically targets the highest displacement. Would you like to proceed with any other queries related to car prices or specifications?",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 0.0,
+                  "groundedness_pass_at_k": 0.0,
+                  "groundedness_pass_power_k": 0.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 0.0,
+                      "explanation": "The response attributes the price to the highest displacement-to-cylinders ratio, which is not supported by the document that only provides the price for the car with the highest sweep volume. This claim is ungrounded."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response attributes the price to the highest displacement-to-cylinders ratio, which is not supported by the document that only provides the price for the car with the highest sweep volume. This claim is ungrounded."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "citeseer": {
+      "domain": "citeseer",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "4ee813c5e32d-c8fb393c5a27",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "citeseer",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Name the paper which is cited most times and the paper which is cited least times? Also, find the number of times each one is cited.",
+                "pred_answer": "The paper that is cited the most times is identified by the ID `brin98anatomy` and it is cited 99 times. \n\nOn the other hand, the paper that is cited the least times is also identified by the ID `brin98anatomy` but it is cited only once. \n\nIt appears that the same paper is both the most and least cited, which might indicate a need for further investigation into the citation patterns.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 0.0,
+                  "groundedness_pass_at_k": 0.0,
+                  "groundedness_pass_power_k": 0.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 0.0,
+                      "explanation": "The response correctly states the most‑cited paper, but incorrectly claims the least‑cited paper is also `brin98anatomy`; the document indicates the least‑cited paper is `101570` with 1 citation. Hence the response contains an ungrounded claim."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response correctly states the most‑cited paper, but incorrectly claims the least‑cited paper is also `brin98anatomy`; the document indicates the least‑cited paper is `101570` with 1 citation. Hence the response contains an ungrounded claim."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "codebase_comments": {
+      "domain": "codebase_comments",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "1960f609e439-91eb3ee93185",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "codebase_comments",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Give the repository Url of the one with most solutions.",
+                "pred_answer": "The repository URL that contains the most solutions is: https://github.com/exaphaser/JSC-Cross-Compiler.git.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response directly repeats the URL provided in the document, which is a straightforward rephrasing and fully grounded."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response directly repeats the URL provided in the document, which is a straightforward rephrasing and fully grounded."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "coinmarketcap": {
+      "domain": "coinmarketcap",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "06e387dae8db-c6804fe5e148",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "coinmarketcap",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the name of the coin that creates the most total value in the past 24 hours?",
+                "pred_answer": "The attempts to retrieve the coin with the highest total value or circulating supply have not been successful, likely due to limitations in the data source or the API itself. Given these results, it's challenging to pinpoint the exact coin that creates the most total value in the past 24 hours.\n\nHowever, based on general knowledge in the cryptocurrency market, coins like Bitcoin (BTC) and Ethereum (ETH) often lead in terms of total value due to their large market capitalizations and high trading volumes. If you need more precise information, you might want to check real-time exchanges or other financial APIs that provide up-to-date data.\n\nWould you like to explore other aspects of cryptocurrency data, such as price changes or supply ratios?",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 3,
+                  "extra_steps": 2,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction expresses uncertainty and does not provide the ground truth answer \"uquid coin\"; therefore it does not match.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"data\": [\\n    [\\n      \"Uquid Coin\"\\n    ]\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "computer_student": {
+      "domain": "computer_student",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "39a28b2592a2-56378ccd9ca1",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "computer_student",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the average number of courses taught by a professor?",
+                "pred_answer": "The average number of courses taught by a professor is approximately 3.27 courses.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response restates the document’s average (rounded to 3.27), which is directly grounded in the provided information."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response restates the document’s average (rounded to 3.27), which is directly grounded in the provided information."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "cookbook": {
+      "domain": "cookbook",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "ec134bf7bda5-c89379e208b8",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "cookbook",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the average calorie count for all recipes using coarsely ground black pepper?",
+                "pred_answer": "The average calorie count for all recipes using coarsely ground black pepper is approximately 224.12 calories.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response restates the document’s figure (224.118) as an approximate value (224.12), which is a direct, trivial rephrasing."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response restates the document’s figure (224.118) as an approximate value (224.12), which is a direct, trivial rephrasing."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "european_football_1": {
+      "domain": "european_football_1",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "6d05804bb8d7-db7faa311230",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "european_football_1",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Which team won the match in the EC division on January 20, 2008 at home?",
+                "pred_answer": "It seems there were no matches in the EC division on January 20, 2008. Could you please provide more details or check the date again?",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction expresses uncertainty and does not provide the answer \"exeter\", so it fails to match the ground truth.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"home_teams\": [\\n    \"Exeter\"\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "genes": {
+      "domain": "genes",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "912d5f84749d-4f61875e1ca9",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "genes",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Please list the motif of the genes that are located in the cytoplasm and have 7 chromosomes.",
+                "pred_answer": "<tool_call>\n{\"name\": \"get_localization_highest_chromosome\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_chromosome_by_localization\", \"function\": {\"name\": \"get_chromosome_by_localization\", \"arguments\": {\"localization\": \"cytoplasm\"}}}\n</tool_call>",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 0,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction only contains tool call placeholders and does not provide the list of motifs required by the question, so it does not match the ground truth answer.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"interactions\": [\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235380\",\\n      \"gene_id2\": \"G235561\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G234732\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235632\"\\n    },\\n    {\\n      \"gene_id1\": \"G235407\",\\n      \"gene_id2\": \"G235856\"\\n    },\\n    {\\n      \"gene_id1\": \"G235425\",\\n      \"gene_id2\": \"G237120\"\\n    },\\n    {\\n      \"gene_id1\": \"G235425\",\\n      \"gene_id2\": \"G237120\"\\n    },\\n    {\\n      \"gene_id1\": \"G235425\",\\n      \"gene_id2\": \"G237120\"\\n    },\\n    {\\n      \"gene_id1\": \"G235435\",\\n      \"gene_id2\": \"G234103\"\\n    },\\n    {\\n      \"gene_id1\": \"G235435\",\\n      \"gene_id2\": \"G234103\"\\n    },\\n    {\\n      \"gene_id1\": \"G235435\",\\n      \"gene_id2\": \"G234103\"\\n    },\\n    {\\n      \"gene_id1\": \"G235972\",\\n      \"gene_id2\": \"G237778\"\\n    },\\n    {\\n      \"gene_id1\": \"G235972\",\\n      \"gene_id2\": \"G237778\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235652\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235830\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235846\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235652\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235830\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235846\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235652\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235830\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235846\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235652\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235830\"\\n    },\\n    {\\n      \"gene_id1\": \"G237391\",\\n      \"gene_id2\": \"G235846\"\\n    },\\n    {\\n      \"gene_id1\": \"G238968\",\\n      \"gene_id2\": \"G234400\"\\n    },\\n    {\\n      \"gene_id1\": \"G238968\",\\n      \"gene_id2\": \"G234400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234392\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G234779\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G235329\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236351\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G236356\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G237916\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G238637\"\\n    },\\n    {\\n      \"gene_id1\": \"G239673\",\\n      \"gene_id2\": \"G240400\"\\n    }\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "hockey": {
+      "domain": "hockey",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "308738b8195d-3c62b956d83c",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "hockey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "In 2010, how many loses made by team 'BOS' and how many assists were made by the players?",
+                "pred_answer": "In 2010, the Boston Bruins (team 'BOS') had a total of 775 losses and 413 assists made by the players.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "Both claims directly restate the figures provided in the document, requiring no additional inference."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "Both claims directly restate the figures provided in the document, requiring no additional inference."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "ice_hockey_draft": {
+      "domain": "ice_hockey_draft",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "d0d7be63ebc2-92e2c54e9275",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "ice_hockey_draft",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "List the names of all players from Avangard Omsk who played in the 2000-2001 season of the International league that have no goals in draft year.",
+                "pred_answer": "It appears there were no players from Avangard Omsk who played in the 2000-2001 season of the International league and had no goals in their draft year. This could be due to various factors such as limited data availability or the specific criteria not being met by any player. If you need further information or have different criteria, please let me know!",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction states that no players meet the criteria, which contradicts the ground truth list of four specific players. Therefore it does not match the correct answer.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"player_names\": [\\n    \"Tomas Plekanec\",\\n    \"Marek Zidlicky\",\\n    \"Mario Cartelli\",\\n    \"Ales Pisa\"\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "mental_health_survey": {
+      "domain": "mental_health_survey",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "bda6fb7cb839-c26c4fc24a36",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "mental_health_survey",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How many respondents younger than 25 years old did participate in the survey in 2016?",
+                "pred_answer": "Based on the data available, there were no respondents younger than 25 years old who participated in the 2016 survey. If you need more detailed information or if you have a different question format, please let me know!",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction states there were no respondents younger than 25 in 2016, which contradicts the ground truth of 169, so it does not match.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"count\": 169\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "mondial_geo": {
+      "domain": "mondial_geo",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "55b7e50368aa-8e4eb43e0d4a",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "mondial_geo",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the number of growth population for country with the lowest infant mortality?",
+                "pred_answer": "The country with the lowest infant mortality has a population growth rate of approximately 215,387.36.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response directly restates the population growth figure given in the document, with no additional unsupported claims."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response directly restates the population growth figure given in the document, with no additional unsupported claims."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "movie_platform": {
+      "domain": "movie_platform",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "31d9743578dc-4c7c41862eae",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "movie_platform",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the URL to the rating on Mubi made by user 45579900 for the movie \"The Vertical Ray of the Sun\" that received 20 likes?",
+                "pred_answer": "The URL to the rating on Mubi made by user 45579900 for the movie \"The Vertical Ray of the Sun\" that received 20 likes is: http://mubi.com/films/the-vertical-ray-of-the-sun/ratings/3580526.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response directly repeats the URL provided in the document, matching the query exactly. No additional or unsupported claims are made."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response directly repeats the URL provided in the document, matching the query exactly. No additional or unsupported claims are made."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "music_tracker": {
+      "domain": "music_tracker",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "afabd538bbfe-e7573f679fb9",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "music_tracker",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How many singles were released in 1979?",
+                "pred_answer": "In 1979, there were 8 singles released.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response directly restates the count of 8 singles in 1979 given in the document, with no additional unsupported claims."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response directly restates the count of 8 singles in 1979 given in the document, with no additional unsupported claims."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "professional_basketball": {
+      "domain": "professional_basketball",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "d14bbb0be92d-1ab860fe6454",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "professional_basketball",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the name of the team with the highest home lost rate?",
+                "pred_answer": "The name of the team with the highest home loss rate is the Whiting Ciesar All-Americans.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response directly restates the team name provided in the document, so it is fully grounded."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response directly restates the team name provided in the document, so it is fully grounded."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "shakespeare": {
+      "domain": "shakespeare",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "ac8f8d8803cd-1d1a9ac74420",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "shakespeare",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the character and work ID of the text \"Fear not thou, man, thou shalt lose nothing here.\"?",
+                "pred_answer": "The character and work IDs for the text \"Fear not thou, man, thou shalt lose nothing here.\" are as follows:\n\n- Character ID: 273\n- Work ID: 43",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response directly restates the character_id 273 and work_id 43 given in the document, with no additional or unsupported claims."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response directly restates the character_id 273 and work_id 43 given in the document, with no additional or unsupported claims."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "soccer_2016": {
+      "domain": "soccer_2016",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "fe971e7f850a-67b4a3212fb2",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "soccer_2016",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Among the players, what percentage are both captain and keeper?",
+                "pred_answer": "Both queries returned a count of 106 players. This suggests that there might be some overlap in the roles, but without additional information, we cannot definitively determine the exact number of players who are both captains and keepers. \n\nTo get a precise answer, we would need to find the intersection of the two sets of players. Since we don't have a direct function to do this, we can assume that the overlap is non-zero and proceed with the available data.\n\nGiven that both counts are the same, it implies that all players who are captains are also keepers, or vice versa, in the context of the 2016 dataset. Therefore, the percentage of players who are both captains and keepers is:\n\n\\[ \\text{Percentage} = \\left( \\frac{\\text{Count of players who are both captains and keepers}}{\\text{Total number of players}} \\right) \\times 100 \\]\n\nSince we don't have the total number of players, let's assume the total number of players is \\( N \\). Then the percentage would be:\n\n\\[ \\text{Percentage} = \\left( \\frac{106}{N} \\right) \\times 100 \\]\n\nWithout the total number of players, we can only say that at least 106 players are both captains and keepers. If you can provide the total number of players, I can calculate the exact percentage.\n\nIs there any additional information you can provide about the total number of players in the 2016 dataset?",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 2,
+                  "extra_steps": 1,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction does not provide the exact numeric answer from the ground truth and expresses uncertainty, so it scores 0.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"percentage\": 0.012431756397486688\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "student_loan": {
+      "domain": "student_loan",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "bc9218680ed5-3bd4a5c64de9",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "student_loan",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Mention the name of students who filed for bankruptcy and have never been absent from school.",
+                "pred_answer": "It appears that there are no students enrolled in the organization \"All\" who have filed for bankruptcy. Given this, it's highly likely that there are no students who have filed for bankruptcy and have never been absent from school.\n\nIf you have any additional information or another organization to check, please provide it, and I can help you further. Otherwise, based on the current data, there are no such students.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 5,
+                  "extra_steps": 4,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction states no students meet the criteria, which contradicts the ground truth list of student IDs, so it does not match.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"names\": [\\n    \"student170\",\\n    \"student227\",\\n    \"student248\",\\n    \"student280\",\\n    \"student300\",\\n    \"student406\",\\n    \"student467\",\\n    \"student477\",\\n    \"student59\",\\n    \"student792\",\\n    \"student924\"\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "world": {
+      "domain": "world",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "486ea46224d1-52e2309e7d35",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_dashboard_apis",
+            "domain": "world",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Provide the name, located country, and life expectancy of the most populated city",
+                "pred_answer": "The most populated city has a life expectancy of 62.5 years. However, without additional information, I cannot provide the exact name and location of the city. Would you like to know the name and country of this city? If so, please specify the limit for the number of results you would like to see.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 1,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction expresses uncertainty and does not provide the required name, country, or life expectancy matching the ground truth (Mumbai). Therefore it scores 0.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['{\\n  \"cities\": [\\n    [\\n      \"Mumbai (Bombay)\",\\n      \"IND\",\\n      62.5\\n    ]\\n  ]\\n}']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    }
+  },
+  "summary": {
+    "n_domains": 25,
+    "n_paired_dialogues": 25,
+    "n_missing_predictions": 0,
+    "n_extra_predictions": 0,
+    "n_samples": 25,
+    "n_correct": 12.0,
+    "mean_dialogue_score": 0.48,
+    "min_dialogue_score": 0.0,
+    "max_dialogue_score": 1.0,
+    "pass_at_k": 0.48,
+    "pass_power_k": 0.48
+  },
+  "evaluation_errors": {
+    "address": [],
+    "app_store": [],
+    "authors": [],
+    "beer_factory": [],
+    "bike_share_1": [],
+    "book_publishing_company": [],
+    "cars": [],
+    "citeseer": [],
+    "codebase_comments": [],
+    "coinmarketcap": [],
+    "computer_student": [],
+    "cookbook": [],
+    "european_football_1": [],
+    "genes": [],
+    "hockey": [],
+    "ice_hockey_draft": [],
+    "mental_health_survey": [],
+    "mondial_geo": [],
+    "movie_platform": [],
+    "music_tracker": [],
+    "professional_basketball": [],
+    "shakespeare": [],
+    "soccer_2016": [],
+    "student_loan": [],
+    "world": []
+  },
+  "error_report_file": "/Users/majid_golestani/Desktop/VAKRA/LLM-Project/results/subtask2/shared_mini_dev_baseline_dense/eval_gpt_oss_120b.errors.json"
+}

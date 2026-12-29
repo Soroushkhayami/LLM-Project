@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "10050cfaf017-857d39a94c69",
+    "domain": "bike_share_1",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.472,
+    "n_all_tools": 110,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 5694,
+      "completion_tokens": 51,
+      "total_tokens": 5745
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

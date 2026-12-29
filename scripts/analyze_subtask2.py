@@ -31,8 +31,8 @@ def _extract_calls(record: dict) -> List[dict]:
     return [c for c in (seq.get("tool_call") or []) if isinstance(c, dict)]
 
 
-def analyze_run(pred_dir: Path, gt_dir: Path) -> Dict[str, Any]:
-    eval_path = pred_dir / "eval_results.json"
+def analyze_run(pred_dir: Path, gt_dir: Path, eval_file: str = "eval_results.json") -> Dict[str, Any]:
+    eval_path = Path(eval_file) if Path(eval_file).is_absolute() else (pred_dir / eval_file)
     eval_data = json.loads(eval_path.read_text(encoding="utf-8")) if eval_path.exists() else {}
     eval_domains = eval_data.get("domains", {})
 
@@ -43,7 +43,8 @@ def analyze_run(pred_dir: Path, gt_dir: Path) -> Dict[str, Any]:
     pred_files = sorted(
         p for p in pred_dir.glob("*.json")
         if not p.name.endswith(("_tools.json", "_telemetry.json"))
-        and p.name not in ("eval_results.json", "eval_results.errors.json", "run_meta.json", "analysis_summary.json")
+        and not p.name.startswith("eval_")
+        and p.name not in ("config.json", "eval_results.json", "eval_results.errors.json", "run_meta.json", "analysis_summary.json")
     )
 
     for pred_file in pred_files:
@@ -92,6 +93,9 @@ def analyze_run(pred_dir: Path, gt_dir: Path) -> Dict[str, Any]:
             tool_match = False
             argn_match = False
             argv_match = False
+            gt_keys: set[str] = set()
+            matching_calls: List[dict] = []
+            empty_matching_calls = 0
 
             if gt_calls:
                 gt_c = gt_calls[0]
@@ -103,6 +107,9 @@ def analyze_run(pred_dir: Path, gt_dir: Path) -> Dict[str, Any]:
                 matching_calls = [c for c in pr_calls if c.get("name") == gt_name]
                 if matching_calls:
                     tool_match = True
+                    empty_matching_calls = sum(
+                        1 for c in matching_calls if not (c.get("arguments") or {})
+                    )
                     for c in matching_calls:
                         p_args = c.get("arguments") or {}
                         if set(p_args.keys()) == gt_keys:
@@ -111,6 +118,9 @@ def analyze_run(pred_dir: Path, gt_dir: Path) -> Dict[str, Any]:
                             if p_norm == gt_norm:
                                 argv_match = True
                                 break
+
+            n_tool_calls = len(pr_calls)
+            n_empty_arg_calls = sum(1 for c in pr_calls if not (c.get("arguments") or {}))
 
             ev = eval_dialogues.get(uid, {})
             grounded_score = float(ev.get("score", 0.0)) if ev else 0.0
@@ -124,7 +134,7 @@ def analyze_run(pred_dir: Path, gt_dir: Path) -> Dict[str, Any]:
             comp = tel.get("compaction") or {}
             err_msg = tel.get("error", "")
 
-            # Failure classification
+            # Failure classification (distinguishes empty_args from wrong_arg_names)
             if grounded_score >= 1.0:
                 category = "success"
             elif "maximum context length" in err_msg or "400" in err_msg:
@@ -138,7 +148,15 @@ def analyze_run(pred_dir: Path, gt_dir: Path) -> Dict[str, Any]:
             elif not tool_match:
                 category = "wrong_tool"
             elif not argn_match:
-                category = "wrong_arg_names"
+                if (
+                    gt_keys
+                    and matching_calls
+                    and empty_matching_calls > 0
+                    and empty_matching_calls * 2 >= len(matching_calls)
+                ):
+                    category = "empty_args"
+                else:
+                    category = "wrong_arg_names"
             elif not argv_match:
                 category = "wrong_arg_values"
             else:
@@ -152,6 +170,8 @@ def analyze_run(pred_dir: Path, gt_dir: Path) -> Dict[str, Any]:
                 "query": (gt.get("output") or [{}])[0].get("query", ""),
                 "gt_tool": gt_tool_names[0] if gt_tool_names else "",
                 "pred_tools": pr_tool_names,
+                "n_tool_calls": n_tool_calls,
+                "n_empty_arg_calls": n_empty_arg_calls,
                 "shortlist_recall": recall_hit,
                 "tool_match": tool_match,
                 "argn_match": argn_match,
@@ -181,6 +201,8 @@ def analyze_run(pred_dir: Path, gt_dir: Path) -> Dict[str, Any]:
                 "argn_acc": round(sum(r["argn_match"] for r in d_rows) / n, 4),
                 "argv_acc": round(sum(r["argv_match"] for r in d_rows) / n, 4),
                 "grounded_acc": round(sum(r["grounded_score"] for r in d_rows) / n, 4),
+                "total_tool_calls": sum(r["n_tool_calls"] for r in d_rows),
+                "empty_arg_calls": sum(r["n_empty_arg_calls"] for r in d_rows),
                 "avg_prompt_tokens": round(sum(r["prompt_tokens"] for r in d_rows) / n, 1),
                 "avg_completion_tokens": round(sum(r["completion_tokens"] for r in d_rows) / n, 1),
                 "avg_total_tokens": round(sum(r["total_tokens"] for r in d_rows) / n, 1),
@@ -198,6 +220,8 @@ def analyze_run(pred_dir: Path, gt_dir: Path) -> Dict[str, Any]:
         "argn_acc": round(sum(r["argn_match"] for r in all_samples) / total_n, 4) if total_n else 0.0,
         "argv_acc": round(sum(r["argv_match"] for r in all_samples) / total_n, 4) if total_n else 0.0,
         "grounded_acc": round(sum(r["grounded_score"] for r in all_samples) / total_n, 4) if total_n else 0.0,
+        "total_tool_calls": sum(r["n_tool_calls"] for r in all_samples),
+        "empty_arg_calls": sum(r["n_empty_arg_calls"] for r in all_samples),
         "avg_total_tokens": round(sum(r["total_tokens"] for r in all_samples) / total_n, 1) if total_n else 0.0,
         "total_tokens": sum(r["total_tokens"] for r in all_samples),
         "est_tokens_saved_by_compaction": sum(r["est_tokens_saved_by_compaction"] for r in all_samples),
@@ -221,10 +245,15 @@ def main() -> None:
         default=Path(os.environ.get("VAKRA_DIR", str(Path.home() / "vakra")))
         / "data" / "train" / "capability_2_dashboard_apis" / "output",
     )
+    ap.add_argument("--eval-file", type=str, default="eval_results.json")
     ap.add_argument("--output", type=Path, default=None)
     args = ap.parse_args()
 
-    report = analyze_run(args.pred_dir.expanduser().resolve(), args.gt_dir.expanduser().resolve())
+    report = analyze_run(
+        args.pred_dir.expanduser().resolve(),
+        args.gt_dir.expanduser().resolve(),
+        eval_file=args.eval_file,
+    )
     out_path = args.output or (args.pred_dir / "analysis_summary.json")
     out_path.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
 
@@ -233,7 +262,8 @@ def main() -> None:
     print(
         f"Recall@k={ov['shortlist_recall']} | Tool={ov['tool_acc']:.1%} | "
         f"ArgN={ov['argn_acc']:.1%} | ArgV={ov['argv_acc']:.1%} | "
-        f"Grounded={ov['grounded_acc']:.1%} | AvgTokens={ov['avg_total_tokens']}"
+        f"Grounded={ov['grounded_acc']:.1%} | EmptyCalls={ov['empty_arg_calls']}/{ov['total_tool_calls']} | "
+        f"AvgTokens={ov['avg_total_tokens']}"
     )
     print(f"Failure breakdown: {ov['failures']}")
     for dom, ds in report["domains"].items():

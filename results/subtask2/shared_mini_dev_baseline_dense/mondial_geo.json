@@ -1,0 +1,24 @@
+[
+  {
+    "uuid": "55b7e50368aa-8e4eb43e0d4a",
+    "domain": "mondial_geo",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.4153300000180025,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "What is the number of growth population for country with the lowest infant mortality?",
+        "answer": "The country with the lowest infant mortality has a population growth rate of approximately 215,387.36.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "get_lowest_infant_mortality_population_growth",
+              "arguments": {}
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

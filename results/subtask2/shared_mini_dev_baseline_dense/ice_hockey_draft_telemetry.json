@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "d0d7be63ebc2-92e2c54e9275",
+    "domain": "ice_hockey_draft",
+    "status": "success",
+    "error": "",
+    "duration_s": 4.009,
+    "n_all_tools": 79,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 5786,
+      "completion_tokens": 129,
+      "total_tokens": 5915
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

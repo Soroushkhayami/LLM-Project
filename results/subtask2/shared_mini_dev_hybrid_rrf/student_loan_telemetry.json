@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "bc9218680ed5-3bd4a5c64de9",
+    "domain": "student_loan",
+    "status": "success",
+    "error": "",
+    "duration_s": 8.655,
+    "n_all_tools": 167,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 2,
+    "token_usage": {
+      "llm_calls": 3,
+      "prompt_tokens": 6288,
+      "completion_tokens": 376,
+      "total_tokens": 6664
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

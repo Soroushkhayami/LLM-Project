@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "ac8f8d8803cd-1d1a9ac74420",
+    "domain": "shakespeare",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.086,
+    "n_all_tools": 94,
+    "n_shortlisted_tools": 20,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 4789,
+      "completion_tokens": 72,
+      "total_tokens": 4861
+    },
+    "compaction": {
+      "calls": 1,
+      "compacted_calls": 0,
+      "raw_chars": 92,
+      "compacted_chars": 92,
+      "est_tokens_saved": 0
+    }
+  }
+]

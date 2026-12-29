@@ -1,0 +1,25 @@
+[
+  {
+    "uuid": "4ee813c5e32d-c8fb393c5a27",
+    "domain": "citeseer",
+    "status": "success",
+    "error": "",
+    "duration_s": 2.915,
+    "n_all_tools": 19,
+    "n_shortlisted_tools": 19,
+    "n_tool_calls": 1,
+    "token_usage": {
+      "llm_calls": 2,
+      "prompt_tokens": 4629,
+      "completion_tokens": 113,
+      "total_tokens": 4742
+    },
+    "compaction": {
+      "calls": 0,
+      "compacted_calls": 0,
+      "raw_chars": 0,
+      "compacted_chars": 0,
+      "est_tokens_saved": 0
+    }
+  }
+]

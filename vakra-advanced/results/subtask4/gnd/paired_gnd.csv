@@ -1,0 +1,15 @@
+left,right,subset,n,left_gnd,right_gnd,gains,losses,delta_pp
+Baseline,Full,paired,24,8,10,3,1,8.333
+Baseline,Full,both_completed,19,6,7,2,1,5.263
+Full,Topic,paired,25,11,12,1,0,4.0
+Full,Topic,both_completed,21,9,10,1,0,4.762
+Baseline,Topic,paired,24,8,11,3,0,12.5
+Baseline,Topic,both_completed,19,6,8,2,0,10.526
+A,B,paired,25,8,9,1,0,4.0
+A,B,both_completed,20,6,6,0,0,0.0
+A,C,paired,25,8,9,1,0,4.0
+A,C,both_completed,21,7,8,1,0,4.762
+B,Full,paired,25,9,11,3,1,8.0
+B,Full,both_completed,21,7,9,3,1,9.524
+C,Full,paired,25,9,11,3,1,8.0
+C,Full,both_completed,20,7,8,2,1,5.0

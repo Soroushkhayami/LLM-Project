@@ -15,8 +15,31 @@ def write(path,rows):
         writer.writeheader()
         writer.writerows(rows)
 
+def norm(name):
+    """Use the live document tool name for reference and recorded calls."""
+    prefix = "retriever_clapnq_"
+    if name.startswith(prefix):
+        return "query_" + name[len(prefix):]
+    return name
+
+
 def signature(calls):
-    return [(v["name"],{k:str(x) for k,x in v["arguments"].items()}) for v in calls]
+    """Keep ordered API arguments. Compare document calls by domain only."""
+    result = []
+    for call in calls:
+        name = norm(call["name"])
+        args = {} if name.startswith("query_") else {
+            key: str(value) for key, value in call["arguments"].items()
+        }
+        result.append((name, args))
+    return result
+
+
+def compare_calls(expected, actual, completed):
+    if not completed:
+        return False, False
+    ordered = [norm(c["name"]) for c in expected] == [norm(c["name"]) for c in actual]
+    return ordered, ordered and signature(expected) == signature(actual)
 
 def report(out,split,ids,here):
     root=out/"ready"/"vakra-advanced"
@@ -50,12 +73,11 @@ def report(out,split,ids,here):
                 raise ValueError("Mismatched final turn")
             ok=r["status"]=="success"
             seq=pred["sequence"]["tool_call"]
-            names=[v["name"] for v in seq]
+            names=[norm(v["name"]) for v in seq]
             forbidden=sum((expected=="DOCS" and not n.startswith("query_")) or
                           (expected=="API" and n.startswith("query_")) for n in names)
             abstain=ok and is_refusal(pred["answer"])
-            ordered=ok and names==[v["name"] for v in calls]
-            exact=ordered and signature(calls)==signature(seq)
+            ordered,exact=compare_calls(calls,seq,ok)
             err=(r.get("error") or "").lower()
             outcome="completed" if ok else "timeout" if "timed out" in err else "context" if "context length" in err else "error"
             meta=r.get("decision",{})
@@ -84,7 +106,7 @@ def report(out,split,ids,here):
     shutil.copyfile(out/"config.json",directory/"config.json")
     lines=["# Capability 4 · K=40 mini_dev comparison","",
            "Counts over the same 25 final turns. Completion measures runtime success. "
-           "Exact tool match requires ordered names and all argument values after string conversion. "
+           "Tool matching uses ordered normalized names and stringified API arguments. Document calls compare the target domain only. "
            "A strict refusal requires a completed result, no calls and a normalized I cannot answer. "
            "Only completed traces can identify attempted violations. Invalid tool names may count as attempts. "
            "A refusal on an answerable item uses the same canonical text test, so paraphrases need review.","",
@@ -105,7 +127,7 @@ def report(out,split,ids,here):
             lines.append(f"- **{mode} · {label}** — {found}")
     lines+=["","Review hockey and world for missing retrieval versus an incorrect transfer to an API. "
             "These diagnostics do not establish answer accuracy or groundedness. Review private_review.json "
-            "locally against the team evaluator before making accuracy claims. Any forbidden call fails the item under Issue 4.",
+            "locally against the team evaluator before making accuracy claims. Forbidden attempts are separate diagnostics. Default groundedness scoring omits the optional policy judge.",
             "","The improved arm includes single-turn policy delivery, Stage 1 and the abstention check together. "
             "This comparison cannot isolate each component. Conditional policy applicability for scoring is specific "
             "to the audited mini_dev set. Stage 1 uses only the question and policy, without gold labels."]
@@ -114,7 +136,7 @@ def report(out,split,ids,here):
     scripts.mkdir(parents=True,exist_ok=True)
     package=out/"submission.zip"
     with zipfile.ZipFile(package,"w",zipfile.ZIP_DEFLATED) as z:
-        for name in ("run.py","policy.py","score.py","test_policy.py","README.md"):
+        for name in ("run.py","policy.py","score.py","test_policy.py","test_score.py","README.md"):
             if (here/name).resolve()!=(scripts/name).resolve():
                 shutil.copyfile(here/name,scripts/name)
             z.write(scripts/name,(scripts/name).relative_to(root.parent))

@@ -19,7 +19,7 @@ Run the following command at the repository root with Python 3.11 or newer.
 python agent/subtask4_demo.py
 ```
 
-The example uses the measured filter with two illustrative tool names. It makes no model or network requests. Conditional policies still require a model in the live experiment.
+The example uses the measured filter with two illustrative tool names. It makes no model or network requests. Full asks Qwen to classify conditional policies. [Topic v1](../vakra-advanced/scripts/subtask4/topic_check.py) and the two retry variants instead use a fixed database map.
 
 | Rule | Permitted tools in this example |
 |---|---|

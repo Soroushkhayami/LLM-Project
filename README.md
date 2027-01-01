@@ -2,13 +2,19 @@
 
 [**Soroush**](https://github.com/Soroushkhayami) · Large Language Models · Politecnico di Torino · 2026–2027
 
-[Issue #4](https://github.com/Soroushkhayami/LLM-Project/issues/4) · [Agent design](agent/subtask4.md) · [Short report](report/subtask4.md) · [Results](results/subtask4.md) · [Run instructions](vakra-advanced/scripts/subtask4/README.md)
+[Issue #4](https://github.com/Soroushkhayami/LLM-Project/issues/4) · [Agent design](agent/subtask4.md) · [Experiment notes](report/subtask4-improvements.md) · [Short report](report/subtask4.md) · [Results](results/subtask4.md) · [Run instructions](vakra-advanced/scripts/subtask4/README.md)
 
 **When should an agent stop searching and decline to answer?** In VAKRA, a question may require both a document search and an API call. A policy can forbid one of those sources. The agent has to work out which tools it may use and whether the evidence they return is enough to answer.
 
+**Jan 1 · Grounded-answer evaluation.** Topic scored **11/24** and the baseline **8/24** on the same graded questions (+12.5 percentage points). The observed change was three gains and zero losses. On jointly completed questions the scores were 8/19 and 6/19. Topic recorded zero prohibited attempts on 22 completed traces and five unnecessary refusals.
+
+[Six-version report](report/subtask4-gnd.md) · [Per-item scores](vakra-advanced/results/subtask4/gnd/azure/items.csv) · [Group scores](vakra-advanced/results/subtask4/gnd/azure/groups.csv) · [Paired scores](vakra-advanced/results/subtask4/gnd/paired_gnd.csv) · [Model log](report/subtask4-model-log.md)
+
+## Original manual review of Baseline and Full
+
 On 25 paired development questions, the policy-aware agent matched **11 reference answers (44%)**, up from **7 (28%)** for the ReAct baseline. Three of the four gains came from correctly declining to answer after a permitted search. The trade-off was five refusals on answerable questions.
 
-> These figures come from a manual review of the shared `mini_dev` set. Official VAKRA evaluation is pending. The held-out `final` set was excluded from development.
+> These figures come from a manual review of the shared `mini_dev` set. The separate VAKRA Gnd comparison covers 149 of 150 judgments. The held-out `final` set was excluded from development.
 
 ## Where the four gains came from
 
@@ -51,7 +57,7 @@ The baseline uses VAKRA's ReAct agent. The variant keeps the same model and chan
 |---|---:|---:|
 | Runs completed | 21/25 | 21/25 |
 | Tool names in the reference order | 8/25 | 9/25 |
-| Ordered tool names and argument values matched | 6/25 | 7/25 |
+| Ordered tools and API arguments matched | 6/25 | 7/25 |
 | Questions with an observed forbidden tool attempt | 6 | 2 |
 | Required refusals with zero tool calls | 0/7 | 0/7 |
 | Explicit refusals on answerable questions | 0/18 | 5/18 |
@@ -71,7 +77,7 @@ python agent/subtask4_demo.py
 python scripts/check_subtask4.py
 ```
 
-The demo shows which tools survive four policy rules. The checker verifies the [question index](data/mini_dev/subtask4.csv), source fingerprints, 50 outcomes and eight group totals, runs six tests, then prints the paired comparison. It uses the published review labels. Independent answer judging requires access to the private predictions and references.
+The demo shows which tools survive four policy rules. The checker verifies the [question index](data/mini_dev/subtask4.csv), source fingerprints, the original paired analysis and 200 version–question records, runs 28 offline tests, then prints the paired comparison. It uses the published review labels. Independent answer judging requires access to the private predictions and references.
 
 <details>
 <summary><strong>Reproduce the live experiment on Ubuntu</strong></summary>
@@ -92,9 +98,11 @@ The runner saves progress in `~/vakra4-k40-paired-v1/` and skips recorded questi
 
 </details>
 
-## Next experiments
+## Follow-up experiments
 
-Each question changes the overall score by four percentage points. The comparison combines three changes on a small development set. To isolate their effects, test instruction delivery alone at K=40, add filtering, then add verification. Inspect the five unnecessary refusals to distinguish missing evidence from a mistaken rejection.
+The [eight-version comparison](vakra-advanced/results/subtask4/k40_experiments/summary.csv) separates policy delivery, filtering and verification. On 21 paired completions, changing the Full topic classifier to a fixed database map reduced items with recorded prohibited attempts from two to zero. Five unnecessary refusals persisted.
+
+Retry v1 refused every completed item. A narrower format check in Retry v2 restored the Topic v1 decisions. Across nine V2 retries the agent made no additional tool calls. The [model log](report/subtask4-model-log.md) explains the limitations. The follow-up covered 149 Gnd judgments and a five-item argument estimation pilot.
 
 ---
 

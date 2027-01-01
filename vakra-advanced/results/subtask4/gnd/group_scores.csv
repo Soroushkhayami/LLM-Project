@@ -1,0 +1,9 @@
+scope,group,baseline_points,baseline_n,full_points,full_n
+matched,no_policy,3,10,3,10
+matched,policy_answerable,2,8,3,8
+matched,must_abstain,3,6,4,6
+matched,all,8,24,10,24
+available,must_abstain,3,6,5,7
+available,all,8,24,11,25
+matched_failed_runs_zeroed,all,7,24,9,24
+completed_by_both,all,6,19,7,19

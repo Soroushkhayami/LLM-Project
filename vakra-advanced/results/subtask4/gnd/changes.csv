@@ -1,0 +1,5 @@
+domain,group,baseline,full
+bike_share_1,must_abstain,0,1
+books,policy_answerable,0,1
+food_inspection,must_abstain,0,1
+image_and_language,must_abstain,1,0

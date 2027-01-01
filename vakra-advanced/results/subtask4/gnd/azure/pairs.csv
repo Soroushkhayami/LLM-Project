@@ -1,0 +1,15 @@
+left,right,subset,n,left_sum,right_sum,gains,losses
+Baseline,Full,paired,24,8.0,10.0,3,1
+Baseline,Full,both_completed,19,6.0,7.0,2,1
+Full,Topic,paired,25,11.0,12.0,1,0
+Full,Topic,both_completed,21,9.0,10.0,1,0
+Baseline,Topic,paired,24,8.0,11.0,3,0
+Baseline,Topic,both_completed,19,6.0,8.0,2,0
+A,B,paired,25,8.0,9.0,1,0
+A,B,both_completed,20,6.0,6.0,0,0
+A,C,paired,25,8.0,9.0,1,0
+A,C,both_completed,21,7.0,8.0,1,0
+B,Full,paired,25,9.0,11.0,3,1
+B,Full,both_completed,21,7.0,9.0,3,1
+C,Full,paired,25,9.0,11.0,3,1
+C,Full,both_completed,20,7.0,8.0,2,1

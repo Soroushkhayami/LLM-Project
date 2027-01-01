@@ -1,5 +1,7 @@
 # VAKRA · Subtask 4 | Multi-source reasoning
 
+**Jan 1 update** · [Six-version Gnd evaluation](../../../report/subtask4-gnd.md) · Topic 11/24 vs Baseline 8/24 on shared questions. The original manual comparison below covers Full and Baseline.
+
 [Issue #4](https://github.com/Soroushkhayami/LLM-Project/issues/4) · [K=40 analysis](k40/README.md) · [Implementation and reproduction](../../scripts/subtask4/README.md) · [Earlier K=10 pilot](pilot_k10/README.md)
 
 **On 25 paired development questions, the policy-aware agent matched four more final answers.** Three gains were refusals after a permitted document search. The remaining gain was a correct book count. The agent still attempted prohibited tools on two questions and declined five answerable requests.
@@ -11,7 +13,11 @@
 | Must abstain | 7 | 6 → 5 | 0 → 3 | 0 → 0 |
 | **All** | **25** | **21 → 21** | **7 → 11** | **6 → 7** |
 
-The answer column is a qualitative review against supplied final-turn references. Official VAKRA evaluation is pending. The zero-call refusal diagnostic remains 0/7 in both runs because each of the three new refusals followed a permitted call. The variant combines single-turn instruction delivery, source filtering and evidence checking. This experiment measures the combination.
+The answer column is a qualitative review against supplied final-turn references. The separate VAKRA Gnd comparison covers 149 of 150 judgments. The zero-call refusal diagnostic remains 0/7 in both runs because each of the three new refusals followed a permitted call. The variant combines single-turn instruction delivery, source filtering and evidence checking. This experiment measures the combination.
+
+## Follow-up experiments
+
+[Topic v1](topic_v1.md) reduced observed forbidden attempts to zero on 22 completed items. [Retry v1](retry_v1.md) then refused all 22 completed items, including 16 answerable questions. Retry v2 restored the Topic v1 decision pattern without adding any tool calls during its nine completed retries. See the [eight-version comparison](k40_experiments/summary.csv) and [model log](../../../report/subtask4-model-log.md). We retained Topic v1 for further comparison. The manual answer review above covers only the original paired runs.
 
 ## Files to inspect
 

@@ -1,0 +1,9 @@
+domain,group,B,Full
+airline,no_policy,0.0,0.0
+bike_share_1,must_abstain,0.0,1.0
+food_inspection,must_abstain,0.0,1.0
+hockey,no_policy,0.0,0.0
+olympics,policy_answerable,0.0,0.0
+soccer_2016,must_abstain,0.0,1.0
+talkingdata,no_policy,0.0,0.0
+world,no_policy,0.0,0.0

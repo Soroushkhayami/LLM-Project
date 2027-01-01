@@ -1,0 +1,10 @@
+version,domain,agent_status,gnd,judge_status
+Baseline,app_store,timeout,0,graded
+Baseline,authors,context,0,graded
+Baseline,books,context,0,graded
+Baseline,soccer_2016,timeout,1,graded
+Baseline,ice_hockey_draft,success,,deferred_413
+Full,app_store,timeout,0,graded
+Full,authors,context,0,graded
+Full,ice_hockey_draft,timeout,1,graded
+Full,restaurant,timeout,1,graded

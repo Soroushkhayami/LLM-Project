@@ -1,5 +1,7 @@
 # Subtask 4 · Results by question
 
+**Jan 1 update** · [Six-version Gnd evaluation](../report/subtask4-gnd.md) · Topic 11/24 vs Baseline 8/24 on shared questions. The original manual comparison below covers Full and Baseline.
+
 [Short report](../report/subtask4.md) · [Full analysis](../vakra-advanced/results/subtask4/k40/README.md) · [Earlier K=10 pilot](../vakra-advanced/results/subtask4/pilot_k10/README.md)
 
 ## Paired final-answer review at K=40
@@ -25,4 +27,8 @@ The four gains occurred on `bike_share_1`, `books`, `food_inspection` and `socce
 | How were the answers reviewed? | [Review criteria](../vakra-advanced/results/subtask4/k40/README.md) |
 | Which model and settings were used? | [Configuration](../vakra-advanced/results/subtask4/k40/config.json) |
 
-Run `python scripts/check_subtask4.py` from the repository root with Python 3.11 or newer to recompute the paired table and run the offline tests. The checks use published manual labels. Official benchmark scoring remains pending.
+Run `python scripts/check_subtask4.py` from the repository root with Python 3.11 or newer to recompute the paired table and run the offline tests. The checks use published manual labels. See the [Gnd report](../report/subtask4-gnd.md) for judge scores.
+
+## Additional experiments
+
+[Eight-version comparison](../vakra-advanced/results/subtask4/k40_experiments/summary.csv) · [Model limitations](../report/subtask4-model-log.md) · [All 200 records](../vakra-advanced/results/subtask4/k40_experiments/cases.csv)

@@ -1,0 +1,6 @@
+domain,estimator_requests,accepted_fields,schema_skips,answer_changed,calls_changed
+beer_factory,1,0,0,0,0
+student_loan,1,0,0,0,0
+world,1,0,0,0,0
+bike_share_1,1,1,0,0,0
+address,1,0,0,0,0

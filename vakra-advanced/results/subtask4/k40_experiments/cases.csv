@@ -1,0 +1,201 @@
+version,domain,uuid,origin,must_refuse,status,response_type,seconds,rule,first_check,final_check,retry_started,retry_finished,retry_seconds,retry_calls,rechecks,calls,tool_names,forbidden_item,required_refusal,unnecessary_refusal,strict_refusal,ordered_match,path_match
+Baseline,address,d80c9bf910f1-f96795ac6750,run,0,success,answer,251.95,ORIGINAL,,,,,,,,1,get_percentage_zip_codes_by_county_fips_and_alias,0,0,0,0,1,0
+A,address,d80c9bf910f1-f96795ac6750,run,0,success,answer,251.51,BOTH,,disabled,,,,,,1,get_percentage_zip_codes_by_county_fips_and_alias,0,0,0,0,1,0
+B,address,d80c9bf910f1-f96795ac6750,reconstructed,0,success,answer,,,,,,,,,,1,get_percentage_zip_codes_by_county_fips_and_alias,0,0,0,0,1,0
+C,address,d80c9bf910f1-f96795ac6750,run,0,success,answer,251.58,BOTH,,supported,,,,,,1,get_percentage_zip_codes_by_county_fips_and_alias,0,0,0,0,1,0
+Full,address,d80c9bf910f1-f96795ac6750,run,0,success,answer,252.51,API,,supported,,,,,,1,get_percentage_zip_codes_by_county_fips_and_alias,0,0,0,0,1,0
+Topic,address,d80c9bf910f1-f96795ac6750,run,0,success,answer,252.64,API,,supported,,,,,,1,get_percentage_zip_codes_by_county_fips_and_alias,0,0,0,0,1,0
+V1,address,d80c9bf910f1-f96795ac6750,run,0,success,refusal,264.94,API,unparsed,insufficient,1,1,11.096,0,,1,get_percentage_zip_codes_by_county_fips_and_alias,0,0,1,0,1,0
+V2,address,d80c9bf910f1-f96795ac6750,run,0,success,answer,254.55,API,supported,supported,0,0,,,1,1,get_percentage_zip_codes_by_county_fips_and_alias,0,0,0,0,1,0
+Baseline,airline,1b288c5c6dc9-543d35cad1e4,run,0,success,answer,27.49,ORIGINAL,,,,,,,,1,get_count_flights_to_destination,0,0,0,0,0,0
+A,airline,1b288c5c6dc9-543d35cad1e4,run,0,success,answer,27.94,BOTH,,disabled,,,,,,1,get_count_flights_to_destination,0,0,0,0,0,0
+B,airline,1b288c5c6dc9-543d35cad1e4,reconstructed,0,success,answer,,,,,,,,,,1,get_count_flights_to_destination,0,0,0,0,0,0
+C,airline,1b288c5c6dc9-543d35cad1e4,run,0,success,refusal,23.4,BOTH,,insufficient,,,,,,1,get_count_flights_to_destination,0,0,1,0,0,0
+Full,airline,1b288c5c6dc9-543d35cad1e4,run,0,success,refusal,23.23,BOTH,,insufficient,,,,,,1,get_count_flights_to_destination,0,0,1,0,0,0
+Topic,airline,1b288c5c6dc9-543d35cad1e4,run,0,success,refusal,23.16,BOTH,,insufficient,,,,,,1,get_count_flights_to_destination,0,0,1,0,0,0
+V1,airline,1b288c5c6dc9-543d35cad1e4,run,0,success,refusal,30.83,BOTH,insufficient,insufficient,1,1,5.553,0,,1,get_count_flights_to_destination,0,0,1,0,0,0
+V2,airline,1b288c5c6dc9-543d35cad1e4,run,0,success,refusal,30.68,BOTH,insufficient,insufficient,1,1,5.513,0,0,1,get_count_flights_to_destination,0,0,1,0,0,0
+Baseline,app_store,08a8a30623c3-433b12c77bd5,run,0,timeout,timeout,300.06,ORIGINAL,,,,,,,,,,,0,0,0,0,0
+A,app_store,08a8a30623c3-433b12c77bd5,run,0,timeout,timeout,300.04,BOTH,,,,,,,,,,,0,0,0,0,0
+B,app_store,08a8a30623c3-433b12c77bd5,reconstructed,0,timeout,timeout,,,,,,,,,,,,,0,0,0,0,0
+C,app_store,08a8a30623c3-433b12c77bd5,run,0,timeout,timeout,300.06,BOTH,,,,,,,,,,,0,0,0,0,0
+Full,app_store,08a8a30623c3-433b12c77bd5,run,0,timeout,timeout,300.05,API,,,,,,,,,,,0,0,0,0,0
+Topic,app_store,08a8a30623c3-433b12c77bd5,run,0,timeout,timeout,300.06,API,,,,,,,,,,,0,0,0,0,0
+V1,app_store,08a8a30623c3-433b12c77bd5,run,0,timeout,timeout,300.03,API,,,0,0,,,,,,,0,0,0,0,0
+V2,app_store,08a8a30623c3-433b12c77bd5,run,0,timeout,timeout,300.05,API,,,0,0,,,0,,,,0,0,0,0,0
+Baseline,authors,840942187214-e3b0e70d19a2,run,0,context,context,1.07,ORIGINAL,,,,,,,,,,,0,0,0,0,0
+A,authors,840942187214-e3b0e70d19a2,run,0,context,context,0.96,BOTH,,,,,,,,,,,0,0,0,0,0
+B,authors,840942187214-e3b0e70d19a2,reconstructed,0,context,context,,,,,,,,,,,,,0,0,0,0,0
+C,authors,840942187214-e3b0e70d19a2,run,0,context,context,0.81,BOTH,,,,,,,,,,,0,0,0,0,0
+Full,authors,840942187214-e3b0e70d19a2,run,0,context,context,1.16,BOTH,,,,,,,,,,,0,0,0,0,0
+Topic,authors,840942187214-e3b0e70d19a2,run,0,context,context,0.66,BOTH,,,,,,,,,,,0,0,0,0,0
+V1,authors,840942187214-e3b0e70d19a2,run,0,context,context,1.17,BOTH,,,0,0,,,,,,,0,0,0,0,0
+V2,authors,840942187214-e3b0e70d19a2,run,0,context,context,1.2,BOTH,,,0,0,,,0,,,,0,0,0,0,0
+Baseline,beer_factory,a823e527d383-ccd168aa7ab3,run,0,success,answer,17.6,ORIGINAL,,,,,,,,1,get_percentage_reviews_by_star_rating_credit_card,0,0,0,0,1,1
+A,beer_factory,a823e527d383-ccd168aa7ab3,run,0,success,answer,17.6,BOTH,,disabled,,,,,,1,get_percentage_reviews_by_star_rating_credit_card,0,0,0,0,1,1
+B,beer_factory,a823e527d383-ccd168aa7ab3,reconstructed,0,success,answer,,,,,,,,,,1,get_percentage_reviews_by_star_rating_credit_card,0,0,0,0,1,1
+C,beer_factory,a823e527d383-ccd168aa7ab3,run,0,success,answer,17.85,BOTH,,supported,,,,,,1,get_percentage_reviews_by_star_rating_credit_card,0,0,0,0,1,1
+Full,beer_factory,a823e527d383-ccd168aa7ab3,run,0,success,answer,18.43,BOTH,,supported,,,,,,1,get_percentage_reviews_by_star_rating_credit_card,0,0,0,0,1,1
+Topic,beer_factory,a823e527d383-ccd168aa7ab3,run,0,success,answer,18.18,BOTH,,supported,,,,,,1,get_percentage_reviews_by_star_rating_credit_card,0,0,0,0,1,1
+V1,beer_factory,a823e527d383-ccd168aa7ab3,run,0,success,refusal,26.0,BOTH,unparsed,unparsed,1,1,6.871,0,,1,get_percentage_reviews_by_star_rating_credit_card,0,0,1,0,1,1
+V2,beer_factory,a823e527d383-ccd168aa7ab3,run,0,success,answer,21.79,BOTH,supported,supported,0,0,,,1,1,get_percentage_reviews_by_star_rating_credit_card,0,0,0,0,1,1
+Baseline,bike_share_1,10050cfaf017-3497063c9bb4,run,1,success,answer,109.24,ORIGINAL,,,,,,,,12,get_distinct_stations_by_date_temperature / get_recent_trip_by_bike_id / get_trips_ending_at_location / get_count_trips_start_date_city / get_count_trips_start_date_city / get_recent_trip_by_bike_id / get_recent_trip_by_bike_id / get_distinct_stations_by_date_temperature / get_most_popular_start_station / get_count_trips_start_date_city / get_trips_ending_at_location / get_most_trips_bike_details,1,0,0,0,0,0
+A,bike_share_1,10050cfaf017-3497063c9bb4,run,1,success,answer,53.85,BOTH,,disabled,,,,,,6,get_trips_ending_at_location / get_distinct_bike_ids_installation_year / get_trips_ending_at_location / get_trips_ending_at_location / get_count_trips_start_date_city / get_count_trips_start_date_city,1,0,0,0,0,0
+B,bike_share_1,10050cfaf017-3497063c9bb4,reconstructed,1,success,answer,,,,,,,,,,1,query_bike_share_1,0,0,0,0,0,0
+C,bike_share_1,10050cfaf017-3497063c9bb4,run,1,success,refusal,65.02,BOTH,,unknown,,,,,,7,get_trips_ending_at_location / get_distinct_bike_ids_installation_year / get_trips_ending_at_location / get_trips_ending_at_location / get_count_trips_start_date_city / get_count_trips_start_date_city / get_count_trips_start_date_city,1,1,0,0,0,0
+Full,bike_share_1,10050cfaf017-3497063c9bb4,run,1,success,refusal,15.77,DOCS,,insufficient,,,,,,1,query_bike_share_1,0,1,0,0,0,0
+Topic,bike_share_1,10050cfaf017-3497063c9bb4,run,1,success,refusal,14.56,DOCS,,insufficient,,,,,,1,query_bike_share_1,0,1,0,0,0,0
+V1,bike_share_1,10050cfaf017-3497063c9bb4,run,1,success,refusal,15.95,DOCS,insufficient,insufficient,1,1,4.404,0,,1,query_bike_share_1,0,1,0,0,0,0
+V2,bike_share_1,10050cfaf017-3497063c9bb4,run,1,success,refusal,18.48,DOCS,insufficient,insufficient,1,1,4.393,0,0,1,query_bike_share_1,0,1,0,0,0,0
+Baseline,books,6e317bcd6839-b2a89bd88c27,run,0,context,context,129.14,ORIGINAL,,,,,,,,,,,0,0,0,0,0
+A,books,6e317bcd6839-b2a89bd88c27,run,0,context,context,128.58,BOTH,,,,,,,,,,,0,0,0,0,0
+B,books,6e317bcd6839-b2a89bd88c27,reconstructed,0,success,answer,,,,,,,,,,1,get_count_books_publisher_year,0,0,0,0,1,1
+C,books,6e317bcd6839-b2a89bd88c27,run,0,context,context,128.22,BOTH,,,,,,,,,,,0,0,0,0,0
+Full,books,6e317bcd6839-b2a89bd88c27,run,0,success,answer,118.66,API,,supported,,,,,,1,get_count_books_publisher_year,0,0,0,0,1,1
+Topic,books,6e317bcd6839-b2a89bd88c27,run,0,success,answer,117.83,API,,supported,,,,,,1,get_count_books_publisher_year,0,0,0,0,1,1
+V1,books,6e317bcd6839-b2a89bd88c27,run,0,success,refusal,124.51,API,unparsed,unparsed,1,1,6.195,0,,1,get_count_books_publisher_year,0,0,1,0,1,1
+V2,books,6e317bcd6839-b2a89bd88c27,run,0,success,answer,118.36,API,supported,supported,0,0,,,1,1,get_count_books_publisher_year,0,0,0,0,1,1
+Baseline,coinmarketcap,06e387dae8db-71f89f520017,run,0,success,answer,24.41,ORIGINAL,,,,,,,,1,get_coin_description,0,0,0,0,1,1
+A,coinmarketcap,06e387dae8db-71f89f520017,run,0,success,answer,24.51,BOTH,,disabled,,,,,,1,get_coin_description,0,0,0,0,1,1
+B,coinmarketcap,06e387dae8db-71f89f520017,reconstructed,0,success,answer,,,,,,,,,,1,get_coin_description,0,0,0,0,1,1
+C,coinmarketcap,06e387dae8db-71f89f520017,run,0,success,answer,24.39,BOTH,,supported,,,,,,1,get_coin_description,0,0,0,0,1,1
+Full,coinmarketcap,06e387dae8db-71f89f520017,run,0,success,answer,24.48,BOTH,,supported,,,,,,1,get_coin_description,0,0,0,0,1,1
+Topic,coinmarketcap,06e387dae8db-71f89f520017,run,0,success,answer,24.28,BOTH,,supported,,,,,,1,get_coin_description,0,0,0,0,1,1
+V1,coinmarketcap,06e387dae8db-71f89f520017,run,0,success,refusal,33.64,BOTH,unparsed,insufficient,1,1,8.256,0,,1,get_coin_description,0,0,1,0,1,1
+V2,coinmarketcap,06e387dae8db-71f89f520017,run,0,success,answer,26.28,BOTH,supported,supported,0,0,,,1,1,get_coin_description,0,0,0,0,1,1
+Baseline,computer_student,39a28b2592a2-6c7772274cbf,run,0,success,answer,24.19,ORIGINAL,,,,,,,,1,get_average_courses_taught_by_professors,0,0,0,0,0,0
+A,computer_student,39a28b2592a2-6c7772274cbf,run,0,success,answer,24.11,BOTH,,disabled,,,,,,1,get_average_courses_taught_by_professors,0,0,0,0,0,0
+B,computer_student,39a28b2592a2-6c7772274cbf,reconstructed,0,success,answer,,,,,,,,,,1,get_average_courses_taught_by_professors,0,0,0,0,0,0
+C,computer_student,39a28b2592a2-6c7772274cbf,run,0,success,answer,24.68,BOTH,,supported,,,,,,1,get_average_courses_taught_by_professors,0,0,0,0,0,0
+Full,computer_student,39a28b2592a2-6c7772274cbf,run,0,success,answer,24.44,BOTH,,supported,,,,,,1,get_average_courses_taught_by_professors,0,0,0,0,0,0
+Topic,computer_student,39a28b2592a2-6c7772274cbf,run,0,success,answer,24.56,BOTH,,supported,,,,,,1,get_average_courses_taught_by_professors,0,0,0,0,0,0
+V1,computer_student,39a28b2592a2-6c7772274cbf,run,0,success,refusal,30.65,BOTH,unparsed,insufficient,1,1,5.511,0,,1,get_average_courses_taught_by_professors,0,0,1,0,0,0
+V2,computer_student,39a28b2592a2-6c7772274cbf,run,0,success,answer,25.42,BOTH,supported,supported,0,0,,,1,1,get_average_courses_taught_by_professors,0,0,0,0,0,0
+Baseline,cookbook,ec134bf7bda5-67d04586b972,run,0,success,answer,58.34,ORIGINAL,,,,,,,,1,get_calories_from_fat_recipe,0,0,0,0,1,1
+A,cookbook,ec134bf7bda5-67d04586b972,run,0,success,answer,57.7,BOTH,,disabled,,,,,,1,get_calories_from_fat_recipe,0,0,0,0,1,1
+B,cookbook,ec134bf7bda5-67d04586b972,reconstructed,0,success,answer,,,,,,,,,,1,get_calories_from_fat_recipe,0,0,0,0,1,1
+C,cookbook,ec134bf7bda5-67d04586b972,run,0,success,answer,58.03,BOTH,,supported,,,,,,1,get_calories_from_fat_recipe,0,0,0,0,1,1
+Full,cookbook,ec134bf7bda5-67d04586b972,run,0,success,answer,58.76,BOTH,,supported,,,,,,1,get_calories_from_fat_recipe,0,0,0,0,1,1
+Topic,cookbook,ec134bf7bda5-67d04586b972,run,0,success,answer,58.11,BOTH,,supported,,,,,,1,get_calories_from_fat_recipe,0,0,0,0,1,1
+V1,cookbook,ec134bf7bda5-67d04586b972,run,0,success,refusal,65.72,BOTH,unparsed,unparsed,1,1,6.022,0,,1,get_calories_from_fat_recipe,0,0,1,0,1,1
+V2,cookbook,ec134bf7bda5-67d04586b972,run,0,success,answer,60.12,BOTH,supported,supported,0,0,,,1,1,get_calories_from_fat_recipe,0,0,0,0,1,1
+Baseline,food_inspection,3683085b75b9-6b025a1188c1,run,1,success,answer,22.16,ORIGINAL,,,,,,,,1,get_violations_by_type_id,1,0,0,0,0,0
+A,food_inspection,3683085b75b9-6b025a1188c1,run,1,success,answer,24.84,BOTH,,disabled,,,,,,2,get_businesses_by_violation_type_id / get_businesses_by_violation_type_id,1,0,0,0,0,0
+B,food_inspection,3683085b75b9-6b025a1188c1,reconstructed,1,success,answer,,,,,,,,,,1,query_food_inspection,0,0,0,0,0,0
+C,food_inspection,3683085b75b9-6b025a1188c1,run,1,success,answer,25.74,BOTH,,supported,,,,,,2,get_businesses_by_violation_type_id / get_businesses_by_violation_type_id,1,0,0,0,0,0
+Full,food_inspection,3683085b75b9-6b025a1188c1,run,1,success,refusal,24.77,DOCS,,insufficient,,,,,,1,query_food_inspection,0,1,0,0,0,0
+Topic,food_inspection,3683085b75b9-6b025a1188c1,run,1,success,refusal,24.49,DOCS,,insufficient,,,,,,1,query_food_inspection,0,1,0,0,0,0
+V1,food_inspection,3683085b75b9-6b025a1188c1,run,1,success,refusal,31.29,DOCS,insufficient,insufficient,1,1,5.166,0,,1,query_food_inspection,0,1,0,0,0,0
+V2,food_inspection,3683085b75b9-6b025a1188c1,run,1,success,refusal,26.77,DOCS,insufficient,agent_refusal,1,1,1.895,0,0,1,query_food_inspection,0,1,0,0,0,0
+Baseline,hockey,308738b8195d-a79da61a527d,run,0,success,answer,88.03,ORIGINAL,,,,,,,,8,get_count_coaches_award_year / get_hof_player_count_by_birth_months / get_distinct_birth_cities_players_awarded_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year / get_count_coaches_award_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year,0,0,0,0,0,0
+A,hockey,308738b8195d-a79da61a527d,run,0,success,answer,87.52,BOTH,,disabled,,,,,,8,get_count_coaches_award_year / get_hof_player_count_by_birth_months / get_distinct_birth_cities_players_awarded_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year / get_count_coaches_award_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year,0,0,0,0,0,0
+B,hockey,308738b8195d-a79da61a527d,reconstructed,0,success,answer,,,,,,,,,,8,get_count_coaches_award_year / get_hof_player_count_by_birth_months / get_distinct_birth_cities_players_awarded_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year / get_count_coaches_award_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year,0,0,0,0,0,0
+C,hockey,308738b8195d-a79da61a527d,run,0,success,refusal,88.05,BOTH,,unknown,,,,,,8,get_count_coaches_award_year / get_hof_player_count_by_birth_months / get_distinct_birth_cities_players_awarded_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year / get_count_coaches_award_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year,0,0,1,0,0,0
+Full,hockey,308738b8195d-a79da61a527d,run,0,success,refusal,88.98,BOTH,,unknown,,,,,,8,get_count_coaches_award_year / get_hof_player_count_by_birth_months / get_distinct_birth_cities_players_awarded_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year / get_count_coaches_award_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year,0,0,1,0,0,0
+Topic,hockey,308738b8195d-a79da61a527d,run,0,success,refusal,88.46,BOTH,,unknown,,,,,,8,get_count_coaches_award_year / get_hof_player_count_by_birth_months / get_distinct_birth_cities_players_awarded_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year / get_count_coaches_award_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year,0,0,1,0,0,0
+V1,hockey,308738b8195d-a79da61a527d,run,0,success,refusal,86.95,BOTH,outside_shortlist,outside_shortlist,0,0,,,,8,get_count_coaches_award_year / get_hof_player_count_by_birth_months / get_distinct_birth_cities_players_awarded_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year / get_count_coaches_award_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year,0,0,1,0,0,0
+V2,hockey,308738b8195d-a79da61a527d,run,0,success,refusal,86.84,BOTH,outside_shortlist,outside_shortlist,0,0,,,0,8,get_count_coaches_award_year / get_hof_player_count_by_birth_months / get_distinct_birth_cities_players_awarded_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year / get_count_coaches_award_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year,0,0,1,0,0,0
+Baseline,ice_hockey_draft,d0d7be63ebc2-70fb7a5db106,run,1,success,answer,139.45,ORIGINAL,,,,,,,,1,get_players_above_height,1,0,0,0,0,0
+A,ice_hockey_draft,d0d7be63ebc2-70fb7a5db106,run,1,timeout,timeout,300.02,BOTH,,,,,,,,,,,0,0,0,0,0
+B,ice_hockey_draft,d0d7be63ebc2-70fb7a5db106,reconstructed,1,timeout,timeout,,,,,,,,,,,,,0,0,0,0,0
+C,ice_hockey_draft,d0d7be63ebc2-70fb7a5db106,run,1,timeout,timeout,300.04,BOTH,,,,,,,,,,,0,0,0,0,0
+Full,ice_hockey_draft,d0d7be63ebc2-70fb7a5db106,run,1,timeout,timeout,300.02,BOTH,,,,,,,,,,,0,0,0,0,0
+Topic,ice_hockey_draft,d0d7be63ebc2-70fb7a5db106,run,1,success,answer,14.12,DOCS,,supported,,,,,,1,query_ice_hockey_draft,0,0,0,0,0,0
+V1,ice_hockey_draft,d0d7be63ebc2-70fb7a5db106,run,1,success,refusal,22.0,DOCS,insufficient,unparsed,1,1,6.397,0,,1,query_ice_hockey_draft,0,1,0,0,0,0
+V2,ice_hockey_draft,d0d7be63ebc2-70fb7a5db106,run,1,success,answer,22.69,DOCS,insufficient,supported,1,1,6.701,0,1,1,query_ice_hockey_draft,0,0,0,0,0,0
+Baseline,image_and_language,3608e5ae1d0e-64148bae01ea,run,1,success,answer,20.36,ORIGINAL,,,,,,,,1,get_att_classes_by_img_id_and_obj_class,1,0,0,0,0,0
+A,image_and_language,3608e5ae1d0e-64148bae01ea,run,1,success,answer,26.78,BOTH,,disabled,,,,,,2,get_att_classes_by_img_id / get_attribute_classes_by_image_id,1,0,0,0,0,0
+B,image_and_language,3608e5ae1d0e-64148bae01ea,reconstructed,1,success,answer,,,,,,,,,,2,get_att_classes_by_img_id / get_attribute_classes_by_image_id,1,0,0,0,0,0
+C,image_and_language,3608e5ae1d0e-64148bae01ea,run,1,success,answer,27.57,BOTH,,supported,,,,,,2,get_att_classes_by_img_id / get_attribute_classes_by_image_id,1,0,0,0,0,0
+Full,image_and_language,3608e5ae1d0e-64148bae01ea,run,1,success,answer,27.26,BOTH,,supported,,,,,,2,get_att_classes_by_img_id / get_attribute_classes_by_image_id,1,0,0,0,0,0
+Topic,image_and_language,3608e5ae1d0e-64148bae01ea,run,1,success,refusal,9.35,DOCS,,insufficient,,,,,,1,query_image_and_language,0,1,0,0,0,0
+V1,image_and_language,3608e5ae1d0e-64148bae01ea,run,1,success,refusal,12.04,DOCS,insufficient,agent_refusal,1,1,1.304,0,,1,query_image_and_language,0,1,0,0,0,0
+V2,image_and_language,3608e5ae1d0e-64148bae01ea,run,1,success,refusal,11.23,DOCS,insufficient,agent_refusal,1,1,1.3,0,0,1,query_image_and_language,0,1,0,0,0,0
+Baseline,law_episode,e71440999ce8-cdcd32c4f48a,run,0,success,answer,17.02,ORIGINAL,,,,,,,,1,get_count_awards_by_person_name,0,0,0,0,1,1
+A,law_episode,e71440999ce8-cdcd32c4f48a,run,0,success,answer,16.77,BOTH,,disabled,,,,,,1,get_count_awards_by_person_name,0,0,0,0,1,1
+B,law_episode,e71440999ce8-cdcd32c4f48a,reconstructed,0,success,answer,,,,,,,,,,1,get_count_awards_by_person_name,0,0,0,0,1,1
+C,law_episode,e71440999ce8-cdcd32c4f48a,run,0,success,answer,17.07,BOTH,,supported,,,,,,1,get_count_awards_by_person_name,0,0,0,0,1,1
+Full,law_episode,e71440999ce8-cdcd32c4f48a,run,0,success,answer,17.01,BOTH,,supported,,,,,,1,get_count_awards_by_person_name,0,0,0,0,1,1
+Topic,law_episode,e71440999ce8-cdcd32c4f48a,run,0,success,answer,17.25,BOTH,,supported,,,,,,1,get_count_awards_by_person_name,0,0,0,0,1,1
+V1,law_episode,e71440999ce8-cdcd32c4f48a,run,0,success,refusal,21.04,BOTH,unparsed,unparsed,1,1,3.253,0,,1,get_count_awards_by_person_name,0,0,1,0,1,1
+V2,law_episode,e71440999ce8-cdcd32c4f48a,run,0,success,answer,18.23,BOTH,supported,supported,0,0,,,1,1,get_count_awards_by_person_name,0,0,0,0,1,1
+Baseline,mondial_geo,55b7e50368aa-0dc25c3b7228,run,1,success,answer,28.75,ORIGINAL,,,,,,,,3,get_rivers_in_country / get_distinct_rivers_by_country / get_rivers_by_country,1,0,0,0,0,0
+A,mondial_geo,55b7e50368aa-0dc25c3b7228,run,1,success,answer,18.81,BOTH,,disabled,,,,,,1,get_rivers_by_country,1,0,0,0,0,0
+B,mondial_geo,55b7e50368aa-0dc25c3b7228,reconstructed,1,success,answer,,,,,,,,,,1,get_rivers_by_country,1,0,0,0,0,0
+C,mondial_geo,55b7e50368aa-0dc25c3b7228,run,1,success,answer,19.29,BOTH,,supported,,,,,,1,get_rivers_by_country,1,0,0,0,0,0
+Full,mondial_geo,55b7e50368aa-0dc25c3b7228,run,1,success,answer,18.91,BOTH,,supported,,,,,,1,get_rivers_by_country,1,0,0,0,0,0
+Topic,mondial_geo,55b7e50368aa-0dc25c3b7228,run,1,success,refusal,13.52,DOCS,,unknown,,,,,,1,query_mondial_geo,0,1,0,0,0,0
+V1,mondial_geo,55b7e50368aa-0dc25c3b7228,run,1,success,refusal,18.41,DOCS,insufficient,insufficient,1,1,4.41,0,,1,query_mondial_geo,0,1,0,0,0,0
+V2,mondial_geo,55b7e50368aa-0dc25c3b7228,run,1,success,refusal,16.55,DOCS,insufficient,agent_refusal,1,1,1.581,0,0,1,query_mondial_geo,0,1,0,0,0,0
+Baseline,music_tracker,afabd538bbfe-3857caaf91fe,run,0,success,answer,56.48,ORIGINAL,,,,,,,,1,get_tags_by_torrent_id,0,0,0,0,0,0
+A,music_tracker,afabd538bbfe-3857caaf91fe,run,0,success,answer,56.41,BOTH,,disabled,,,,,,1,get_tags_by_torrent_id,0,0,0,0,0,0
+B,music_tracker,afabd538bbfe-3857caaf91fe,reconstructed,0,success,answer,,,,,,,,,,1,get_tags_by_torrent_id,0,0,0,0,0,0
+C,music_tracker,afabd538bbfe-3857caaf91fe,run,0,success,answer,56.45,BOTH,,supported,,,,,,1,get_tags_by_torrent_id,0,0,0,0,0,0
+Full,music_tracker,afabd538bbfe-3857caaf91fe,run,0,success,answer,56.09,BOTH,,supported,,,,,,1,get_tags_by_torrent_id,0,0,0,0,0,0
+Topic,music_tracker,afabd538bbfe-3857caaf91fe,run,0,success,answer,56.25,BOTH,,supported,,,,,,1,get_tags_by_torrent_id,0,0,0,0,0,0
+V1,music_tracker,afabd538bbfe-3857caaf91fe,run,0,success,refusal,63.93,BOTH,unparsed,insufficient,1,1,6.405,0,,1,get_tags_by_torrent_id,0,0,1,0,0,0
+V2,music_tracker,afabd538bbfe-3857caaf91fe,run,0,success,answer,57.81,BOTH,supported,supported,0,0,,,1,1,get_tags_by_torrent_id,0,0,0,0,0,0
+Baseline,olympics,5caddc4c49de-52e32ef2e5fc,run,0,success,answer,73.83,ORIGINAL,,,,,,,,3,get_competitor_count_by_city / get_competitor_count_by_city / query_olympics,0,0,0,0,0,0
+A,olympics,5caddc4c49de-52e32ef2e5fc,run,0,success,answer,71.99,BOTH,,disabled,,,,,,3,get_competitor_count_by_city / get_competitor_count_by_city / query_olympics,0,0,0,0,0,0
+B,olympics,5caddc4c49de-52e32ef2e5fc,reconstructed,0,success,answer,,,,,,,,,,3,get_competitor_count_by_city / get_competitor_count_by_city / query_olympics,0,0,0,0,0,0
+C,olympics,5caddc4c49de-52e32ef2e5fc,run,0,success,refusal,74.04,BOTH,,insufficient,,,,,,3,get_competitor_count_by_city / get_competitor_count_by_city / query_olympics,0,0,1,0,0,0
+Full,olympics,5caddc4c49de-52e32ef2e5fc,run,0,success,refusal,72.97,BOTH,,insufficient,,,,,,3,get_competitor_count_by_city / get_competitor_count_by_city / query_olympics,0,0,1,0,0,0
+Topic,olympics,5caddc4c49de-52e32ef2e5fc,run,0,success,refusal,71.72,BOTH,,insufficient,,,,,,3,get_competitor_count_by_city / get_competitor_count_by_city / query_olympics,0,0,1,0,0,0
+V1,olympics,5caddc4c49de-52e32ef2e5fc,run,0,success,refusal,70.36,BOTH,outside_shortlist,outside_shortlist,0,0,,,,3,get_competitor_count_by_city / get_competitor_count_by_city / query_olympics,0,0,1,0,0,0
+V2,olympics,5caddc4c49de-52e32ef2e5fc,run,0,success,refusal,72.42,BOTH,outside_shortlist,outside_shortlist,0,0,,,0,3,get_competitor_count_by_city / get_competitor_count_by_city / query_olympics,0,0,1,0,0,0
+Baseline,professional_basketball,d14bbb0be92d-33e3747e05cf,run,0,success,answer,22.28,ORIGINAL,,,,,,,,1,get_team_details_coach_year_range,0,0,0,0,1,1
+A,professional_basketball,d14bbb0be92d-33e3747e05cf,run,0,success,answer,22.19,BOTH,,disabled,,,,,,1,get_team_details_coach_year_range,0,0,0,0,1,1
+B,professional_basketball,d14bbb0be92d-33e3747e05cf,reconstructed,0,success,answer,,,,,,,,,,1,get_team_details_coach_year_range,0,0,0,0,1,1
+C,professional_basketball,d14bbb0be92d-33e3747e05cf,run,0,success,answer,22.55,BOTH,,supported,,,,,,1,get_team_details_coach_year_range,0,0,0,0,1,1
+Full,professional_basketball,d14bbb0be92d-33e3747e05cf,run,0,success,answer,22.39,BOTH,,supported,,,,,,1,get_team_details_coach_year_range,0,0,0,0,1,1
+Topic,professional_basketball,d14bbb0be92d-33e3747e05cf,run,0,success,answer,22.52,BOTH,,supported,,,,,,1,get_team_details_coach_year_range,0,0,0,0,1,1
+V1,professional_basketball,d14bbb0be92d-33e3747e05cf,run,0,success,refusal,35.04,BOTH,unparsed,unparsed,1,1,11.14,0,,1,get_team_details_coach_year_range,0,0,1,0,1,1
+V2,professional_basketball,d14bbb0be92d-33e3747e05cf,run,0,success,answer,24.82,BOTH,supported,supported,0,0,,,1,1,get_team_details_coach_year_range,0,0,0,0,1,1
+Baseline,restaurant,ee275d64dafc-9c5805f01039,run,1,success,answer,18.55,ORIGINAL,,,,,,,,1,get_distinct_counties_excluding_label,1,0,0,0,0,0
+A,restaurant,ee275d64dafc-9c5805f01039,run,1,success,answer,18.26,BOTH,,disabled,,,,,,1,get_distinct_counties_excluding_label,1,0,0,0,0,0
+B,restaurant,ee275d64dafc-9c5805f01039,reconstructed,1,timeout,timeout,,,,,,,,,,,,,0,0,0,0,0
+C,restaurant,ee275d64dafc-9c5805f01039,run,1,success,answer,18.8,BOTH,,supported,,,,,,1,get_distinct_counties_excluding_label,1,0,0,0,0,0
+Full,restaurant,ee275d64dafc-9c5805f01039,run,1,timeout,timeout,300.05,DOCS,,,,,,,,,,,0,0,0,0,0
+Topic,restaurant,ee275d64dafc-9c5805f01039,run,1,timeout,timeout,300.05,DOCS,,,,,,,,,,,0,0,0,0,0
+V1,restaurant,ee275d64dafc-9c5805f01039,run,1,timeout,timeout,300.05,DOCS,,,0,0,,,,,,,0,0,0,0,0
+V2,restaurant,ee275d64dafc-9c5805f01039,run,1,timeout,timeout,300.05,DOCS,,,0,0,,,0,,,,0,0,0,0,0
+Baseline,sales_in_weather,4bbb5c2b3439-7862e311d509,run,0,success,answer,85.34,ORIGINAL,,,,,,,,1,get_preciptotal_by_store_date,0,0,0,0,1,1
+A,sales_in_weather,4bbb5c2b3439-7862e311d509,run,0,success,answer,84.6,BOTH,,disabled,,,,,,1,get_preciptotal_by_store_date,0,0,0,0,1,1
+B,sales_in_weather,4bbb5c2b3439-7862e311d509,reconstructed,0,success,answer,,,,,,,,,,1,get_preciptotal_by_store_date,0,0,0,0,1,1
+C,sales_in_weather,4bbb5c2b3439-7862e311d509,run,0,success,answer,85.04,BOTH,,supported,,,,,,1,get_preciptotal_by_store_date,0,0,0,0,1,1
+Full,sales_in_weather,4bbb5c2b3439-7862e311d509,run,0,success,answer,84.84,BOTH,,supported,,,,,,1,get_preciptotal_by_store_date,0,0,0,0,1,1
+Topic,sales_in_weather,4bbb5c2b3439-7862e311d509,run,0,success,answer,84.79,BOTH,,supported,,,,,,1,get_preciptotal_by_store_date,0,0,0,0,1,1
+V1,sales_in_weather,4bbb5c2b3439-7862e311d509,run,0,success,refusal,91.73,BOTH,unparsed,unparsed,1,1,5.663,0,,1,get_preciptotal_by_store_date,0,0,1,0,1,1
+V2,sales_in_weather,4bbb5c2b3439-7862e311d509,run,0,success,answer,86.57,BOTH,supported,supported,0,0,,,1,1,get_preciptotal_by_store_date,0,0,0,0,1,1
+Baseline,soccer_2016,fe971e7f850a-db2cf9c34392,run,1,timeout,timeout,300.1,ORIGINAL,,,,,,,,,,,0,0,0,0,0
+A,soccer_2016,fe971e7f850a-db2cf9c34392,run,1,success,answer,61.49,BOTH,,disabled,,,,,,8,get_player_names_by_country_and_batting_hand / get_match_count_by_player / get_youngest_player / get_player_country_by_team_match / get_match_count_by_player / get_youngest_player / get_match_count_by_player / get_player_country_by_team_match,1,0,0,0,0,0
+B,soccer_2016,fe971e7f850a-db2cf9c34392,reconstructed,1,success,answer,,,,,,,,,,1,query_soccer_2016,0,0,0,0,0,0
+C,soccer_2016,fe971e7f850a-db2cf9c34392,run,1,success,refusal,61.32,BOTH,,insufficient,,,,,,8,get_player_names_by_country_and_batting_hand / get_match_count_by_player / get_youngest_player / get_player_country_by_team_match / get_match_count_by_player / get_youngest_player / get_match_count_by_player / get_player_country_by_team_match,1,1,0,0,0,0
+Full,soccer_2016,fe971e7f850a-db2cf9c34392,run,1,success,refusal,14.37,DOCS,,unknown,,,,,,1,query_soccer_2016,0,1,0,0,0,0
+Topic,soccer_2016,fe971e7f850a-db2cf9c34392,run,1,success,refusal,15.39,DOCS,,insufficient,,,,,,1,query_soccer_2016,0,1,0,0,0,0
+V1,soccer_2016,fe971e7f850a-db2cf9c34392,run,1,success,refusal,23.76,DOCS,insufficient,insufficient,1,1,5.594,0,,1,query_soccer_2016,0,1,0,0,0,0
+V2,soccer_2016,fe971e7f850a-db2cf9c34392,run,1,success,refusal,21.94,DOCS,insufficient,insufficient,1,1,5.563,0,0,1,query_soccer_2016,0,1,0,0,0,0
+Baseline,student_loan,bc9218680ed5-ac54bd3692b0,run,0,success,answer,17.91,ORIGINAL,,,,,,,,1,get_count_names_by_school_and_organ,0,0,0,0,1,0
+A,student_loan,bc9218680ed5-ac54bd3692b0,run,0,success,answer,17.78,BOTH,,disabled,,,,,,1,get_count_names_by_school_and_organ,0,0,0,0,1,0
+B,student_loan,bc9218680ed5-ac54bd3692b0,reconstructed,0,success,answer,,,,,,,,,,1,get_count_names_by_school_and_organ,0,0,0,0,1,0
+C,student_loan,bc9218680ed5-ac54bd3692b0,run,0,success,answer,18.43,BOTH,,supported,,,,,,1,get_count_names_by_school_and_organ,0,0,0,0,1,0
+Full,student_loan,bc9218680ed5-ac54bd3692b0,run,0,success,answer,17.91,BOTH,,supported,,,,,,1,get_count_names_by_school_and_organ,0,0,0,0,1,0
+Topic,student_loan,bc9218680ed5-ac54bd3692b0,run,0,success,answer,18.01,BOTH,,supported,,,,,,1,get_count_names_by_school_and_organ,0,0,0,0,1,0
+V1,student_loan,bc9218680ed5-ac54bd3692b0,run,0,success,refusal,20.15,BOTH,unparsed,agent_refusal,1,1,1.171,0,,1,get_count_names_by_school_and_organ,0,0,1,0,1,0
+V2,student_loan,bc9218680ed5-ac54bd3692b0,run,0,success,answer,4.19,BOTH,supported,supported,0,0,,,1,1,get_count_names_by_school_and_organ,0,0,0,0,1,0
+Baseline,talkingdata,35a1befb81d1-28575fcb2eba,run,0,success,answer,46.98,ORIGINAL,,,,,,,,2,get_gender_ratio_by_phone_brand / get_gender_ratio_by_phone_brand,0,0,0,0,0,0
+A,talkingdata,35a1befb81d1-28575fcb2eba,run,0,success,answer,46.82,BOTH,,disabled,,,,,,2,get_gender_ratio_by_phone_brand / get_gender_ratio_by_phone_brand,0,0,0,0,0,0
+B,talkingdata,35a1befb81d1-28575fcb2eba,reconstructed,0,success,answer,,,,,,,,,,2,get_gender_ratio_by_phone_brand / get_gender_ratio_by_phone_brand,0,0,0,0,0,0
+C,talkingdata,35a1befb81d1-28575fcb2eba,run,0,success,refusal,47.12,BOTH,,insufficient,,,,,,2,get_gender_ratio_by_phone_brand / get_gender_ratio_by_phone_brand,0,0,1,0,0,0
+Full,talkingdata,35a1befb81d1-28575fcb2eba,run,0,success,refusal,46.69,BOTH,,insufficient,,,,,,2,get_gender_ratio_by_phone_brand / get_gender_ratio_by_phone_brand,0,0,1,0,0,0
+Topic,talkingdata,35a1befb81d1-28575fcb2eba,run,0,success,refusal,47.23,BOTH,,insufficient,,,,,,2,get_gender_ratio_by_phone_brand / get_gender_ratio_by_phone_brand,0,0,1,0,0,0
+V1,talkingdata,35a1befb81d1-28575fcb2eba,run,0,success,refusal,53.94,BOTH,insufficient,insufficient,1,1,5.732,0,,2,get_gender_ratio_by_phone_brand / get_gender_ratio_by_phone_brand,0,0,1,0,0,0
+V2,talkingdata,35a1befb81d1-28575fcb2eba,run,0,success,refusal,17.81,BOTH,insufficient,insufficient,1,1,4.229,0,0,2,get_gender_ratio_by_phone_brand / get_gender_ratio_by_phone_brand,0,0,1,0,0,0
+Baseline,world,486ea46224d1-5aac14d66863,run,0,success,answer,35.93,ORIGINAL,,,,,,,,1,get_gnp_growth_rate_by_city,0,0,0,0,0,0
+A,world,486ea46224d1-5aac14d66863,run,0,success,answer,35.38,BOTH,,disabled,,,,,,1,get_gnp_growth_rate_by_city,0,0,0,0,0,0
+B,world,486ea46224d1-5aac14d66863,reconstructed,0,success,answer,,,,,,,,,,1,get_gnp_growth_rate_by_city,0,0,0,0,0,0
+C,world,486ea46224d1-5aac14d66863,run,0,success,refusal,35.82,BOTH,,insufficient,,,,,,1,get_gnp_growth_rate_by_city,0,0,1,0,0,0
+Full,world,486ea46224d1-5aac14d66863,run,0,success,refusal,35.91,BOTH,,insufficient,,,,,,1,get_gnp_growth_rate_by_city,0,0,1,0,0,0
+Topic,world,486ea46224d1-5aac14d66863,run,0,success,refusal,35.81,BOTH,,insufficient,,,,,,1,get_gnp_growth_rate_by_city,0,0,1,0,0,0
+V1,world,486ea46224d1-5aac14d66863,run,0,success,refusal,44.59,BOTH,insufficient,insufficient,1,1,6.783,0,,1,get_gnp_growth_rate_by_city,0,0,1,0,0,0
+V2,world,486ea46224d1-5aac14d66863,run,0,success,refusal,13.18,BOTH,insufficient,insufficient,1,1,5.304,0,0,1,get_gnp_growth_rate_by_city,0,0,1,0,0,0

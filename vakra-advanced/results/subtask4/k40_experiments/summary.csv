@@ -1,0 +1,9 @@
+version,n,completed,forbidden_item,required_refusal,unnecessary_refusal,strict_refusal,ordered_match,path_match,agent_min
+Baseline,25,21,6,0,0,0,8,6,31.94
+A,25,21,6,0,0,0,8,6,29.61
+B,25,21,2,0,0,0,9,7,
+C,25,21,6,2,5,0,8,6,29.86
+Full,25,21,2,3,5,0,9,7,32.76
+Topic,25,22,0,5,5,0,9,7,27.55
+V1,25,22,0,6,16,0,9,7,29.81
+V2,25,22,0,5,5,0,9,7,27.3

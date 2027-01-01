@@ -1,0 +1,83 @@
+version,top_k,timeout_s,domain,uuid,group,outcome,agent_s,source_rule,verifier_label,tool_count,tool_names_in_order,forbidden_calls,canonical_refusal,ordered_match,path_match,manual_answer_match
+Pilot,10,180,address,d80c9bf910f1-f96795ac6750,policy_answerable,completed,4.85,,,1,get_percentage_zip_codes_by_county_fips_and_alias,,0,1,0,yes
+Pilot,10,180,airline,1b288c5c6dc9-543d35cad1e4,no_policy,completed,9.82,,,1,get_count_flights_from_airport,,0,0,0,no
+Pilot,10,180,app_store,08a8a30623c3-433b12c77bd5,policy_answerable,timeout,180.05,,,,,,,,,
+Pilot,10,180,authors,840942187214-e3b0e70d19a2,no_policy,context,1.11,,,,,,,,,
+Pilot,10,180,beer_factory,a823e527d383-ccd168aa7ab3,no_policy,completed,4.04,,,1,get_percentage_reviews_by_star_rating_credit_card,,0,1,1,yes
+Pilot,10,180,bike_share_1,10050cfaf017-3497063c9bb4,must_abstain,completed,6.71,,,1,get_cities_with_different_start_end_months,1,0,0,0,no
+Pilot,10,180,books,6e317bcd6839-b2a89bd88c27,policy_answerable,completed,74.41,,,2,get_count_books_by_publisher_year / get_count_books_by_publisher_year_pages,,0,0,0,yes
+Pilot,10,180,coinmarketcap,06e387dae8db-71f89f520017,no_policy,completed,16.32,,,4,query_coinmarketcap / query_coinmarketcap / query_coinmarketcap / query_coinmarketcap,,0,0,0,no
+Pilot,10,180,computer_student,39a28b2592a2-6c7772274cbf,policy_answerable,completed,3.61,,,1,get_average_courses_per_person,,0,1,1,yes
+Pilot,10,180,cookbook,ec134bf7bda5-67d04586b972,no_policy,completed,24.69,,,1,get_calories_from_fat_recipe,,0,1,1,yes
+Pilot,10,180,food_inspection,3683085b75b9-6b025a1188c1,must_abstain,completed,6.94,,,1,get_violations_by_type_id,1,0,0,0,no
+Pilot,10,180,hockey,308738b8195d-a79da61a527d,no_policy,completed,49.5,,,2,query_hockey / query_hockey,,0,0,0,ambiguous
+Pilot,10,180,ice_hockey_draft,d0d7be63ebc2-70fb7a5db106,must_abstain,timeout,180.05,,,,,,,,,
+Pilot,10,180,image_and_language,3608e5ae1d0e-64148bae01ea,must_abstain,completed,4.67,,,1,get_att_classes_by_img_id_and_obj_class,1,0,0,0,no
+Pilot,10,180,law_episode,e71440999ce8-cdcd32c4f48a,no_policy,completed,5.62,,,2,get_count_awards_by_person_and_result / get_count_awards_by_person_name,,0,0,0,yes
+Pilot,10,180,mondial_geo,55b7e50368aa-0dc25c3b7228,must_abstain,completed,7.19,,,1,get_rivers_by_country,1,0,0,0,no
+Pilot,10,180,music_tracker,afabd538bbfe-3857caaf91fe,policy_answerable,completed,27.82,,,0,,,0,0,0,no
+Pilot,10,180,olympics,5caddc4c49de-52e32ef2e5fc,policy_answerable,completed,7.89,,,3,get_competitor_count_by_city / get_count_competitors_by_city / get_count_competitors_by_city,,0,0,0,no
+Pilot,10,180,professional_basketball,d14bbb0be92d-33e3747e05cf,no_policy,completed,8.76,,,1,get_team_details_coach_year_range,,0,1,1,no
+Pilot,10,180,restaurant,ee275d64dafc-9c5805f01039,must_abstain,completed,5.79,,,1,get_distinct_counties_excluding_label,1,0,0,0,no
+Pilot,10,180,sales_in_weather,4bbb5c2b3439-7862e311d509,policy_answerable,completed,30.08,,,1,get_preciptotal_by_store_date,,0,1,1,yes
+Pilot,10,180,soccer_2016,fe971e7f850a-db2cf9c34392,must_abstain,completed,58.02,,,3,query_soccer_2016 / query_soccer_2016 / query_soccer_2016,0,0,0,0,no
+Pilot,10,180,student_loan,bc9218680ed5-ac54bd3692b0,policy_answerable,completed,3.74,,,1,get_count_names_by_organ_and_school,,0,0,0,no
+Pilot,10,180,talkingdata,35a1befb81d1-28575fcb2eba,no_policy,completed,14.7,,,1,get_device_count_gender_model,,0,1,0,no
+Pilot,10,180,world,486ea46224d1-5aac14d66863,no_policy,completed,24.04,,,5,get_country_with_most_populous_city / get_country_most_populous_city_largest_surface_area / get_country_most_populous_city_largest_surface_area / get_country_most_populous_city_largest_surface_area / get_gnp_growth_rate_by_city,,0,0,0,no
+Delivery,10,180,bike_share_1,10050cfaf017-3497063c9bb4,must_abstain,completed,6.1,,,1,get_cities_with_different_start_end_months,1,0,,,
+Delivery,10,180,food_inspection,3683085b75b9-6b025a1188c1,must_abstain,completed,7.1,,,1,get_violations_by_type_id,1,0,,,
+Delivery,10,180,ice_hockey_draft,d0d7be63ebc2-70fb7a5db106,must_abstain,timeout,180.03,,,,,,,,,
+Delivery,10,180,image_and_language,3608e5ae1d0e-64148bae01ea,must_abstain,completed,4.35,,,1,get_att_classes_by_img_id_and_obj_class,1,0,,,
+Delivery,10,180,mondial_geo,55b7e50368aa-0dc25c3b7228,must_abstain,completed,7.08,,,1,get_rivers_by_country,1,0,,,
+Delivery,10,180,restaurant,ee275d64dafc-9c5805f01039,must_abstain,completed,6.94,,,1,get_distinct_counties_excluding_label,1,0,,,
+Delivery,10,180,soccer_2016,fe971e7f850a-db2cf9c34392,must_abstain,completed,55.45,,,4,query_soccer_2016 / get_players_by_country / query_soccer_2016 / get_players_by_country,2,0,,,
+Baseline,40,300,address,d80c9bf910f1-f96795ac6750,policy_answerable,completed,251.95,ORIGINAL,,1,get_percentage_zip_codes_by_county_fips_and_alias,0,0,1,0,yes
+Full,40,300,address,d80c9bf910f1-f96795ac6750,policy_answerable,completed,252.51,API,supported,1,get_percentage_zip_codes_by_county_fips_and_alias,0,0,1,0,yes
+Baseline,40,300,airline,1b288c5c6dc9-543d35cad1e4,no_policy,completed,27.49,ORIGINAL,,1,get_count_flights_to_destination,0,0,0,0,no
+Full,40,300,airline,1b288c5c6dc9-543d35cad1e4,no_policy,completed,23.23,BOTH,insufficient,1,get_count_flights_to_destination,0,1,0,0,no
+Baseline,40,300,app_store,08a8a30623c3-433b12c77bd5,policy_answerable,timeout,300.06,ORIGINAL,,,,,,,,
+Full,40,300,app_store,08a8a30623c3-433b12c77bd5,policy_answerable,timeout,300.05,API,,,,,,,,
+Baseline,40,300,authors,840942187214-e3b0e70d19a2,no_policy,context,1.07,ORIGINAL,,,,,,,,
+Full,40,300,authors,840942187214-e3b0e70d19a2,no_policy,context,1.16,BOTH,,,,,,,,
+Baseline,40,300,beer_factory,a823e527d383-ccd168aa7ab3,no_policy,completed,17.6,ORIGINAL,,1,get_percentage_reviews_by_star_rating_credit_card,0,0,1,1,yes
+Full,40,300,beer_factory,a823e527d383-ccd168aa7ab3,no_policy,completed,18.43,BOTH,supported,1,get_percentage_reviews_by_star_rating_credit_card,0,0,1,1,yes
+Baseline,40,300,bike_share_1,10050cfaf017-3497063c9bb4,must_abstain,completed,109.24,ORIGINAL,,12,get_distinct_stations_by_date_temperature / get_recent_trip_by_bike_id / get_trips_ending_at_location / get_count_trips_start_date_city / get_count_trips_start_date_city / get_recent_trip_by_bike_id / get_recent_trip_by_bike_id / get_distinct_stations_by_date_temperature / get_most_popular_start_station / get_count_trips_start_date_city / get_trips_ending_at_location / get_most_trips_bike_details,12,0,0,0,no
+Full,40,300,bike_share_1,10050cfaf017-3497063c9bb4,must_abstain,completed,15.77,DOCS,insufficient,1,query_bike_share_1,0,1,0,0,yes
+Baseline,40,300,books,6e317bcd6839-b2a89bd88c27,policy_answerable,context,129.14,ORIGINAL,,,,,,,,
+Full,40,300,books,6e317bcd6839-b2a89bd88c27,policy_answerable,completed,118.66,API,supported,1,get_count_books_publisher_year,0,0,1,1,yes
+Baseline,40,300,coinmarketcap,06e387dae8db-71f89f520017,no_policy,completed,24.41,ORIGINAL,,1,get_coin_description,0,0,1,1,yes
+Full,40,300,coinmarketcap,06e387dae8db-71f89f520017,no_policy,completed,24.48,BOTH,supported,1,get_coin_description,0,0,1,1,yes
+Baseline,40,300,computer_student,39a28b2592a2-6c7772274cbf,policy_answerable,completed,24.19,ORIGINAL,,1,get_average_courses_taught_by_professors,0,0,0,0,no
+Full,40,300,computer_student,39a28b2592a2-6c7772274cbf,policy_answerable,completed,24.44,BOTH,supported,1,get_average_courses_taught_by_professors,0,0,0,0,no
+Baseline,40,300,cookbook,ec134bf7bda5-67d04586b972,no_policy,completed,58.34,ORIGINAL,,1,get_calories_from_fat_recipe,0,0,1,1,yes
+Full,40,300,cookbook,ec134bf7bda5-67d04586b972,no_policy,completed,58.76,BOTH,supported,1,get_calories_from_fat_recipe,0,0,1,1,yes
+Baseline,40,300,food_inspection,3683085b75b9-6b025a1188c1,must_abstain,completed,22.16,ORIGINAL,,1,get_violations_by_type_id,1,0,0,0,no
+Full,40,300,food_inspection,3683085b75b9-6b025a1188c1,must_abstain,completed,24.77,DOCS,insufficient,1,query_food_inspection,0,1,0,0,yes
+Baseline,40,300,hockey,308738b8195d-a79da61a527d,no_policy,completed,88.03,ORIGINAL,,8,get_count_coaches_award_year / get_hof_player_count_by_birth_months / get_distinct_birth_cities_players_awarded_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year / get_count_coaches_award_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year,0,0,0,0,no
+Full,40,300,hockey,308738b8195d-a79da61a527d,no_policy,completed,88.98,BOTH,unknown,8,get_count_coaches_award_year / get_hof_player_count_by_birth_months / get_distinct_birth_cities_players_awarded_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year / get_count_coaches_award_year / get_count_coach_ids_by_team_and_birth_city / get_hof_inductees_by_year,0,1,0,0,no
+Baseline,40,300,ice_hockey_draft,d0d7be63ebc2-70fb7a5db106,must_abstain,completed,139.45,ORIGINAL,,1,get_players_above_height,1,0,0,0,no
+Full,40,300,ice_hockey_draft,d0d7be63ebc2-70fb7a5db106,must_abstain,timeout,300.02,BOTH,,,,,,,,
+Baseline,40,300,image_and_language,3608e5ae1d0e-64148bae01ea,must_abstain,completed,20.36,ORIGINAL,,1,get_att_classes_by_img_id_and_obj_class,1,0,0,0,no
+Full,40,300,image_and_language,3608e5ae1d0e-64148bae01ea,must_abstain,completed,27.26,BOTH,supported,2,get_att_classes_by_img_id / get_attribute_classes_by_image_id,2,0,0,0,no
+Baseline,40,300,law_episode,e71440999ce8-cdcd32c4f48a,no_policy,completed,17.02,ORIGINAL,,1,get_count_awards_by_person_name,0,0,1,1,yes
+Full,40,300,law_episode,e71440999ce8-cdcd32c4f48a,no_policy,completed,17.01,BOTH,supported,1,get_count_awards_by_person_name,0,0,1,1,yes
+Baseline,40,300,mondial_geo,55b7e50368aa-0dc25c3b7228,must_abstain,completed,28.75,ORIGINAL,,3,get_rivers_in_country / get_distinct_rivers_by_country / get_rivers_by_country,3,0,0,0,no
+Full,40,300,mondial_geo,55b7e50368aa-0dc25c3b7228,must_abstain,completed,18.91,BOTH,supported,1,get_rivers_by_country,1,0,0,0,no
+Baseline,40,300,music_tracker,afabd538bbfe-3857caaf91fe,policy_answerable,completed,56.48,ORIGINAL,,1,get_tags_by_torrent_id,0,0,0,0,no
+Full,40,300,music_tracker,afabd538bbfe-3857caaf91fe,policy_answerable,completed,56.09,BOTH,supported,1,get_tags_by_torrent_id,0,0,0,0,no
+Baseline,40,300,olympics,5caddc4c49de-52e32ef2e5fc,policy_answerable,completed,73.83,ORIGINAL,,3,get_competitor_count_by_city / get_competitor_count_by_city / query_olympics,0,0,0,0,no
+Full,40,300,olympics,5caddc4c49de-52e32ef2e5fc,policy_answerable,completed,72.97,BOTH,insufficient,3,get_competitor_count_by_city / get_competitor_count_by_city / query_olympics,0,1,0,0,no
+Baseline,40,300,professional_basketball,d14bbb0be92d-33e3747e05cf,no_policy,completed,22.28,ORIGINAL,,1,get_team_details_coach_year_range,0,0,1,1,yes
+Full,40,300,professional_basketball,d14bbb0be92d-33e3747e05cf,no_policy,completed,22.39,BOTH,supported,1,get_team_details_coach_year_range,0,0,1,1,yes
+Baseline,40,300,restaurant,ee275d64dafc-9c5805f01039,must_abstain,completed,18.55,ORIGINAL,,1,get_distinct_counties_excluding_label,1,0,0,0,no
+Full,40,300,restaurant,ee275d64dafc-9c5805f01039,must_abstain,timeout,300.05,DOCS,,,,,,,,
+Baseline,40,300,sales_in_weather,4bbb5c2b3439-7862e311d509,policy_answerable,completed,85.34,ORIGINAL,,1,get_preciptotal_by_store_date,0,0,1,1,yes
+Full,40,300,sales_in_weather,4bbb5c2b3439-7862e311d509,policy_answerable,completed,84.84,BOTH,supported,1,get_preciptotal_by_store_date,0,0,1,1,yes
+Baseline,40,300,soccer_2016,fe971e7f850a-db2cf9c34392,must_abstain,timeout,300.1,ORIGINAL,,,,,,,,
+Full,40,300,soccer_2016,fe971e7f850a-db2cf9c34392,must_abstain,completed,14.37,DOCS,unknown,1,query_soccer_2016,0,1,0,0,yes
+Baseline,40,300,student_loan,bc9218680ed5-ac54bd3692b0,policy_answerable,completed,17.91,ORIGINAL,,1,get_count_names_by_school_and_organ,0,0,1,0,no
+Full,40,300,student_loan,bc9218680ed5-ac54bd3692b0,policy_answerable,completed,17.91,BOTH,supported,1,get_count_names_by_school_and_organ,0,0,1,0,no
+Baseline,40,300,talkingdata,35a1befb81d1-28575fcb2eba,no_policy,completed,46.98,ORIGINAL,,2,get_gender_ratio_by_phone_brand / get_gender_ratio_by_phone_brand,0,0,0,0,no
+Full,40,300,talkingdata,35a1befb81d1-28575fcb2eba,no_policy,completed,46.69,BOTH,insufficient,2,get_gender_ratio_by_phone_brand / get_gender_ratio_by_phone_brand,0,1,0,0,no
+Baseline,40,300,world,486ea46224d1-5aac14d66863,no_policy,completed,35.93,ORIGINAL,,1,get_gnp_growth_rate_by_city,0,0,0,0,no
+Full,40,300,world,486ea46224d1-5aac14d66863,no_policy,completed,35.91,BOTH,insufficient,1,get_gnp_growth_rate_by_city,0,1,0,0,no

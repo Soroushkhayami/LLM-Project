@@ -1,0 +1,13 @@
+domain,stage,initial_shape,effective
+address,first,starts_supported,supported
+beer_factory,first,starts_supported,supported
+books,first,starts_supported,supported
+coinmarketcap,first,starts_supported,supported
+computer_student,first,starts_supported,supported
+cookbook,first,starts_supported,supported
+ice_hockey_draft,second,starts_supported,supported
+law_episode,first,starts_supported,supported
+music_tracker,first,starts_supported,supported
+professional_basketball,first,starts_supported,supported
+sales_in_weather,first,starts_supported,supported
+student_loan,first,starts_supported,supported

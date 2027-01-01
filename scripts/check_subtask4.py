@@ -15,8 +15,10 @@ def rows(path):
 
 
 def main():
-    for script in ("verify_results.py", "test_policy.py"):
+    for script in ("verify_results.py", "test_deref.py", "test_policy.py", "test_score.py", "test_topic_check.py", "test_retry_v1.py", "test_retry_v2.py"):
         subprocess.run([sys.executable, "-B", str(CODE / script)], check=True)
+    subprocess.run([sys.executable, "-B", str(ROOT / "scripts/check_k40_logs.py")], check=True)
+    subprocess.run([sys.executable, "-B", str(ROOT / "scripts/check_subtask4_gnd.py")], check=True)
     index = rows(ROOT / "data/mini_dev/subtask4.csv")
     reviews = rows(DATA / "answer_review.csv")
     keys = ("domain", "uuid", "group")

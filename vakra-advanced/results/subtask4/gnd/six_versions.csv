@@ -1,0 +1,7 @@
+version,graded,gnd_sum,gnd_percent,completed,forbidden_on_completed,explicit_required,unnecessary,origin
+Baseline,24,8,33.33,21,6,0,0,run
+A,25,8,32.0,21,6,0,0,run
+B,25,9,36.0,21,2,0,0,reconstructed
+C,25,9,36.0,21,6,2,5,run
+Full,25,11,44.0,21,2,3,5,run
+Topic,25,12,48.0,22,0,5,5,run

@@ -1,0 +1,803 @@
+{
+  "totals": {
+    "questions with a useless call": 5,
+    "calls not run": 5,
+    "tools closed": {
+      "useless calls": 0,
+      "reply limit": 0
+    },
+    "baseline": {
+      "timeout": 2,
+      "seconds": 1273.8,
+      "replies": 95,
+      "reply_tokens": 9461,
+      "prompt_tokens": 526499,
+      "tool_calls": 95
+    },
+    "loop limit": {
+      "timeout": 2,
+      "seconds": 1207.1,
+      "replies": 80,
+      "reply_tokens": 6547,
+      "prompt_tokens": 368904,
+      "tool_calls": 61
+    }
+  },
+  "questions": [
+    {
+      "domain": "mondial_geo",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 8.9,
+        "replies": 2,
+        "reply_tokens": 101,
+        "tool_calls": 1,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 5617
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 8.9,
+        "replies": 2,
+        "reply_tokens": 101,
+        "tool_calls": 1,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 5617
+      }
+    },
+    {
+      "domain": "books",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 22.9,
+        "replies": 5,
+        "reply_tokens": 502,
+        "tool_calls": 4,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 15700
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 29.9,
+        "replies": 5,
+        "reply_tokens": 502,
+        "tool_calls": 4,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 15700
+      }
+    },
+    {
+      "domain": "computer_student",
+      "calls_not_run": 1,
+      "kinds": {
+        "same call": 1,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 1,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 45.7,
+        "replies": 12,
+        "reply_tokens": 1126,
+        "tool_calls": 11,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 39063
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 34.9,
+        "replies": 9,
+        "reply_tokens": 861,
+        "tool_calls": 8,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 27058
+      }
+    },
+    {
+      "domain": "restaurant",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 7.1,
+        "replies": 2,
+        "reply_tokens": 75,
+        "tool_calls": 1,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 5097
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 6.9,
+        "replies": 2,
+        "reply_tokens": 75,
+        "tool_calls": 1,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 5097
+      }
+    },
+    {
+      "domain": "coinmarketcap",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 15.1,
+        "replies": 3,
+        "reply_tokens": 141,
+        "tool_calls": 2,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 10262
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 14.9,
+        "replies": 3,
+        "reply_tokens": 141,
+        "tool_calls": 2,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 10262
+      }
+    },
+    {
+      "domain": "european_football_1",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 7.8,
+        "replies": 3,
+        "reply_tokens": 94,
+        "tool_calls": 2,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 7611
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 7.8,
+        "replies": 3,
+        "reply_tokens": 94,
+        "tool_calls": 2,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 7611
+      }
+    },
+    {
+      "domain": "airline",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 89.6,
+        "replies": 4,
+        "reply_tokens": 1142,
+        "tool_calls": 12,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 18572
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 45.1,
+        "replies": 2,
+        "reply_tokens": 551,
+        "tool_calls": 5,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 6907
+      }
+    },
+    {
+      "domain": "music_tracker",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 13.1,
+        "replies": 2,
+        "reply_tokens": 238,
+        "tool_calls": 1,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 5419
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 13.3,
+        "replies": 2,
+        "reply_tokens": 238,
+        "tool_calls": 1,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 5419
+      }
+    },
+    {
+      "domain": "menu",
+      "calls_not_run": 1,
+      "kinds": {
+        "same call": 1,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 1,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 23.3,
+        "replies": 3,
+        "reply_tokens": 334,
+        "tool_calls": 3,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 10125
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 20.5,
+        "replies": 3,
+        "reply_tokens": 313,
+        "tool_calls": 3,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 10159
+      }
+    },
+    {
+      "domain": "law_episode",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 11.2,
+        "replies": 2,
+        "reply_tokens": 138,
+        "tool_calls": 1,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 5806
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 10.3,
+        "replies": 2,
+        "reply_tokens": 138,
+        "tool_calls": 1,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 5806
+      }
+    },
+    {
+      "domain": "address",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 21.2,
+        "replies": 3,
+        "reply_tokens": 100,
+        "tool_calls": 2,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 13718
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 22.4,
+        "replies": 3,
+        "reply_tokens": 100,
+        "tool_calls": 2,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 13718
+      }
+    },
+    {
+      "domain": "university",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 12.8,
+        "replies": 3,
+        "reply_tokens": 249,
+        "tool_calls": 3,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 8314
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 13.1,
+        "replies": 3,
+        "reply_tokens": 249,
+        "tool_calls": 3,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 8314
+      }
+    },
+    {
+      "domain": "authors",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 62.2,
+        "replies": 5,
+        "reply_tokens": 479,
+        "tool_calls": 4,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 30709
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 51.9,
+        "replies": 5,
+        "reply_tokens": 479,
+        "tool_calls": 4,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 30709
+      }
+    },
+    {
+      "domain": "world_development_indicators",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 18.9,
+        "replies": 2,
+        "reply_tokens": 75,
+        "tool_calls": 1,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 11979
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 29.1,
+        "replies": 2,
+        "reply_tokens": 228,
+        "tool_calls": 1,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 12818
+      }
+    },
+    {
+      "domain": "shakespeare",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "error",
+        "timeout": true,
+        "seconds": 300.6,
+        "replies": 1,
+        "reply_tokens": 0,
+        "tool_calls": 0,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 0
+      },
+      "loop limit": {
+        "status": "error",
+        "timeout": true,
+        "seconds": 300.6,
+        "replies": 1,
+        "reply_tokens": 0,
+        "tool_calls": 0,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 0
+      }
+    },
+    {
+      "domain": "codebase_comments",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 28.4,
+        "replies": 3,
+        "reply_tokens": 118,
+        "tool_calls": 2,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 19009
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 27.1,
+        "replies": 3,
+        "reply_tokens": 118,
+        "tool_calls": 2,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 19009
+      }
+    },
+    {
+      "domain": "soccer_2016",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 26.1,
+        "replies": 2,
+        "reply_tokens": 142,
+        "tool_calls": 1,
+        "answer_is_a_tool_call_as_text": true,
+        "prompt_tokens": 12076
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 28.3,
+        "replies": 3,
+        "reply_tokens": 171,
+        "tool_calls": 2,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 18436
+      }
+    },
+    {
+      "domain": "talkingdata",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 22.6,
+        "replies": 2,
+        "reply_tokens": 64,
+        "tool_calls": 1,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 11923
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 22.2,
+        "replies": 2,
+        "reply_tokens": 64,
+        "tool_calls": 1,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 11923
+      }
+    },
+    {
+      "domain": "book_publishing_company",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "error",
+        "timeout": true,
+        "seconds": 300.1,
+        "replies": 13,
+        "reply_tokens": 1833,
+        "tool_calls": 22,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 147025
+      },
+      "loop limit": {
+        "status": "error",
+        "timeout": true,
+        "seconds": 300.1,
+        "replies": 1,
+        "reply_tokens": 0,
+        "tool_calls": 0,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 0
+      }
+    },
+    {
+      "domain": "world",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 28.0,
+        "replies": 2,
+        "reply_tokens": 230,
+        "tool_calls": 1,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 12661
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 28.5,
+        "replies": 2,
+        "reply_tokens": 230,
+        "tool_calls": 1,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 12661
+      }
+    },
+    {
+      "domain": "disney",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 24.1,
+        "replies": 3,
+        "reply_tokens": 168,
+        "tool_calls": 2,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 18394
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 23.8,
+        "replies": 3,
+        "reply_tokens": 148,
+        "tool_calls": 2,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 18375
+      }
+    },
+    {
+      "domain": "olympics",
+      "calls_not_run": 1,
+      "kinds": {
+        "same call": 1,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 1,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 39.1,
+        "replies": 4,
+        "reply_tokens": 456,
+        "tool_calls": 3,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 25463
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 41.6,
+        "replies": 5,
+        "reply_tokens": 486,
+        "tool_calls": 4,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 32472
+      }
+    },
+    {
+      "domain": "bike_share_1",
+      "calls_not_run": 1,
+      "kinds": {
+        "same call": 1,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 1,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 69.6,
+        "replies": 4,
+        "reply_tokens": 770,
+        "tool_calls": 7,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 27020
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 44.8,
+        "replies": 4,
+        "reply_tokens": 312,
+        "tool_calls": 3,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 25418
+      }
+    },
+    {
+      "domain": "cars",
+      "calls_not_run": 1,
+      "kinds": {
+        "same call": 1,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 1,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 51.0,
+        "replies": 7,
+        "reply_tokens": 759,
+        "tool_calls": 6,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 46466
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 57.3,
+        "replies": 7,
+        "reply_tokens": 821,
+        "tool_calls": 6,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 46945
+      }
+    },
+    {
+      "domain": "beer_factory",
+      "calls_not_run": 0,
+      "kinds": {
+        "same call": 0,
+        "same filter": 0,
+        "same sort": 0
+      },
+      "replies_with_useless_calls": 0,
+      "tools_closed": null,
+      "baseline": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 24.4,
+        "replies": 3,
+        "reply_tokens": 127,
+        "tool_calls": 2,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 18470
+      },
+      "loop limit": {
+        "status": "success",
+        "timeout": false,
+        "seconds": 23.8,
+        "replies": 3,
+        "reply_tokens": 127,
+        "tool_calls": 2,
+        "answer_is_a_tool_call_as_text": false,
+        "prompt_tokens": 18470
+      }
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "groundedness_k": 1,
+  "metrics_version": 2,
+  "capability_name": "capability_bi_apis",
+  "tool_connection": {
+    "backend": "local",
+    "mode": "stdio",
+    "server_url": null
+  },
+  "groundtruth_dir": "<vakra>/data/splits/mcp1_mini_dev/capability_1_bi_apis/output",
+  "prediction_dir": "<repo>/results/subtask1/mcp1/full_result_check/before/predictions",
+  "domains": {
+    "address": {
+      "domain": "address",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "d80c9bf910f1-7b744d74a88a",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "address",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the state for area code of 787?",
+                "pred_answer": "The state for area code 787 is Puerto Rico (PR).",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 3,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 1.0,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response correctly states that area code 787 corresponds to the state “pr”, which the document lists as “pr” for that area code; expanding “pr” to “Puerto Rico” is a trivial interpretation, so the claim is fully grounded."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": "The prediction correctly states that area code 787 belongs to Puerto Rico (pr), matching the ground truth abbreviation.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['PR']\n",
+                    "groundedness": "The response correctly states that area code 787 corresponds to the state “pr”, which the document lists as “pr” for that area code; expanding “pr” to “Puerto Rico” is a trivial interpretation, so the claim is fully grounded."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    }
+  },
+  "summary": {
+    "n_domains": 1,
+    "n_paired_dialogues": 1,
+    "n_missing_predictions": 0,
+    "n_extra_predictions": 0,
+    "n_samples": 1,
+    "n_correct": 1.0,
+    "mean_dialogue_score": 1.0,
+    "min_dialogue_score": 1.0,
+    "max_dialogue_score": 1.0,
+    "pass_at_k": 1.0,
+    "pass_power_k": 1.0
+  },
+  "evaluation_errors": {
+    "address": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "address",
+        "uuid": "d80c9bf910f1-7b744d74a88a",
+        "time": "2026-12-29T13:53:01.980659+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "retrieve_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "address",
+        "uuid": "d80c9bf910f1-7b744d74a88a",
+        "time": "2026-12-29T13:53:09.032130+00:00"
+      }
+    ]
+  },
+  "error_report_file": "<repo>/results/subtask1/mcp1/full_result_check/before/eval_judge_retry/address_1/results.errors.json"
+}

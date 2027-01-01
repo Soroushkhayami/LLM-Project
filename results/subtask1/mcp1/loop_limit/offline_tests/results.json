@@ -1,0 +1,3931 @@
+{
+ "scenarios": {
+  "normal question": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    2,
+    0,
+    3,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true,
+    "requests and result identical to the baseline agent": true
+   },
+   "last text to the model": null
+  },
+  "same call once, then the answer": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    1,
+    1,
+    3,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true
+   },
+   "last text to the model": "key_details\": [{\"name\": \"x_city\", \"first_3_values\": [\"Rome\", \"Rome\"]}, {\"name\": \"x_n\", \"first_3_values\": [3, 1]}, {\"name\": \"x_day\", \"first_3_values\": [\"2020-01-01\", \"2021-01-01\"]}]}\n\nNote: you already made exactly this call. It was not run again; this is its earlier result. Use it, change the arguments, or give the final answer."
+  },
+  "same call twice, then a new call": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    2,
+    2,
+    5,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true
+   },
+   "last text to the model": "{\"handle\": \"filtered_2\", \"num_records\": 1, \"key_details\": [{\"name\": \"x_city\", \"first_3_values\": [\"Oslo\"]}, {\"name\": \"x_n\", \"first_3_values\": [2]}, {\"name\": \"x_day\", \"first_3_values\": [\"2020-01-01\"]}]}"
+  },
+  "ignores the notes": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    1,
+    3,
+    5,
+    "useless calls"
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true
+   },
+   "last text to the model": "[\"Rome\", \"Rome\"]}, {\"name\": \"x_n\", \"first_3_values\": [3, 1]}, {\"name\": \"x_day\", \"first_3_values\": [\"2020-01-01\", \"2021-01-01\"]}]}\n\nNote: you already made exactly this call. It was not run again; this is its earlier result.\n\nNo more tool calls are possible for this question. Give your final answer now, based on the results above."
+  },
+  "ignores the notes and still calls a tool when they are closed": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "",
+    1,
+    3,
+    5,
+    "useless calls"
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true
+   },
+   "last text to the model": "[\"Rome\", \"Rome\"]}, {\"name\": \"x_n\", \"first_3_values\": [3, 1]}, {\"name\": \"x_day\", \"first_3_values\": [\"2020-01-01\", \"2021-01-01\"]}]}\n\nNote: you already made exactly this call. It was not run again; this is its earlier result.\n\nNo more tool calls are possible for this question. Give your final answer now, based on the results above."
+  },
+  "two calls in turn": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    2,
+    3,
+    6,
+    "useless calls"
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true
+   },
+   "last text to the model": "[\"Rome\", \"Rome\"]}, {\"name\": \"x_n\", \"first_3_values\": [3, 1]}, {\"name\": \"x_day\", \"first_3_values\": [\"2020-01-01\", \"2021-01-01\"]}]}\n\nNote: you already made exactly this call. It was not run again; this is its earlier result.\n\nNo more tool calls are possible for this question. Give your final answer now, based on the results above."
+  },
+  "chain of the same filter": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "",
+    1,
+    3,
+    5,
+    "useless calls"
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true
+   },
+   "last text to the model": "x_n\", \"first_3_values\": [3, 1]}, {\"name\": \"x_day\", \"first_3_values\": [\"2020-01-01\", \"2021-01-01\"]}]}\n\nNote: filtered_1 was already made with exactly this filter, so filtering it again changes nothing. The call was not run.\n\nNo more tool calls are possible for this question. Give your final answer now, based on the results above."
+  },
+  "same filter on a table made from the filtered one": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    2,
+    1,
+    4,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true
+   },
+   "last text to the model": "ame\": \"x_city\", \"first_3_values\": [\"Rome\", \"Rome\"]}, {\"name\": \"x_n\", \"first_3_values\": [1, 3]}, {\"name\": \"x_day\", \"first_3_values\": [\"2021-01-01\", \"2020-01-01\"]}]}\n\nNote: sorted_1 was already made with exactly this filter, so filtering it again changes nothing. The call was not run. Go on with sorted_1, or give the final answer."
+  },
+  "same calls twice in one reply": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    1,
+    1,
+    2,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true
+   },
+   "last text to the model": "key_details\": [{\"name\": \"x_city\", \"first_3_values\": [\"Rome\", \"Rome\"]}, {\"name\": \"x_n\", \"first_3_values\": [3, 1]}, {\"name\": \"x_day\", \"first_3_values\": [\"2020-01-01\", \"2021-01-01\"]}]}\n\nNote: you already made exactly this call. It was not run again; this is its earlier result. Use it, change the arguments, or give the final answer."
+  },
+  "one reply with three useless calls counts once": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    2,
+    3,
+    4,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true
+   },
+   "last text to the model": "{\"handle\": \"filtered_2\", \"num_records\": 1, \"key_details\": [{\"name\": \"x_city\", \"first_3_values\": [\"Oslo\"]}, {\"name\": \"x_n\", \"first_3_values\": [2]}, {\"name\": \"x_day\", \"first_3_values\": [\"2020-01-01\"]}]}"
+  },
+  "useful and useless call in the reply that closes the tools": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    2,
+    3,
+    5,
+    "useless calls"
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true
+   },
+   "last text to the model": "{\"handle\": \"filtered_2\", \"num_records\": 1, \"key_details\": [{\"name\": \"x_city\", \"first_3_values\": [\"Oslo\"]}, {\"name\": \"x_n\", \"first_3_values\": [2]}, {\"name\": \"x_day\", \"first_3_values\": [\"2020-01-01\"]}]}\n\nNo more tool calls are possible for this question. Give your final answer now, based on the results above."
+  },
+  "same error again": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    2,
+    1,
+    4,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true
+   },
+   "last text to the model": "{\"handle\": \"filtered_1\", \"num_records\": 2, \"key_details\": [{\"name\": \"x_city\", \"first_3_values\": [\"Rome\", \"Rome\"]}, {\"name\": \"x_n\", \"first_3_values\": [3, 1]}, {\"name\": \"x_day\", \"first_3_values\": [\"2020-01-01\", \"2021-01-01\"]}]}"
+  },
+  "ALLOWED: a table that did not exist before is used": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    3,
+    0,
+    4,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true,
+    "requests and result identical to the baseline agent": true
+   },
+   "last text to the model": null
+  },
+  "ALLOWED: same call, its table exists only now": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    3,
+    0,
+    4,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true,
+    "requests and result identical to the baseline agent": true
+   },
+   "last text to the model": null
+  },
+  "ALLOWED: same filter on another table": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    3,
+    0,
+    4,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true,
+    "requests and result identical to the baseline agent": true
+   },
+   "last text to the model": null
+  },
+  "ALLOWED: same filter after its column was changed": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    3,
+    0,
+    4,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true,
+    "requests and result identical to the baseline agent": true
+   },
+   "last text to the model": null
+  },
+  "same filter after another column was changed": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    2,
+    1,
+    4,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true
+   },
+   "last text to the model": ": [{\"name\": \"x_city\", \"first_3_values\": [\"Rome\", \"Rome\"]}, {\"name\": \"x_n\", \"first_3_values\": [3, 1]}, {\"name\": \"x_day\", \"first_3_values\": [\"2020\", \"2021\"]}]}\n\nNote: transform_1 was already made with exactly this filter, so filtering it again changes nothing. The call was not run. Go on with transform_1, or give the final answer."
+  },
+  "ALLOWED: the same transform again on its own result": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    3,
+    0,
+    4,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true,
+    "requests and result identical to the baseline agent": true
+   },
+   "last text to the model": null
+  },
+  "ALLOWED: another value, condition or column": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    4,
+    0,
+    5,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true,
+    "requests and result identical to the baseline agent": true
+   },
+   "last text to the model": null
+  },
+  "same sort after a filter": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    2,
+    1,
+    4,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true
+   },
+   "last text to the model": "1\", \"num_records\": 2, \"key_details\": [{\"name\": \"x_city\", \"first_3_values\": [\"Rome\", \"Rome\"]}, {\"name\": \"x_n\", \"first_3_values\": [1, 3]}, {\"name\": \"x_day\", \"first_3_values\": [\"2021-01-01\", \"2020-01-01\"]}]}\n\nNote: filtered_1 is already sorted exactly like this. The call was not run. Go on with filtered_1, or give the final answer."
+  },
+  "ALLOWED: same sort after another sort": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    3,
+    0,
+    4,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true,
+    "requests and result identical to the baseline agent": true
+   },
+   "last text to the model": null
+  },
+  "ALLOWED: filter after joining with an unfiltered table": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    3,
+    0,
+    4,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true,
+    "requests and result identical to the baseline agent": true
+   },
+   "last text to the model": null
+  },
+  "filter after joining two tables with this filter": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    3,
+    1,
+    5,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true
+   },
+   "last text to the model": "\"Rome\", \"Rome\", \"Rome\"]}, {\"name\": \"x_n\", \"first_3_values\": [3, 1, 1]}, {\"name\": \"x_day\", \"first_3_values\": [\"2020-01-01\", \"2021-01-01\", \"2021-01-01\"]}]}\n\nNote: concatenate_1 was already made with exactly this filter, so filtering it again changes nothing. The call was not run. Go on with concatenate_1, or give the final answer."
+  },
+  "ALLOWED: column that is no longer in the table": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    3,
+    0,
+    4,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true,
+    "requests and result identical to the baseline agent": true
+   },
+   "last text to the model": null
+  },
+  "ALLOWED: a later call of the reply needs the table of the useless call": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    3,
+    0,
+    2,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true,
+    "requests and result identical to the baseline agent": true
+   },
+   "last text to the model": null
+  },
+  "ALLOWED: the same, with the call from an earlier reply": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    3,
+    0,
+    3,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true,
+    "requests and result identical to the baseline agent": true
+   },
+   "last text to the model": null
+  },
+  "later calls use only tables that exist": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "The answer is 1.",
+    3,
+    1,
+    3,
+    null
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true
+   },
+   "last text to the model": "{\"handle\": \"filtered_2\", \"num_records\": 1, \"key_details\": [{\"name\": \"x_city\", \"first_3_values\": [\"Oslo\"]}, {\"name\": \"x_n\", \"first_3_values\": [2]}, {\"name\": \"x_day\", \"first_3_values\": [\"2020-01-01\"]}]}"
+  },
+  "reply limit with calls that are all different": {
+   "passed": true,
+   "answer, calls run, calls not run, requests, reason for closing": [
+    "",
+    14,
+    0,
+    15,
+    "reply limit"
+   ],
+   "checks": {
+    "as expected": true,
+    "saved calls = calls that were run": true,
+    "running the saved calls again gives the same tables and names": true,
+    "no unplanned tool error": true,
+    "tools offered until they close, then none": true,
+    "every call has an answer in every request": true
+   },
+   "last text to the model": "{\"handle\": \"filtered_14\", \"num_records\": 0, \"key_details\": [{\"name\": \"x_city\", \"first_3_values\": []}, {\"name\": \"x_n\", \"first_3_values\": []}, {\"name\": \"x_day\", \"first_3_values\": []}]}\n\nNo more tool calls are possible for this question. Give your final answer now, based on the results above."
+  },
+  "lost tool server: same error as the baseline": {
+   "passed": true,
+   "with": [
+    "ConnectionError",
+    2,
+    1
+   ],
+   "without": [
+    "ConnectionError",
+    2,
+    1
+   ]
+  },
+  "time limit: still stops the question": {
+   "passed": true,
+   "with": [
+    "TimeoutError",
+    2,
+    3
+   ],
+   "without": [
+    "TimeoutError",
+    2,
+    3
+   ]
+  },
+  "next question starts from zero": {
+   "passed": true,
+   "calls run": 4
+  }
+ },
+ "development": {
+  "total": {
+   "questions": 24,
+   "calls": 95,
+   "useless": 33,
+   "questions with a useless call": [
+    "computer_student",
+    "airline",
+    "menu",
+    "book_publishing_company",
+    "bike_share_1"
+   ],
+   "kinds": {
+    "same call": 13,
+    "same filter": 20
+   },
+   "checks on the real server": {
+    "same result": 33
+   },
+   "tools would close in": {
+    "computer_student": 9,
+    "book_publishing_company": 3
+   },
+   "same call as before, but allowed": 2
+  },
+  "questions": [
+   {
+    "domain": "mondial_geo",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "books",
+    "replies": 5,
+    "calls": 4,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "computer_student",
+    "replies": 12,
+    "calls": 11,
+    "useless": 5,
+    "kinds": {
+     "same call": 5
+    },
+    "checks": {
+     "same result": 5
+    },
+    "first_useless_reply": 5,
+    "tools_would_close_in_reply": 9,
+    "useless_calls": [
+     {
+      "reply": 5,
+      "name": "filter_data",
+      "args": {
+       "data_label": "retrieved_course_1",
+       "key_name": "courseLevel",
+       "value": "Professional",
+       "condition": "equal_to"
+      },
+      "limit": "same call",
+      "check": "same result"
+     },
+     {
+      "reply": 8,
+      "name": "filter_data",
+      "args": {
+       "data_label": "retrieved_course_1",
+       "key_name": "courseLevel",
+       "value": [
+        "Professional",
+        "Master",
+        "Graduate"
+       ],
+       "condition": "or"
+      },
+      "limit": "same call",
+      "check": "same result"
+     },
+     {
+      "reply": 9,
+      "name": "filter_data",
+      "args": {
+       "data_label": "retrieved_course_1",
+       "key_name": "courseLevel",
+       "value": "Professional",
+       "condition": "equal_to"
+      },
+      "limit": "same call",
+      "check": "same result"
+     },
+     {
+      "reply": 10,
+      "name": "filter_data",
+      "args": {
+       "data_label": "retrieved_course_1",
+       "key_name": "courseLevel",
+       "value": "Master",
+       "condition": "equal_to"
+      },
+      "limit": "same call",
+      "check": "same result"
+     },
+     {
+      "reply": 11,
+      "name": "filter_data",
+      "args": {
+       "data_label": "retrieved_course_1",
+       "key_name": "courseLevel",
+       "value": "Graduate",
+       "condition": "equal_to"
+      },
+      "limit": "same call",
+      "check": "same result"
+     }
+    ],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "restaurant",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "coinmarketcap",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "european_football_1",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "airline",
+    "replies": 4,
+    "calls": 12,
+    "useless": 5,
+    "kinds": {
+     "same call": 5
+    },
+    "checks": {
+     "same result": 5
+    },
+    "first_useless_reply": 2,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [
+     {
+      "reply": 2,
+      "name": "filter_data",
+      "args": {
+       "data_label": "retrieved_Airlines_1",
+       "key_name": "Airlines_ORIGIN",
+       "value": "Charlotte Douglas International Airport",
+       "condition": "equal_to"
+      },
+      "limit": "same call",
+      "check": "same result"
+     },
+     {
+      "reply": 2,
+      "name": "filter_data",
+      "args": {
+       "data_label": "filtered_Airlines_1",
+       "key_name": "Airlines_DEST",
+       "value": "Austin - Bergstrom International Airport",
+       "condition": "equal_to"
+      },
+      "limit": "same call",
+      "check": "same result"
+     },
+     {
+      "reply": 3,
+      "name": "filter_data",
+      "args": {
+       "data_label": "retrieved_Airlines_1",
+       "key_name": "Airlines_ORIGIN",
+       "value": "Charlotte Douglas International Airport",
+       "condition": "equal_to"
+      },
+      "limit": "same call",
+      "check": "same result"
+     },
+     {
+      "reply": 3,
+      "name": "filter_data",
+      "args": {
+       "data_label": "filtered_Airlines_1",
+       "key_name": "Airlines_DEST",
+       "value": "Austin - Bergstrom International Airport",
+       "condition": "equal_to"
+      },
+      "limit": "same call",
+      "check": "same result"
+     },
+     {
+      "reply": 3,
+      "name": "aggregate_data",
+      "args": {
+       "data_label": "filtered_Airlines_4",
+       "key_name": "Airlines_OP_CARRIER_FL_NUM",
+       "aggregation_operation": "count"
+      },
+      "limit": "same call",
+      "check": "same result"
+     }
+    ],
+    "repeats_allowed": [
+     {
+      "reply": 3,
+      "name": "filter_data",
+      "args": {
+       "data_label": "filtered_Airlines_2",
+       "key_name": "Airlines_CANCELLED",
+       "value": 1,
+       "condition": "equal_to"
+      },
+      "result": "Input validation error: list index out of range"
+     },
+     {
+      "reply": 3,
+      "name": "filter_data",
+      "args": {
+       "data_label": "filtered_Airlines_3",
+       "key_name": "Airlines_CANCELLATION_CODE",
+       "value": "A",
+       "condition": "equal_to"
+      },
+      "result": "Input validation error: list index out of range"
+     }
+    ]
+   },
+   {
+    "domain": "music_tracker",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "menu",
+    "replies": 3,
+    "calls": 3,
+    "useless": 1,
+    "kinds": {
+     "same call": 1
+    },
+    "checks": {
+     "same result": 1
+    },
+    "first_useless_reply": 2,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [
+     {
+      "reply": 2,
+      "name": "filter_data",
+      "args": {
+       "data_label": "retrieved_Menu_1",
+       "key_name": "MenuPage_page_number",
+       "value": 130,
+       "condition": "equal_to"
+      },
+      "limit": "same call",
+      "check": "same result"
+     }
+    ],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "law_episode",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "address",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "university",
+    "replies": 3,
+    "calls": 3,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "authors",
+    "replies": 5,
+    "calls": 4,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "world_development_indicators",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "codebase_comments",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "soccer_2016",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "talkingdata",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "book_publishing_company",
+    "replies": 12,
+    "calls": 22,
+    "useless": 21,
+    "kinds": {
+     "same call": 1,
+     "same filter": 20
+    },
+    "checks": {
+     "same result": 21
+    },
+    "first_useless_reply": 1,
+    "tools_would_close_in_reply": 3,
+    "useless_calls": [
+     {
+      "reply": 1,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "retrieved_employee_1",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same call",
+      "check": "same result"
+     },
+     {
+      "reply": 2,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_1",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 2,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_2",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 3,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_3",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 3,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_4",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 4,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_5",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 4,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_6",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 5,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_7",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 5,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_8",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 6,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_9",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 6,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_10",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 7,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_11",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 7,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_12",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 8,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_13",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 8,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_14",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 9,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_15",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 9,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_16",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 10,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_17",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 10,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_18",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 11,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_19",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     },
+     {
+      "reply": 12,
+      "name": "select_data_greater_than",
+      "args": {
+       "data_label": "filtered_employee_21",
+       "key_name": "employee_job_lvl",
+       "value": 200
+      },
+      "limit": "same filter",
+      "check": "same result"
+     }
+    ],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "world",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "disney",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "olympics",
+    "replies": 4,
+    "calls": 3,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "bike_share_1",
+    "replies": 4,
+    "calls": 7,
+    "useless": 1,
+    "kinds": {
+     "same call": 1
+    },
+    "checks": {
+     "same result": 1
+    },
+    "first_useless_reply": 2,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [
+     {
+      "reply": 2,
+      "name": "select_data_equal_to",
+      "args": {
+       "data_label": "retrieved_trip_1",
+       "key_name": "trip_start_station_installation_date",
+       "value": "2013"
+      },
+      "limit": "same call",
+      "check": "same result"
+     }
+    ],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "cars",
+    "replies": 7,
+    "calls": 6,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "beer_factory",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   }
+  ]
+ },
+ "side_runs": {
+  "no_limit_control": {
+   "total": {
+    "questions": 6,
+    "calls": 64,
+    "useless": 44,
+    "questions with a useless call": [
+     "airline",
+     "law_episode",
+     "address",
+     "authors",
+     "olympics",
+     "bike_share_1"
+    ],
+    "kinds": {
+     "same call": 44
+    },
+    "checks on the real server": {
+     "same result": 44
+    },
+    "tools would close in": {
+     "airline": 4,
+     "law_episode": 4,
+     "address": 8,
+     "authors": 7,
+     "olympics": 5,
+     "bike_share_1": 5
+    },
+    "same call as before, but allowed": 0
+   },
+   "questions": [
+    {
+     "domain": "airline",
+     "replies": 8,
+     "calls": 8,
+     "useless": 7,
+     "kinds": {
+      "same call": 7
+     },
+     "checks": {
+      "same result": 7
+     },
+     "first_useless_reply": 2,
+     "tools_would_close_in_reply": 4,
+     "useless_calls": [
+      {
+       "reply": 2,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_Airlines_1",
+        "conditions": [
+         {
+          "key": "Airlines_ORIGIN",
+          "operator": "=",
+          "value": "EWR"
+         },
+         {
+          "key": "Airlines_DEST",
+          "operator": "=",
+          "value": "AUS"
+         }
+        ],
+        "config": {
+         "tags": [
+          "query"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 3,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_Airlines_1",
+        "conditions": [
+         {
+          "key": "Airlines_ORIGIN",
+          "operator": "=",
+          "value": "EWR"
+         },
+         {
+          "key": "Airlines_DEST",
+          "operator": "=",
+          "value": "AUS"
+         }
+        ],
+        "config": {
+         "tags": [
+          "query"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 4,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_Airlines_1",
+        "conditions": [
+         {
+          "key": "Airlines_ORIGIN",
+          "operator": "=",
+          "value": "EWR"
+         },
+         {
+          "key": "Airlines_DEST",
+          "operator": "=",
+          "value": "AUS"
+         }
+        ],
+        "config": {
+         "tags": [
+          "query"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 5,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_Airlines_1",
+        "conditions": [
+         {
+          "key": "Airlines_ORIGIN",
+          "operator": "=",
+          "value": "EWR"
+         },
+         {
+          "key": "Airlines_DEST",
+          "operator": "=",
+          "value": "AUS"
+         }
+        ],
+        "config": {
+         "tags": [
+          "query"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 6,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_Airlines_1",
+        "conditions": [
+         {
+          "key": "Airlines_ORIGIN",
+          "operator": "=",
+          "value": "EWR"
+         },
+         {
+          "key": "Airlines_DEST",
+          "operator": "=",
+          "value": "AUS"
+         }
+        ],
+        "config": {
+         "tags": [
+          "query"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 7,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_Airlines_1",
+        "conditions": [
+         {
+          "key": "Airlines_ORIGIN",
+          "operator": "=",
+          "value": "EWR"
+         },
+         {
+          "key": "Airlines_DEST",
+          "operator": "=",
+          "value": "AUS"
+         }
+        ],
+        "config": {
+         "tags": [
+          "query"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 8,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_Airlines_1",
+        "conditions": [
+         {
+          "key": "Airlines_ORIGIN",
+          "operator": "=",
+          "value": "EWR"
+         },
+         {
+          "key": "Airlines_DEST",
+          "operator": "=",
+          "value": "AUS"
+         }
+        ],
+        "config": {
+         "tags": [
+          "query"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      }
+     ],
+     "repeats_allowed": []
+    },
+    {
+     "domain": "law_episode",
+     "replies": 9,
+     "calls": 9,
+     "useless": 6,
+     "kinds": {
+      "same call": 6
+     },
+     "checks": {
+      "same result": 6
+     },
+     "first_useless_reply": 2,
+     "tools_would_close_in_reply": 4,
+     "useless_calls": [
+      {
+       "reply": 2,
+       "name": "filter_data",
+       "args": {
+        "config": {},
+        "args": [
+         [
+          "Award_role",
+          "Katrina Ludlow"
+         ],
+         [
+          "Award_series",
+          "Law & Order"
+         ]
+        ],
+        "toolbench_rapidapi_key": ""
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 3,
+       "name": "filter_data",
+       "args": {
+        "config": {},
+        "args": [
+         [
+          "Award_role",
+          "Katrina Ludlow"
+         ],
+         [
+          "Award_series",
+          "Law & Order"
+         ]
+        ],
+        "toolbench_rapidapi_key": ""
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 4,
+       "name": "filter_data",
+       "args": {
+        "config": {},
+        "args": [
+         [
+          "Award_role",
+          "Katrina Ludlow"
+         ],
+         [
+          "Award_series",
+          "Law & Order"
+         ]
+        ],
+        "toolbench_rapidapi_key": ""
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 6,
+       "name": "retrieve_data",
+       "args": {
+        "config": {},
+        "args": [
+         "Award_series",
+         "Award_role"
+        ],
+        "toolbench_rapidapi_key": ""
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 8,
+       "name": "filter_data",
+       "args": {
+        "config": {},
+        "args": [
+         [
+          "Award_role",
+          "Katrina Ludlow"
+         ],
+         [
+          "Award_series",
+          "Law & Order"
+         ]
+        ],
+        "toolbench_rapidapi_key": ""
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 9,
+       "name": "filter_data",
+       "args": {
+        "config": {},
+        "args": [
+         [
+          "Award_role",
+          "Katrina Ludlow"
+         ],
+         [
+          "Award_series",
+          "Law & Order"
+         ]
+        ],
+        "toolbench_rapidapi_key": ""
+       },
+       "limit": "same call",
+       "check": "same result"
+      }
+     ],
+     "repeats_allowed": []
+    },
+    {
+     "domain": "address",
+     "replies": 11,
+     "calls": 11,
+     "useless": 5,
+     "kinds": {
+      "same call": 5
+     },
+     "checks": {
+      "same result": 5
+     },
+     "first_useless_reply": 4,
+     "tools_would_close_in_reply": 8,
+     "useless_calls": [
+      {
+       "reply": 4,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_area_1",
+        "key_name": "area_code_area_code",
+        "condition": {
+         "eq": 787
+        },
+        "config": {}
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 7,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_area_2",
+        "key_name": "area_code_area_code",
+        "condition": {
+         "eq": 787
+        },
+        "config": {}
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 8,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_area_2",
+        "key_name": "area_code_area_code",
+        "condition": {
+         "eq": 787
+        },
+        "config": {}
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 9,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_area_2",
+        "key_name": "area_code_area_code",
+        "condition": {
+         "eq": 787
+        },
+        "config": {}
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 11,
+       "name": "retrieve_data",
+       "args": {
+        "data_label": "retrieved_area_2",
+        "keys": [
+         "area_code_area_code",
+         "zip_data_state"
+        ],
+        "config": {}
+       },
+       "limit": "same call",
+       "check": "same result"
+      }
+     ],
+     "repeats_allowed": []
+    },
+    {
+     "domain": "authors",
+     "replies": 8,
+     "calls": 8,
+     "useless": 4,
+     "kinds": {
+      "same call": 4
+     },
+     "checks": {
+      "same result": 4
+     },
+     "first_useless_reply": 5,
+     "tools_would_close_in_reply": 7,
+     "useless_calls": [
+      {
+       "reply": 5,
+       "name": "compute_data_min",
+       "args": {
+        "column": "Year",
+        "data_label": "retrieved_data_1"
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 6,
+       "name": "select_data_less_than_equal_to",
+       "args": {
+        "Year": 2254920,
+        "data_label": "retrieved_data_1"
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 7,
+       "name": "compute_data_min",
+       "args": {
+        "column": "Year",
+        "data_label": "retrieved_data_1"
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 8,
+       "name": "select_data_less_than_equal_to",
+       "args": {
+        "Year": 2254920,
+        "data_label": "retrieved_data_1"
+       },
+       "limit": "same call",
+       "check": "same result"
+      }
+     ],
+     "repeats_allowed": []
+    },
+    {
+     "domain": "olympics",
+     "replies": 7,
+     "calls": 8,
+     "useless": 5,
+     "kinds": {
+      "same call": 5
+     },
+     "checks": {
+      "same result": 5
+     },
+     "first_useless_reply": 3,
+     "tools_would_close_in_reply": 5,
+     "useless_calls": [
+      {
+       "reply": 3,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_event_1",
+        "column_name": "event_event_name",
+        "value": "Ice Hockey Men's Ice Hockey",
+        "config": {
+         "tags": [
+          "filter_event"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 4,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_event_1",
+        "column_name": "event_event_name",
+        "value": "Ice Hockey Men's Ice Hockey",
+        "config": {
+         "tags": [
+          "filter_event"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 5,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_event_1",
+        "column_name": "event_event_name",
+        "value": "Ice Hockey Men's Ice Hockey",
+        "config": {
+         "tags": [
+          "filter_event"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 6,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_event_1",
+        "column_name": "event_event_name",
+        "value": "Ice Hockey Men's Ice Hockey",
+        "config": {
+         "tags": [
+          "filter_event"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 7,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_event_1",
+        "column_name": "event_event_name",
+        "value": "Ice Hockey Men's Ice Hockey",
+        "config": {
+         "tags": [
+          "filter_event"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      }
+     ],
+     "repeats_allowed": []
+    },
+    {
+     "domain": "bike_share_1",
+     "replies": 19,
+     "calls": 20,
+     "useless": 17,
+     "kinds": {
+      "same call": 17
+     },
+     "checks": {
+      "same result": 17
+     },
+     "first_useless_reply": 2,
+     "tools_would_close_in_reply": 5,
+     "useless_calls": [
+      {
+       "reply": 2,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013"
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 4,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 5,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 6,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 7,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 8,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 9,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 10,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 11,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 12,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 13,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 14,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 15,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 16,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 17,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 18,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 19,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      }
+     ],
+     "repeats_allowed": []
+    }
+   ]
+  },
+  "max_tokens_1024_test": {
+   "total": {
+    "questions": 7,
+    "calls": 52,
+    "useless": 32,
+    "questions with a useless call": [
+     "airline",
+     "law_episode",
+     "address",
+     "authors",
+     "olympics",
+     "bike_share_1"
+    ],
+    "kinds": {
+     "same call": 32
+    },
+    "checks on the real server": {
+     "same result": 32
+    },
+    "tools would close in": {
+     "airline": 4,
+     "law_episode": 4,
+     "address": 8,
+     "authors": 7,
+     "olympics": 5,
+     "bike_share_1": 5
+    },
+    "same call as before, but allowed": 0
+   },
+   "questions": [
+    {
+     "domain": "airline",
+     "replies": 9,
+     "calls": 8,
+     "useless": 7,
+     "kinds": {
+      "same call": 7
+     },
+     "checks": {
+      "same result": 7
+     },
+     "first_useless_reply": 2,
+     "tools_would_close_in_reply": 4,
+     "useless_calls": [
+      {
+       "reply": 2,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_Airlines_1",
+        "conditions": [
+         {
+          "key": "Airlines_ORIGIN",
+          "operator": "=",
+          "value": "EWR"
+         },
+         {
+          "key": "Airlines_DEST",
+          "operator": "=",
+          "value": "AUS"
+         }
+        ],
+        "config": {
+         "tags": [
+          "query"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 3,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_Airlines_1",
+        "conditions": [
+         {
+          "key": "Airlines_ORIGIN",
+          "operator": "=",
+          "value": "EWR"
+         },
+         {
+          "key": "Airlines_DEST",
+          "operator": "=",
+          "value": "AUS"
+         }
+        ],
+        "config": {
+         "tags": [
+          "query"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 4,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_Airlines_1",
+        "conditions": [
+         {
+          "key": "Airlines_ORIGIN",
+          "operator": "=",
+          "value": "EWR"
+         },
+         {
+          "key": "Airlines_DEST",
+          "operator": "=",
+          "value": "AUS"
+         }
+        ],
+        "config": {
+         "tags": [
+          "query"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 5,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_Airlines_1",
+        "conditions": [
+         {
+          "key": "Airlines_ORIGIN",
+          "operator": "=",
+          "value": "EWR"
+         },
+         {
+          "key": "Airlines_DEST",
+          "operator": "=",
+          "value": "AUS"
+         }
+        ],
+        "config": {
+         "tags": [
+          "query"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 6,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_Airlines_1",
+        "conditions": [
+         {
+          "key": "Airlines_ORIGIN",
+          "operator": "=",
+          "value": "EWR"
+         },
+         {
+          "key": "Airlines_DEST",
+          "operator": "=",
+          "value": "AUS"
+         }
+        ],
+        "config": {
+         "tags": [
+          "query"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 7,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_Airlines_1",
+        "conditions": [
+         {
+          "key": "Airlines_ORIGIN",
+          "operator": "=",
+          "value": "EWR"
+         },
+         {
+          "key": "Airlines_DEST",
+          "operator": "=",
+          "value": "AUS"
+         }
+        ],
+        "config": {
+         "tags": [
+          "query"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 8,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_Airlines_1",
+        "conditions": [
+         {
+          "key": "Airlines_ORIGIN",
+          "operator": "=",
+          "value": "EWR"
+         },
+         {
+          "key": "Airlines_DEST",
+          "operator": "=",
+          "value": "AUS"
+         }
+        ],
+        "config": {
+         "tags": [
+          "query"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      }
+     ],
+     "repeats_allowed": []
+    },
+    {
+     "domain": "law_episode",
+     "replies": 10,
+     "calls": 9,
+     "useless": 6,
+     "kinds": {
+      "same call": 6
+     },
+     "checks": {
+      "same result": 6
+     },
+     "first_useless_reply": 2,
+     "tools_would_close_in_reply": 4,
+     "useless_calls": [
+      {
+       "reply": 2,
+       "name": "filter_data",
+       "args": {
+        "config": {},
+        "args": [
+         [
+          "Award_role",
+          "Katrina Ludlow"
+         ],
+         [
+          "Award_series",
+          "Law & Order"
+         ]
+        ],
+        "toolbench_rapidapi_key": ""
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 3,
+       "name": "filter_data",
+       "args": {
+        "config": {},
+        "args": [
+         [
+          "Award_role",
+          "Katrina Ludlow"
+         ],
+         [
+          "Award_series",
+          "Law & Order"
+         ]
+        ],
+        "toolbench_rapidapi_key": ""
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 4,
+       "name": "filter_data",
+       "args": {
+        "config": {},
+        "args": [
+         [
+          "Award_role",
+          "Katrina Ludlow"
+         ],
+         [
+          "Award_series",
+          "Law & Order"
+         ]
+        ],
+        "toolbench_rapidapi_key": ""
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 6,
+       "name": "retrieve_data",
+       "args": {
+        "config": {},
+        "args": [
+         "Award_series",
+         "Award_role"
+        ],
+        "toolbench_rapidapi_key": ""
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 8,
+       "name": "filter_data",
+       "args": {
+        "config": {},
+        "args": [
+         [
+          "Award_role",
+          "Katrina Ludlow"
+         ],
+         [
+          "Award_series",
+          "Law & Order"
+         ]
+        ],
+        "toolbench_rapidapi_key": ""
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 9,
+       "name": "filter_data",
+       "args": {
+        "config": {},
+        "args": [
+         [
+          "Award_role",
+          "Katrina Ludlow"
+         ],
+         [
+          "Award_series",
+          "Law & Order"
+         ]
+        ],
+        "toolbench_rapidapi_key": ""
+       },
+       "limit": "same call",
+       "check": "same result"
+      }
+     ],
+     "repeats_allowed": []
+    },
+    {
+     "domain": "address",
+     "replies": 12,
+     "calls": 11,
+     "useless": 5,
+     "kinds": {
+      "same call": 5
+     },
+     "checks": {
+      "same result": 5
+     },
+     "first_useless_reply": 4,
+     "tools_would_close_in_reply": 8,
+     "useless_calls": [
+      {
+       "reply": 4,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_area_1",
+        "key_name": "area_code_area_code",
+        "condition": {
+         "eq": 787
+        },
+        "config": {}
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 7,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_area_2",
+        "key_name": "area_code_area_code",
+        "condition": {
+         "eq": 787
+        },
+        "config": {}
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 8,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_area_2",
+        "key_name": "area_code_area_code",
+        "condition": {
+         "eq": 787
+        },
+        "config": {}
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 9,
+       "name": "filter_data",
+       "args": {
+        "data_label": "retrieved_area_2",
+        "key_name": "area_code_area_code",
+        "condition": {
+         "eq": 787
+        },
+        "config": {}
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 11,
+       "name": "retrieve_data",
+       "args": {
+        "data_label": "retrieved_area_2",
+        "keys": [
+         "area_code_area_code",
+         "zip_data_state"
+        ],
+        "config": {}
+       },
+       "limit": "same call",
+       "check": "same result"
+      }
+     ],
+     "repeats_allowed": []
+    },
+    {
+     "domain": "authors",
+     "replies": 9,
+     "calls": 8,
+     "useless": 4,
+     "kinds": {
+      "same call": 4
+     },
+     "checks": {
+      "same result": 4
+     },
+     "first_useless_reply": 5,
+     "tools_would_close_in_reply": 7,
+     "useless_calls": [
+      {
+       "reply": 5,
+       "name": "compute_data_min",
+       "args": {
+        "column": "Year",
+        "data_label": "retrieved_data_1"
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 6,
+       "name": "select_data_less_than_equal_to",
+       "args": {
+        "Year": 2254920,
+        "data_label": "retrieved_data_1"
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 7,
+       "name": "compute_data_min",
+       "args": {
+        "column": "Year",
+        "data_label": "retrieved_data_1"
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 8,
+       "name": "select_data_less_than_equal_to",
+       "args": {
+        "Year": 2254920,
+        "data_label": "retrieved_data_1"
+       },
+       "limit": "same call",
+       "check": "same result"
+      }
+     ],
+     "repeats_allowed": []
+    },
+    {
+     "domain": "shakespeare",
+     "replies": 1,
+     "calls": 0,
+     "useless": 0,
+     "kinds": {},
+     "checks": {},
+     "first_useless_reply": null,
+     "tools_would_close_in_reply": null,
+     "useless_calls": [],
+     "repeats_allowed": []
+    },
+    {
+     "domain": "olympics",
+     "replies": 8,
+     "calls": 8,
+     "useless": 5,
+     "kinds": {
+      "same call": 5
+     },
+     "checks": {
+      "same result": 5
+     },
+     "first_useless_reply": 3,
+     "tools_would_close_in_reply": 5,
+     "useless_calls": [
+      {
+       "reply": 3,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_event_1",
+        "column_name": "event_event_name",
+        "value": "Ice Hockey Men's Ice Hockey",
+        "config": {
+         "tags": [
+          "filter_event"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 4,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_event_1",
+        "column_name": "event_event_name",
+        "value": "Ice Hockey Men's Ice Hockey",
+        "config": {
+         "tags": [
+          "filter_event"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 5,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_event_1",
+        "column_name": "event_event_name",
+        "value": "Ice Hockey Men's Ice Hockey",
+        "config": {
+         "tags": [
+          "filter_event"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 6,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_event_1",
+        "column_name": "event_event_name",
+        "value": "Ice Hockey Men's Ice Hockey",
+        "config": {
+         "tags": [
+          "filter_event"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 7,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_event_1",
+        "column_name": "event_event_name",
+        "value": "Ice Hockey Men's Ice Hockey",
+        "config": {
+         "tags": [
+          "filter_event"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      }
+     ],
+     "repeats_allowed": []
+    },
+    {
+     "domain": "bike_share_1",
+     "replies": 8,
+     "calls": 8,
+     "useless": 5,
+     "kinds": {
+      "same call": 5
+     },
+     "checks": {
+      "same result": 5
+     },
+     "first_useless_reply": 2,
+     "tools_would_close_in_reply": 5,
+     "useless_calls": [
+      {
+       "reply": 2,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013"
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 4,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 5,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 6,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      },
+      {
+       "reply": 7,
+       "name": "select_data_equal_to",
+       "args": {
+        "data_label": "retrieved_trip_1",
+        "column_name": "trip_start_station_installation_date",
+        "value": "2013",
+        "config": {
+         "tags": [
+          "filter_start_station_installation_date"
+         ]
+        }
+       },
+       "limit": "same call",
+       "check": "same result"
+      }
+     ],
+     "repeats_allowed": []
+    }
+   ]
+  }
+ },
+ "reference": {
+  "left out (mini_dev and final)": 75,
+  "SLOT": {
+   "paths": 579,
+   "run on the real server": 566,
+   "not finished": 13,
+   "calls": 1655,
+   "paths with a failed call": 30,
+   "on paper, all paths: paths with a call that is not run": 5,
+   "on paper: paths where the tools close": 0,
+   "longest path": 8,
+   "paths with an exact repeat": 5,
+   "paths with a call that is not run": 5,
+   "calls not run": 5,
+   "kinds": {
+    "same call": 5
+   },
+   "checks on the real server": {
+    "same result": 5
+   },
+   "paths where the tools close": 0,
+   "same last result with the limit": "5/5",
+   "paths longer than an 8-step limit allows": 0
+  },
+  "SEL": {
+   "paths": 670,
+   "run on the real server": 646,
+   "not finished": 24,
+   "calls": 2036,
+   "paths with a failed call": 17,
+   "on paper, all paths: paths with a call that is not run": 1,
+   "on paper: paths where the tools close": 0,
+   "longest path": 11,
+   "paths with an exact repeat": 1,
+   "paths with a call that is not run": 1,
+   "calls not run": 1,
+   "kinds": {
+    "same call": 1
+   },
+   "checks on the real server": {
+    "same result": 1
+   },
+   "paths where the tools close": 0,
+   "same last result with the limit": "1/1",
+   "paths longer than an 8-step limit allows": 4
+  },
+  "all": {
+   "paths": 1249,
+   "run on the real server": 1212,
+   "not finished": 37,
+   "calls": 3691,
+   "paths with a failed call": 47,
+   "on paper, all paths: paths with a call that is not run": 6,
+   "on paper: paths where the tools close": 0,
+   "longest path": 11,
+   "paths with an exact repeat": 6,
+   "paths with a call that is not run": 6,
+   "calls not run": 6,
+   "kinds": {
+    "same call": 6
+   },
+   "checks on the real server": {
+    "same result": 6
+   },
+   "paths where the tools close": 0,
+   "same last result with the limit": "6/6",
+   "paths longer than an 8-step limit allows": 4
+  }
+ },
+ "scorer": {
+  "correct paths with a useless call": 6,
+  "same official Tool, ArgN and ArgV score without it": 6,
+  "details": [
+   {
+    "domain": "mondial_geo",
+    "uuid": "55b7e50368aa-2cb3eddd2f6f",
+    "calls": 6,
+    "left": 5,
+    "not_run": [
+     "retrieve_data"
+    ],
+    "all calls": true
+   },
+   {
+    "domain": "mondial_geo",
+    "uuid": "55b7e50368aa-2e18f3b15f7a",
+    "calls": 6,
+    "left": 5,
+    "not_run": [
+     "retrieve_data"
+    ],
+    "all calls": true
+   },
+   {
+    "domain": "professional_basketball",
+    "uuid": "d14bbb0be92d-105a4916e551",
+    "calls": 8,
+    "left": 7,
+    "not_run": [
+     "get_homeWons"
+    ],
+    "all calls": true
+   },
+   {
+    "domain": "university",
+    "uuid": "adba6c0ec8a8-0adb086dcc31",
+    "calls": 6,
+    "left": 5,
+    "not_run": [
+     "retrieve_data"
+    ],
+    "all calls": true
+   },
+   {
+    "domain": "university",
+    "uuid": "adba6c0ec8a8-a3cc1aa73c20",
+    "calls": 8,
+    "left": 7,
+    "not_run": [
+     "retrieve_data"
+    ],
+    "all calls": true
+   },
+   {
+    "domain": "university",
+    "uuid": "adba6c0ec8a8-77a54beabca5",
+    "calls": 8,
+    "left": 7,
+    "not_run": [
+     "retrieve_data"
+    ],
+    "all calls": true
+   }
+  ]
+ },
+ "replay": {
+  "total": {
+   "questions": 25,
+   "questions with a call not run": [
+    "computer_student",
+    "airline",
+    "menu",
+    "book_publishing_company",
+    "bike_share_1"
+   ],
+   "tools closed": {
+    "computer_student": "useless calls"
+   },
+   "requests before the first note identical": "25/25",
+   "untouched questions with the same prediction": "20/20",
+   "saved calls whose official replay gives what the agent saw": "82/83",
+   "requests without and with the limit": [
+    95,
+    93
+   ],
+   "scores without and with the limit (fake model)": [
+    {
+     "questions": 25,
+     "Tool": 8,
+     "ArgN": 0,
+     "ArgV": 0,
+     "status": {
+      "success": 25
+     }
+    },
+    {
+     "questions": 25,
+     "Tool": 8,
+     "ArgN": 0,
+     "ArgV": 0,
+     "status": {
+      "success": 25
+     }
+    }
+   ]
+  },
+  "questions": [
+   {
+    "domain": "mondial_geo",
+    "requests": [
+     2,
+     2
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "books",
+    "requests": [
+     5,
+     5
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 4,
+    "official_replay_same": 3,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "computer_student",
+    "requests": [
+     12,
+     10
+    ],
+    "calls_not_run": 3,
+    "first_in_reply": 5,
+    "tools_closed": "useless calls",
+    "same_requests_until_then": true,
+    "same_prediction": false,
+    "saved_calls": 6,
+    "official_replay_same": 6,
+    "notes_in_messages": 3,
+    "with_skipped_calls_saved_different_results": 2
+   },
+   {
+    "domain": "restaurant",
+    "requests": [
+     2,
+     2
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "coinmarketcap",
+    "requests": [
+     3,
+     3
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 2,
+    "official_replay_same": 2,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "european_football_1",
+    "requests": [
+     3,
+     3
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 2,
+    "official_replay_same": 2,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "airline",
+    "requests": [
+     4,
+     4
+    ],
+    "calls_not_run": 3,
+    "first_in_reply": 2,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": false,
+    "saved_calls": 9,
+    "official_replay_same": 9,
+    "notes_in_messages": 3,
+    "with_skipped_calls_saved_different_results": 2
+   },
+   {
+    "domain": "music_tracker",
+    "requests": [
+     2,
+     2
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "menu",
+    "requests": [
+     3,
+     3
+    ],
+    "calls_not_run": 1,
+    "first_in_reply": 2,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": false,
+    "saved_calls": 2,
+    "official_replay_same": 2,
+    "notes_in_messages": 1,
+    "with_skipped_calls_saved_different_results": 0
+   },
+   {
+    "domain": "law_episode",
+    "requests": [
+     2,
+     2
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "address",
+    "requests": [
+     3,
+     3
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 2,
+    "official_replay_same": 2,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "university",
+    "requests": [
+     3,
+     3
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 3,
+    "official_replay_same": 3,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "authors",
+    "requests": [
+     5,
+     5
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 4,
+    "official_replay_same": 4,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "world_development_indicators",
+    "requests": [
+     2,
+     2
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "shakespeare",
+    "requests": [
+     1,
+     1
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true
+   },
+   {
+    "domain": "codebase_comments",
+    "requests": [
+     3,
+     3
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 2,
+    "official_replay_same": 2,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "soccer_2016",
+    "requests": [
+     2,
+     2
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "talkingdata",
+    "requests": [
+     2,
+     2
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "book_publishing_company",
+    "requests": [
+     13,
+     13
+    ],
+    "calls_not_run": 2,
+    "first_in_reply": 1,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": false,
+    "saved_calls": 20,
+    "official_replay_same": 20,
+    "notes_in_messages": 2,
+    "with_skipped_calls_saved_different_results": null
+   },
+   {
+    "domain": "world",
+    "requests": [
+     2,
+     2
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "disney",
+    "requests": [
+     3,
+     3
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 2,
+    "official_replay_same": 2,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "olympics",
+    "requests": [
+     4,
+     4
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 3,
+    "official_replay_same": 3,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "bike_share_1",
+    "requests": [
+     4,
+     4
+    ],
+    "calls_not_run": 1,
+    "first_in_reply": 2,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": false,
+    "saved_calls": 6,
+    "official_replay_same": 6,
+    "notes_in_messages": 1,
+    "with_skipped_calls_saved_different_results": 0
+   },
+   {
+    "domain": "cars",
+    "requests": [
+     7,
+     7
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 6,
+    "official_replay_same": 6,
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "beer_factory",
+    "requests": [
+     3,
+     3
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 2,
+    "official_replay_same": 2,
+    "notes_in_messages": 0
+   }
+  ]
+ },
+ "replay_following": {
+  "total": {
+   "questions": 25,
+   "questions with a call not run": [
+    "computer_student",
+    "airline",
+    "menu",
+    "book_publishing_company",
+    "bike_share_1"
+   ],
+   "tools closed": {
+    "computer_student": "useless calls",
+    "book_publishing_company": "useless calls"
+   },
+   "requests before the first note identical": "25/25",
+   "untouched questions with the same prediction": "20/20",
+   "saved calls whose official replay gives what the agent saw": "63/64",
+   "requests without and with the limit": [
+    95,
+    84
+   ],
+   "scores without and with the limit (fake model)": [
+    {
+     "questions": 25,
+     "Tool": 8,
+     "ArgN": 0,
+     "ArgV": 0,
+     "status": {
+      "success": 25
+     }
+    },
+    {
+     "questions": 25,
+     "Tool": 8,
+     "ArgN": 0,
+     "ArgV": 0,
+     "status": {
+      "success": 25
+     }
+    }
+   ]
+  },
+  "questions": [
+   {
+    "domain": "mondial_geo",
+    "requests": [
+     2,
+     2
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "books",
+    "requests": [
+     5,
+     5
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 4,
+    "official_replay_same": 3,
+    "official_replay_differs": [
+     {
+      "call": {
+       "name": "aggregate_data",
+       "arguments": {
+        "data_label": "filtered_order_2",
+        "key_name": null,
+        "aggregation_operation": "count"
+       }
+      },
+      "agent": "Input validation error: None is not of type 'string'",
+      "evaluator": "{\"error\": \"Invalid key_name ['None']. Valid keys in current universe ('6e317bcd6839-8f174b8bf941'): ['order_id', 'order_date', 'customer_id', 'shippin"
+     }
+    ],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "computer_student",
+    "requests": [
+     12,
+     10
+    ],
+    "calls_not_run": 3,
+    "first_in_reply": 5,
+    "tools_closed": "useless calls",
+    "same_requests_until_then": true,
+    "same_prediction": false,
+    "saved_calls": 6,
+    "official_replay_same": 6,
+    "official_replay_differs": [],
+    "notes_in_messages": 3,
+    "with_skipped_calls_saved_different_results": 2
+   },
+   {
+    "domain": "restaurant",
+    "requests": [
+     2,
+     2
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "coinmarketcap",
+    "requests": [
+     3,
+     3
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 2,
+    "official_replay_same": 2,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "european_football_1",
+    "requests": [
+     3,
+     3
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 2,
+    "official_replay_same": 2,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "airline",
+    "requests": [
+     4,
+     4
+    ],
+    "calls_not_run": 3,
+    "first_in_reply": 2,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": false,
+    "saved_calls": 9,
+    "official_replay_same": 9,
+    "official_replay_differs": [],
+    "notes_in_messages": 3,
+    "with_skipped_calls_saved_different_results": 2
+   },
+   {
+    "domain": "music_tracker",
+    "requests": [
+     2,
+     2
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "menu",
+    "requests": [
+     3,
+     3
+    ],
+    "calls_not_run": 1,
+    "first_in_reply": 2,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": false,
+    "saved_calls": 2,
+    "official_replay_same": 2,
+    "official_replay_differs": [],
+    "notes_in_messages": 1,
+    "with_skipped_calls_saved_different_results": 0
+   },
+   {
+    "domain": "law_episode",
+    "requests": [
+     2,
+     2
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "address",
+    "requests": [
+     3,
+     3
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 2,
+    "official_replay_same": 2,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "university",
+    "requests": [
+     3,
+     3
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 3,
+    "official_replay_same": 3,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "authors",
+    "requests": [
+     5,
+     5
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 4,
+    "official_replay_same": 4,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "world_development_indicators",
+    "requests": [
+     2,
+     2
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "shakespeare",
+    "requests": [
+     1,
+     1
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true
+   },
+   {
+    "domain": "codebase_comments",
+    "requests": [
+     3,
+     3
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 2,
+    "official_replay_same": 2,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "soccer_2016",
+    "requests": [
+     2,
+     2
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "talkingdata",
+    "requests": [
+     2,
+     2
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "book_publishing_company",
+    "requests": [
+     13,
+     4
+    ],
+    "calls_not_run": 5,
+    "first_in_reply": 1,
+    "tools_closed": "useless calls",
+    "same_requests_until_then": true,
+    "same_prediction": false,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "official_replay_differs": [],
+    "notes_in_messages": 5,
+    "with_skipped_calls_saved_different_results": 0
+   },
+   {
+    "domain": "world",
+    "requests": [
+     2,
+     2
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 1,
+    "official_replay_same": 1,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "disney",
+    "requests": [
+     3,
+     3
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 2,
+    "official_replay_same": 2,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "olympics",
+    "requests": [
+     4,
+     4
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 3,
+    "official_replay_same": 3,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "bike_share_1",
+    "requests": [
+     4,
+     4
+    ],
+    "calls_not_run": 1,
+    "first_in_reply": 2,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": false,
+    "saved_calls": 6,
+    "official_replay_same": 6,
+    "official_replay_differs": [],
+    "notes_in_messages": 1,
+    "with_skipped_calls_saved_different_results": 0
+   },
+   {
+    "domain": "cars",
+    "requests": [
+     7,
+     7
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 6,
+    "official_replay_same": 6,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   },
+   {
+    "domain": "beer_factory",
+    "requests": [
+     3,
+     3
+    ],
+    "calls_not_run": 0,
+    "first_in_reply": null,
+    "tools_closed": null,
+    "same_requests_until_then": true,
+    "same_prediction": true,
+    "saved_calls": 2,
+    "official_replay_same": 2,
+    "official_replay_differs": [],
+    "notes_in_messages": 0
+   }
+  ]
+ }
+}

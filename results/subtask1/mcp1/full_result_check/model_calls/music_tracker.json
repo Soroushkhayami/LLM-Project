@@ -1,0 +1,29 @@
+[
+  {
+    "uuid": "afabd538bbfe-b95775431438",
+    "domain": "music_tracker",
+    "status": "success",
+    "error": "",
+    "duration_s": 36.300448886000595,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "Please list the releases that have been downloaded for more than 20000 times.",
+        "answer": "The complete list of releases that have been downloaded for more than 20000 times includes the following groups:\n\n1. 2001\n2. 808s & Heartbreak\n3. Alopecia\n4. Analog Worms Attack\n5. Compton: A Soundtrack by Dr. Dre\n6. Cosmogramma\n7. Deadringer\n8. Demon Days\n9. Enter the Wu-Tang (36 Chambers)\n10. Feed the Animals\n11. Force Back to Sleep\n12. Fortune\n13. Good Kid, M.A.A.D City\n14. Gorillaz\n15. Graduation\n16. Head Rush\n17. Home Brew\n18. Hooray for Boobies\n19. Illmatic\n20. JJ N\u00b0 2\n21. Lemonade\n22. Man on the Moon: The End of Day\n23. Mecca and the Soul Brother\n24. My Beautiful Dark Twisted Fantasy\n25. Operation: Doomsday\n26. Perfect Hair\n27. Plastic Beach\n28. Ready to Die\n29. Recovery\n30. Relapse\n31. Run the Jewels\n32. Sad Clown Bad Summer 9\n33. Since I Left You\n34. Snafu EP\n35. Southernplayalisticadillacmuzik\n36. Take Care\n37. Tetra\n38. Tha Carter III\n39. The 20/20 Experience\n40. The Blueprint 3\n41. The Chronic\n42. The Good Fight\n43. The Heist\n44. The Life of Pablo\n45. The Marshall Mathers LP\n46. The Marshall Mathers LP 2\n47. The Money Store\n48. The Way\n49. The What CD\n50. The What CD Volume 2\n51. Thriller\n52. To Pimp a Butterfly\n53. Watch the Throne\n54. Wolf\n55. Yeezus\n\nThese are the names of the albums or tracks that have been downloaded for more than 20000 times.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_data_1",
+                "key_name": "totalSnatched",
+                "value": 20000,
+                "condition": "greater_than"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

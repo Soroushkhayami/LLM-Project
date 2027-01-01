@@ -1,0 +1,225 @@
+{
+  "groundedness_k": 1,
+  "metrics_version": 2,
+  "capability_name": "capability_bi_apis",
+  "tool_connection": {
+    "backend": "local",
+    "mode": "stdio",
+    "server_url": null
+  },
+  "groundtruth_dir": "<vakra>/data/splits/mcp1_mini_dev/capability_1_bi_apis/output",
+  "prediction_dir": "<repo>/results/subtask1/mcp1/kaggle_session_3/baseline_kaggle/predictions",
+  "domains": {
+    "authors": {
+      "domain": "authors",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "840942187214-2831cfb2d99a",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "authors",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the oldest published book?",
+                "pred_answer": "The minimum year found in the dataset is 0.0, which still doesn't make sense in the context of publishing years. Given that the earliest possible year in the dataset is 1963, it's likely that the year 0.0 is an artifact of the data processing or an error in the original data.\n\nSince the earliest valid year in the dataset is 1963, we can conclude that the oldest published book according to this dataset is from the year 1963.\n\nTherefore, the answer to the question \"What is the oldest published book?\" is:\n\n**1963**.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 5,
+                  "pred_steps": 5,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction \"1963\" does not match the ground truth answer \"predictable network computing\" and does not provide a concise correct summary of it.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['Predictable Network Computing']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    }
+  },
+  "summary": {
+    "n_domains": 1,
+    "n_paired_dialogues": 1,
+    "n_missing_predictions": 0,
+    "n_extra_predictions": 0,
+    "n_samples": 1,
+    "n_correct": 0.0,
+    "mean_dialogue_score": 0.0,
+    "min_dialogue_score": 0.0,
+    "max_dialogue_score": 0.0,
+    "pass_at_k": 0.0,
+    "pass_power_k": 0.0
+  },
+  "evaluation_errors": {
+    "authors": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_greater_than",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "authors",
+        "uuid": "840942187214-2831cfb2d99a",
+        "time": "2026-12-30T09:01:26.831643+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "sort_data_ascending",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "authors",
+        "uuid": "840942187214-2831cfb2d99a",
+        "time": "2026-12-30T09:01:33.914655+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "get_Titles",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 3,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "authors",
+        "uuid": "840942187214-2831cfb2d99a",
+        "time": "2026-12-30T09:01:41.393929+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "truncate",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 4,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: '$SELECT_COL_0$' is not valid under any of the given schemas",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: '$SELECT_COL_0$' is not valid under any of the given schemas"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: '$SELECT_COL_0$' is not valid under any of the given schemas"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: '$SELECT_COL_0$' is not valid under any of the given schemas"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: '$SELECT_COL_0$' is not valid under any of the given schemas"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "authors",
+        "uuid": "840942187214-2831cfb2d99a",
+        "time": "2026-12-30T09:01:48.466375+00:00"
+      }
+    ]
+  },
+  "error_report_file": "<repo>/results/subtask1/mcp1/kaggle_session_3/baseline_kaggle/eval_judge_retry/authors_1/results.errors.json"
+}

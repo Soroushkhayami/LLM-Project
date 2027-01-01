@@ -1,0 +1,4682 @@
+{
+ "tune_first_version (failed attempt, 60 s, other sample size)": {
+  "summary": {
+   "SLOT": {
+    "questions": 16,
+    "all values shown": "12/16",
+    "values shown": "17/22",
+    "values shown, not written exactly in the question": "7/8",
+    "stopped by the time limit": 2,
+    "lookup failed": 2,
+    "median / p90 / longest seconds": [
+     0.8,
+     60.0,
+     158.5
+    ],
+    "calls per question": 21.2,
+    "characters per question": 456,
+    "columns shown per question": 2.8
+   },
+   "SEL": {
+    "questions": 16,
+    "all values shown": "10/16",
+    "values shown": "16/27",
+    "values shown, not written exactly in the question": "4/8",
+    "stopped by the time limit": 4,
+    "lookup failed": 1,
+    "median / p90 / longest seconds": [
+     2.4,
+     60.0,
+     173.0
+    ],
+    "calls per question": 30.9,
+    "characters per question": 383,
+    "columns shown per question": 2.9
+   },
+   "all": {
+    "questions": 32,
+    "all values shown": "22/32",
+    "values shown": "33/49",
+    "values shown, not written exactly in the question": "11/16",
+    "stopped by the time limit": 6,
+    "lookup failed": 3,
+    "median / p90 / longest seconds": [
+     1.1,
+     60.0,
+     173.0
+    ],
+    "calls per question": 26.0,
+    "characters per question": 420,
+    "columns shown per question": 2.8
+   }
+  },
+  "details": [
+   {
+    "domain": "address",
+    "uuid": "d80c9bf910f1-168416010dd6",
+    "style": "SLOT",
+    "rows": 50807,
+    "complete": true,
+    "error": null,
+    "calls": 43,
+    "seconds": 1.7,
+    "characters": 634,
+    "columns_shown": 6,
+    "values": [
+     {
+      "column": "country_county",
+      "value": "WILCOX",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "address",
+    "uuid": "d80c9bf910f1-da86164d1251",
+    "style": "SLOT",
+    "rows": 50807,
+    "complete": true,
+    "error": null,
+    "calls": 48,
+    "seconds": 1.8,
+    "characters": 756,
+    "columns_shown": 6,
+    "values": [
+     {
+      "column": "zip_data_city",
+      "value": "Arecibo",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "beer_factory",
+    "uuid": "a823e527d383-35ef403b9e7e",
+    "style": "SEL",
+    "rows": 713,
+    "complete": true,
+    "error": null,
+    "calls": 118,
+    "seconds": 3.0,
+    "characters": 1547,
+    "columns_shown": 18,
+    "values": [
+     {
+      "column": "customers_First",
+      "value": "Urijah",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "customers_Last",
+      "value": "Faber",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "rootbeerbrand_BrandName",
+      "value": "Frostie",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "beer_factory",
+    "uuid": "a823e527d383-9b45f9065722",
+    "style": "SEL",
+    "rows": 554,
+    "complete": true,
+    "error": null,
+    "calls": 27,
+    "seconds": 0.4,
+    "characters": 407,
+    "columns_shown": 4,
+    "values": [
+     {
+      "column": "State",
+      "value": "CA",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "bike_share_1",
+    "uuid": "10050cfaf017-10c56cc8cac7",
+    "style": "SEL",
+    "rows": 70,
+    "complete": true,
+    "error": null,
+    "calls": 35,
+    "seconds": 0.6,
+    "characters": 463,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "installation_date",
+      "value": "12/31/2013",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "city",
+      "value": "Mountain View",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "bike_share_1",
+    "uuid": "10050cfaf017-6817ccfcb24d",
+    "style": "SEL",
+    "rows": 646689,
+    "complete": false,
+    "error": null,
+    "calls": 13,
+    "seconds": 60.0,
+    "characters": 296,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "trip_subscription_type",
+      "value": "Subscriber",
+      "shown": false,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "station_city",
+      "value": "San Jose",
+      "shown": false,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "books",
+    "uuid": "6e317bcd6839-e9a22c3eb9d0",
+    "style": "SLOT",
+    "rows": 2000,
+    "complete": true,
+    "error": null,
+    "calls": 17,
+    "seconds": 0.3,
+    "characters": 305,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "first_name",
+      "value": "Moss",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "last_name",
+      "value": "Zarb",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "books",
+    "uuid": "6e317bcd6839-fdbf7da2b4d7",
+    "style": "SLOT",
+    "rows": 7550,
+    "complete": true,
+    "error": null,
+    "calls": 17,
+    "seconds": 0.5,
+    "characters": 436,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "book_title",
+      "value": "The Prophet",
+      "shown": false,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "codebase_comments",
+    "uuid": "1960f609e439-ba7717981471",
+    "style": "SEL",
+    "rows": 3493049,
+    "complete": false,
+    "error": null,
+    "calls": 2,
+    "seconds": 60.0,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "Method_Name",
+      "value": "IQ.Data.DbQueryProvider.CanBeEvaluatedLocally",
+      "shown": false,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "codebase_comments",
+    "uuid": "1960f609e439-f0320fdf7d81",
+    "style": "SEL",
+    "rows": 3493049,
+    "complete": false,
+    "error": null,
+    "calls": 2,
+    "seconds": 60.0,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "Method_Name",
+      "value": "SCore.Poisson.ngtIndex",
+      "shown": false,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "coinmarketcap",
+    "uuid": "06e387dae8db-231bf8e976d1",
+    "style": "SLOT",
+    "rows": null,
+    "complete": false,
+    "error": "RuntimeError: Failed to connect to MCP server via stdio: unhandled errors in a TaskGroup (1 sub-exception)",
+    "calls": null,
+    "seconds": 158.5,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "coins_name",
+      "value": "Argentum",
+      "shown": false,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "historical_date",
+      "value": "2016-10-11",
+      "shown": false,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "coinmarketcap",
+    "uuid": "06e387dae8db-548d719d929d",
+    "style": "SLOT",
+    "rows": null,
+    "complete": false,
+    "error": "RuntimeError: Failed to connect to MCP server via stdio: unhandled errors in a TaskGroup (1 sub-exception)",
+    "calls": null,
+    "seconds": 47.7,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "coins_name",
+      "value": "DigixDAO",
+      "shown": false,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "college_completion",
+    "uuid": "2b28654158b1-016a7adb2965",
+    "style": "SEL",
+    "rows": 509652,
+    "complete": false,
+    "error": null,
+    "calls": 12,
+    "seconds": 60.0,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "state_sector_grads_level",
+      "value": "2-year",
+      "shown": false,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "state_sector_grads_control",
+      "value": "Public",
+      "shown": false,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "state_sector_grads_gender",
+      "value": "B",
+      "shown": false,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "state_sector_grads_race",
+      "value": "A",
+      "shown": false,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "state_sector_grads_cohort",
+      "value": "2y all",
+      "shown": false,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "college_completion",
+    "uuid": "2b28654158b1-807e167f4426",
+    "style": "SEL",
+    "rows": null,
+    "complete": false,
+    "error": "RuntimeError: Failed to connect to MCP server via stdio: unhandled errors in a TaskGroup (1 sub-exception)",
+    "calls": null,
+    "seconds": 173.0,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "institution_details_state",
+      "value": "Alabama",
+      "shown": false,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "disney",
+    "uuid": "34a533dfd727-7ab1eb405866",
+    "style": "SEL",
+    "rows": 55,
+    "complete": true,
+    "error": null,
+    "calls": 22,
+    "seconds": 0.2,
+    "characters": 291,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "director_director",
+      "value": "Wolfgang Reitherman",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "disney",
+    "uuid": "34a533dfd727-af5556147a53",
+    "style": "SEL",
+    "rows": 49,
+    "complete": true,
+    "error": null,
+    "calls": 46,
+    "seconds": 0.5,
+    "characters": 443,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "director_director",
+      "value": "Ron Clements",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "movies_total_gross_MPAA_rating",
+      "value": "PG",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "movies_total_gross_genre",
+      "value": "Adventure",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "food_inspection",
+    "uuid": "3683085b75b9-9a9cd487117d",
+    "style": "SEL",
+    "rows": 23764,
+    "complete": true,
+    "error": null,
+    "calls": 70,
+    "seconds": 6.0,
+    "characters": 743,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "businesses_name",
+      "value": "Tiramisu Kitchen",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "inspections_type",
+      "value": "Routine - Unscheduled",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "food_inspection",
+    "uuid": "3683085b75b9-f56a83df61d5",
+    "style": "SEL",
+    "rows": 6358,
+    "complete": true,
+    "error": null,
+    "calls": 33,
+    "seconds": 0.7,
+    "characters": 360,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "city",
+      "value": "HAYWARD",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "genes",
+    "uuid": "912d5f84749d-012dca6e2ef4",
+    "style": "SLOT",
+    "rows": 5335,
+    "complete": true,
+    "error": null,
+    "calls": 28,
+    "seconds": 0.4,
+    "characters": 448,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "Genes_Class",
+      "value": "Motorproteins",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "genes",
+    "uuid": "912d5f84749d-71ab404b0168",
+    "style": "SLOT",
+    "rows": 5335,
+    "complete": true,
+    "error": null,
+    "calls": 30,
+    "seconds": 0.6,
+    "characters": 451,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "Genes_Localization",
+      "value": "cytoplasm",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "law_episode",
+    "uuid": "e71440999ce8-39fda688c2f6",
+    "style": "SLOT",
+    "rows": 33,
+    "complete": true,
+    "error": null,
+    "calls": 18,
+    "seconds": 0.2,
+    "characters": 1308,
+    "columns_shown": 8,
+    "values": [
+     {
+      "column": "Keyword_keyword",
+      "value": "laundering money",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "law_episode",
+    "uuid": "e71440999ce8-4a1936d45835",
+    "style": "SLOT",
+    "rows": 22,
+    "complete": true,
+    "error": null,
+    "calls": 37,
+    "seconds": 0.8,
+    "characters": 715,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "result",
+      "value": "Winner",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "award",
+      "value": "Television",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "organization",
+      "value": "American Bar Association Silver Gavel Awards for Media and the Arts",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "menu",
+    "uuid": "398991009da1-220e96d8f907",
+    "style": "SLOT",
+    "rows": 1328130,
+    "complete": false,
+    "error": null,
+    "calls": 5,
+    "seconds": 60.0,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "Menu_sponsor",
+      "value": "CHAS.BRADLEY'S OYSTER & DINING ROOM",
+      "shown": false,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "menu",
+    "uuid": "398991009da1-6cb7f45c3021",
+    "style": "SLOT",
+    "rows": 1334134,
+    "complete": false,
+    "error": null,
+    "calls": 14,
+    "seconds": 60.0,
+    "characters": 394,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "Dish_name",
+      "value": "Clear green turtle",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "restaurant",
+    "uuid": "ee275d64dafc-a260af925abb",
+    "style": "SLOT",
+    "rows": 9539,
+    "complete": true,
+    "error": null,
+    "calls": 10,
+    "seconds": 0.1,
+    "characters": 354,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "street_name",
+      "value": "irving",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "restaurant",
+    "uuid": "ee275d64dafc-a8fbd2a2d4a0",
+    "style": "SLOT",
+    "rows": 9539,
+    "complete": true,
+    "error": null,
+    "calls": 43,
+    "seconds": 0.8,
+    "characters": 673,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "generalinfo_city",
+      "value": "livermore",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "generalinfo_food_type",
+      "value": "chinese",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "location_street_name",
+      "value": "1st st",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "talkingdata",
+    "uuid": "35a1befb81d1-6d6fa4dd9ff9",
+    "style": "SEL",
+    "rows": 89200,
+    "complete": true,
+    "error": null,
+    "calls": 10,
+    "seconds": 0.7,
+    "characters": 269,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "phone_brand",
+      "value": "HTC",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "talkingdata",
+    "uuid": "35a1befb81d1-ad54832d612a",
+    "style": "SEL",
+    "rows": 89181,
+    "complete": true,
+    "error": null,
+    "calls": 17,
+    "seconds": 2.4,
+    "characters": 351,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "phone_brand_device_model2_device_model",
+      "value": "Galaxy Note 2",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "university",
+    "uuid": "adba6c0ec8a8-69df707e98ae",
+    "style": "SLOT",
+    "rows": 3,
+    "complete": true,
+    "error": null,
+    "calls": 7,
+    "seconds": 0.1,
+    "characters": 372,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "system_name",
+      "value": "Center for World University Rankings",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "university",
+    "uuid": "adba6c0ec8a8-89523b928eae",
+    "style": "SLOT",
+    "rows": 29612,
+    "complete": true,
+    "error": null,
+    "calls": 22,
+    "seconds": 0.4,
+    "characters": 456,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "ranking_criteria_criteria_name",
+      "value": "Publications Rank",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "world",
+    "uuid": "486ea46224d1-2eab48cf8278",
+    "style": "SEL",
+    "rows": 4079,
+    "complete": true,
+    "error": null,
+    "calls": 45,
+    "seconds": 1.1,
+    "characters": 474,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "City_Name",
+      "value": "Manila",
+      "shown": true,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "world",
+    "uuid": "486ea46224d1-2f4978e61f73",
+    "style": "SEL",
+    "rows": 4079,
+    "complete": true,
+    "error": null,
+    "calls": 42,
+    "seconds": 1.1,
+    "characters": 479,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "Country_Name",
+      "value": "Russian Federation",
+      "shown": false,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   }
+  ],
+  "code_sha256": "3f594b28c88670040065b84693ff79dfc385ba2485fe016e76c80a112af0ba78"
+ },
+ "special": {
+  "SLOT: values with special characters found": {
+   "passed": true,
+   "found": "12/12",
+   "lost": []
+  },
+  "SEL: values with special characters found": {
+   "passed": true,
+   "found": "12/12",
+   "lost": []
+  },
+  "random tables": {
+   "passed": true,
+   "tables": 1000,
+   "problems": {
+    "a value that is not in the column": 0,
+    "more than 5 values": 0,
+    "marked as all values, but some are missing": 0,
+    "text too long": 0,
+    "calls counted wrong": 0,
+    "column failed": 0
+   }
+  },
+  "60 matching columns: the text stays short": {
+   "passed": true,
+   "characters": 2982
+  },
+  "time limit of 2 s": {
+   "passed": true,
+   "seconds": 2.0,
+   "columns kept": 4
+  },
+  "one column gives an error": {
+   "passed": true
+  },
+  "server lost": {
+   "passed": true,
+   "calls counted": 2
+  },
+  "message and time limit": {
+   "passed": true,
+   "meaning": "values are added at the end; without values the message is unchanged; the lookup time is taken off the limit"
+  }
+ },
+ "tune": {
+  "summary": {
+   "SLOT": {
+    "questions": 32,
+    "all values shown": "25/32",
+    "values shown": "39/48",
+    "values shown, not written exactly in the question": "12/18",
+    "stopped by the time limit": 0,
+    "lookup failed": 4,
+    "median / p90 / longest seconds": [
+     0.4,
+     52.4,
+     824.1
+    ],
+    "values shown with a limit of n seconds": {
+     "15": 37,
+     "30": 37,
+     "60": 39,
+     "90": 39,
+     "120": 39
+    },
+    "questions longer than n seconds": {
+     "15": 7,
+     "30": 6,
+     "60": 3,
+     "90": 2,
+     "120": 1
+    },
+    "seconds to start the session and load the table (median, longest)": [
+     7.4,
+     57.7
+    ],
+    "calls per question": 21.4,
+    "characters per question": 562,
+    "columns shown per question": 3.8
+   },
+   "SEL": {
+    "questions": 32,
+    "all values shown": "26/32",
+    "values shown": "38/50",
+    "values shown, not written exactly in the question": "12/19",
+    "stopped by the time limit": 6,
+    "lookup failed": 2,
+    "median / p90 / longest seconds": [
+     1.5,
+     120.0,
+     120.0
+    ],
+    "values shown with a limit of n seconds": {
+     "15": 34,
+     "30": 35,
+     "60": 36,
+     "90": 38,
+     "120": 38
+    },
+    "questions longer than n seconds": {
+     "15": 10,
+     "30": 9,
+     "60": 8,
+     "90": 8,
+     "120": 0
+    },
+    "seconds to start the session and load the table (median, longest)": [
+     7.9,
+     827.9
+    ],
+    "calls per question": 30.0,
+    "characters per question": 523,
+    "columns shown per question": 3.6
+   },
+   "all": {
+    "questions": 64,
+    "all values shown": "51/64",
+    "values shown": "77/98",
+    "values shown, not written exactly in the question": "24/37",
+    "stopped by the time limit": 6,
+    "lookup failed": 6,
+    "median / p90 / longest seconds": [
+     0.6,
+     120.0,
+     824.1
+    ],
+    "values shown with a limit of n seconds": {
+     "15": 71,
+     "30": 72,
+     "60": 75,
+     "90": 77,
+     "120": 77
+    },
+    "questions longer than n seconds": {
+     "15": 17,
+     "30": 15,
+     "60": 11,
+     "90": 10,
+     "120": 1
+    },
+    "seconds to start the session and load the table (median, longest)": [
+     7.6,
+     827.9
+    ],
+    "calls per question": 25.7,
+    "characters per question": 542,
+    "columns shown per question": 3.7
+   }
+  },
+  "details": [
+   {
+    "domain": "address",
+    "uuid": "d80c9bf910f1-168416010dd6",
+    "style": "SLOT",
+    "rows": 50807,
+    "complete": true,
+    "error": null,
+    "calls": 25,
+    "seconds": 1.2,
+    "seconds_with_start": 11.1,
+    "characters": 648,
+    "columns_shown": 6,
+    "values": [
+     {
+      "column": "country_county",
+      "value": "WILCOX",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "address",
+    "uuid": "d80c9bf910f1-abf3b26abb92",
+    "style": "SLOT",
+    "rows": 45231,
+    "complete": true,
+    "error": null,
+    "calls": 33,
+    "seconds": 1.5,
+    "seconds_with_start": 11.5,
+    "characters": 694,
+    "columns_shown": 8,
+    "values": [
+     {
+      "column": "congress_first_name",
+      "value": "Pierluisi",
+      "shown": true,
+      "at": 1.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "congress_last_name",
+      "value": "Pedro",
+      "shown": true,
+      "at": 1.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "address",
+    "uuid": "d80c9bf910f1-da86164d1251",
+    "style": "SLOT",
+    "rows": 50807,
+    "complete": true,
+    "error": null,
+    "calls": 39,
+    "seconds": 1.6,
+    "seconds_with_start": 11.0,
+    "characters": 756,
+    "columns_shown": 6,
+    "values": [
+     {
+      "column": "zip_data_city",
+      "value": "Arecibo",
+      "shown": true,
+      "at": 0.7,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "address",
+    "uuid": "d80c9bf910f1-f74a1854135f",
+    "style": "SLOT",
+    "rows": 50621,
+    "complete": true,
+    "error": null,
+    "calls": 14,
+    "seconds": 0.2,
+    "seconds_with_start": 8.4,
+    "characters": 377,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "country_county",
+      "value": "NEW CASTLE",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "state_name",
+      "value": "Delaware",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "beer_factory",
+    "uuid": "a823e527d383-186bcf280c7b",
+    "style": "SEL",
+    "rows": 554,
+    "complete": true,
+    "error": null,
+    "calls": 24,
+    "seconds": 0.2,
+    "seconds_with_start": 5.4,
+    "characters": 463,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "Gender",
+      "value": "M",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "City",
+      "value": "Fair Oaks",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "SubscribedToEmailList",
+      "value": "TRUE",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "beer_factory",
+    "uuid": "a823e527d383-35ef403b9e7e",
+    "style": "SEL",
+    "rows": 713,
+    "complete": true,
+    "error": null,
+    "calls": 79,
+    "seconds": 0.8,
+    "seconds_with_start": 7.5,
+    "characters": 1667,
+    "columns_shown": 20,
+    "values": [
+     {
+      "column": "customers_First",
+      "value": "Urijah",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "customers_Last",
+      "value": "Faber",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "rootbeerbrand_BrandName",
+      "value": "Frostie",
+      "shown": true,
+      "at": 0.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "beer_factory",
+    "uuid": "a823e527d383-9b45f9065722",
+    "style": "SEL",
+    "rows": 554,
+    "complete": true,
+    "error": null,
+    "calls": 22,
+    "seconds": 0.2,
+    "seconds_with_start": 5.8,
+    "characters": 407,
+    "columns_shown": 4,
+    "values": [
+     {
+      "column": "State",
+      "value": "CA",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "beer_factory",
+    "uuid": "a823e527d383-beb93533ed9c",
+    "style": "SEL",
+    "rows": 713,
+    "complete": true,
+    "error": null,
+    "calls": 32,
+    "seconds": 0.4,
+    "seconds_with_start": 5.9,
+    "characters": 619,
+    "columns_shown": 7,
+    "values": [
+     {
+      "column": "customers_First",
+      "value": "James",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "customers_Last",
+      "value": "House",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "bike_share_1",
+    "uuid": "10050cfaf017-10c56cc8cac7",
+    "style": "SEL",
+    "rows": 70,
+    "complete": true,
+    "error": null,
+    "calls": 15,
+    "seconds": 0.2,
+    "seconds_with_start": 19.6,
+    "characters": 463,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "installation_date",
+      "value": "12/31/2013",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "city",
+      "value": "Mountain View",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "bike_share_1",
+    "uuid": "10050cfaf017-2528b5f00efe",
+    "style": "SEL",
+    "rows": 658901,
+    "complete": false,
+    "error": null,
+    "calls": 42,
+    "seconds": 120.0,
+    "seconds_with_start": 148.4,
+    "characters": 968,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "trip_subscription_type",
+      "value": "Subscriber",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "bike_share_1",
+    "uuid": "10050cfaf017-6817ccfcb24d",
+    "style": "SEL",
+    "rows": 646689,
+    "complete": true,
+    "error": null,
+    "calls": 44,
+    "seconds": 42.9,
+    "seconds_with_start": 71.1,
+    "characters": 582,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "trip_subscription_type",
+      "value": "Subscriber",
+      "shown": true,
+      "at": 25.7,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "station_city",
+      "value": "San Jose",
+      "shown": true,
+      "at": 42.6,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "bike_share_1",
+    "uuid": "10050cfaf017-72593e270fb3",
+    "style": "SEL",
+    "rows": 658901,
+    "complete": true,
+    "error": null,
+    "calls": 28,
+    "seconds": 27.0,
+    "seconds_with_start": 58.6,
+    "characters": 407,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "start_station_name",
+      "value": "2nd at South Park",
+      "shown": true,
+      "at": 12.7,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "books",
+    "uuid": "6e317bcd6839-36c942b74df4",
+    "style": "SLOT",
+    "rows": 7550,
+    "complete": true,
+    "error": null,
+    "calls": 12,
+    "seconds": 0.1,
+    "seconds_with_start": 5.8,
+    "characters": 360,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "book_title",
+      "value": "Fantasmas",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "books",
+    "uuid": "6e317bcd6839-e8a59493845c",
+    "style": "SLOT",
+    "rows": 7550,
+    "complete": true,
+    "error": null,
+    "calls": 8,
+    "seconds": 0.1,
+    "seconds_with_start": 7.5,
+    "characters": 434,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "customer_first_name",
+      "value": "Kandy",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "customer_last_name",
+      "value": "Adamec",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "books",
+    "uuid": "6e317bcd6839-e9a22c3eb9d0",
+    "style": "SLOT",
+    "rows": 2000,
+    "complete": true,
+    "error": null,
+    "calls": 7,
+    "seconds": 0.1,
+    "seconds_with_start": 6.4,
+    "characters": 315,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "first_name",
+      "value": "Moss",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "last_name",
+      "value": "Zarb",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "books",
+    "uuid": "6e317bcd6839-fdbf7da2b4d7",
+    "style": "SLOT",
+    "rows": 7550,
+    "complete": true,
+    "error": null,
+    "calls": 13,
+    "seconds": 0.2,
+    "seconds_with_start": 6.7,
+    "characters": 380,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "book_title",
+      "value": "The Prophet",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "codebase_comments",
+    "uuid": "1960f609e439-2bd9b1187540",
+    "style": "SEL",
+    "rows": 338087,
+    "complete": true,
+    "error": null,
+    "calls": 15,
+    "seconds": 5.4,
+    "seconds_with_start": 15.3,
+    "characters": 566,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "Repo_Url",
+      "value": "https://github.com/ecoffey/Bebop.git",
+      "shown": true,
+      "at": 2.4,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "codebase_comments",
+    "uuid": "1960f609e439-8816bd995ad2",
+    "style": "SEL",
+    "rows": 3493049,
+    "complete": false,
+    "error": null,
+    "calls": 20,
+    "seconds": 120.0,
+    "seconds_with_start": 947.9,
+    "characters": 571,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "Method_FullComment",
+      "value": "Feeds data into the parser",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "codebase_comments",
+    "uuid": "1960f609e439-ba7717981471",
+    "style": "SEL",
+    "rows": 3493049,
+    "complete": false,
+    "error": null,
+    "calls": 25,
+    "seconds": 120.0,
+    "seconds_with_start": 176.6,
+    "characters": 599,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "Method_Name",
+      "value": "IQ.Data.DbQueryProvider.CanBeEvaluatedLocally",
+      "shown": true,
+      "at": 81.6,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "codebase_comments",
+    "uuid": "1960f609e439-f0320fdf7d81",
+    "style": "SEL",
+    "rows": 3493049,
+    "complete": false,
+    "error": null,
+    "calls": 25,
+    "seconds": 120.0,
+    "seconds_with_start": 174.4,
+    "characters": 561,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "Method_Name",
+      "value": "SCore.Poisson.ngtIndex",
+      "shown": true,
+      "at": 80.5,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "coinmarketcap",
+    "uuid": "06e387dae8db-16bd371c3656",
+    "style": "SLOT",
+    "rows": null,
+    "complete": false,
+    "error": "RuntimeError: Failed to connect to MCP server via stdio: unhandled errors in a TaskGroup (1 sub-exception)",
+    "calls": null,
+    "seconds": 106.7,
+    "seconds_with_start": 106.7,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "historical_date",
+      "value": "2013-05-03",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "coinmarketcap",
+    "uuid": "06e387dae8db-231bf8e976d1",
+    "style": "SLOT",
+    "rows": null,
+    "complete": false,
+    "error": "RuntimeError: Failed to connect to MCP server via stdio: unhandled errors in a TaskGroup (1 sub-exception)",
+    "calls": null,
+    "seconds": 51.8,
+    "seconds_with_start": 51.8,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "coins_name",
+      "value": "Argentum",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "historical_date",
+      "value": "2016-10-11",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "coinmarketcap",
+    "uuid": "06e387dae8db-548d719d929d",
+    "style": "SLOT",
+    "rows": null,
+    "complete": false,
+    "error": "RuntimeError: Failed to connect to MCP server via stdio: unhandled errors in a TaskGroup (1 sub-exception)",
+    "calls": null,
+    "seconds": 824.1,
+    "seconds_with_start": 824.1,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "coins_name",
+      "value": "DigixDAO",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "coinmarketcap",
+    "uuid": "06e387dae8db-e762d8fe7a1e",
+    "style": "SLOT",
+    "rows": null,
+    "complete": false,
+    "error": "RuntimeError: Failed to connect to MCP server via stdio: unhandled errors in a TaskGroup (1 sub-exception)",
+    "calls": null,
+    "seconds": 52.4,
+    "seconds_with_start": 52.4,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "historical_date",
+      "value": "2013-04-28",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     },
+     {
+      "column": "coins_name",
+      "value": "Bitcoin",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "college_completion",
+    "uuid": "2b28654158b1-016a7adb2965",
+    "style": "SEL",
+    "rows": 509652,
+    "complete": false,
+    "error": null,
+    "calls": 34,
+    "seconds": 120.0,
+    "seconds_with_start": 141.8,
+    "characters": 481,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "state_sector_grads_level",
+      "value": "2-year",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "state_sector_grads_control",
+      "value": "Public",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "state_sector_grads_gender",
+      "value": "B",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "state_sector_grads_race",
+      "value": "A",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "state_sector_grads_cohort",
+      "value": "2y all",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "college_completion",
+    "uuid": "2b28654158b1-807e167f4426",
+    "style": "SEL",
+    "rows": null,
+    "complete": false,
+    "error": "RuntimeError: Failed to connect to MCP server via stdio: unhandled errors in a TaskGroup (1 sub-exception)",
+    "calls": null,
+    "seconds": 104.7,
+    "seconds_with_start": 104.7,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "institution_details_state",
+      "value": "Alabama",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "college_completion",
+    "uuid": "2b28654158b1-9f3dc35c56a3",
+    "style": "SEL",
+    "rows": 1259496,
+    "complete": false,
+    "error": null,
+    "calls": 16,
+    "seconds": 120.0,
+    "seconds_with_start": 233.6,
+    "characters": 508,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "institution_grads_race",
+      "value": "W",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "institution_grads_cohort",
+      "value": "2y all",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "college_completion",
+    "uuid": "2b28654158b1-fb9b6425d7d8",
+    "style": "SEL",
+    "rows": null,
+    "complete": false,
+    "error": "RuntimeError: Failed to connect to MCP server via stdio: unhandled errors in a TaskGroup (1 sub-exception)",
+    "calls": null,
+    "seconds": 117.4,
+    "seconds_with_start": 117.4,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "institution_grads_gender",
+      "value": "F",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "institution_grads_cohort",
+      "value": "4y other",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "disney",
+    "uuid": "34a533dfd727-51ddf26f6a96",
+    "style": "SEL",
+    "rows": 55,
+    "complete": true,
+    "error": null,
+    "calls": 17,
+    "seconds": 0.2,
+    "seconds_with_start": 6.5,
+    "characters": 381,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "director_director",
+      "value": "Ben Sharpsteen",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "disney",
+    "uuid": "34a533dfd727-7ab1eb405866",
+    "style": "SEL",
+    "rows": 55,
+    "complete": true,
+    "error": null,
+    "calls": 17,
+    "seconds": 0.4,
+    "seconds_with_start": 17.8,
+    "characters": 291,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "director_director",
+      "value": "Wolfgang Reitherman",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "disney",
+    "uuid": "34a533dfd727-af5556147a53",
+    "style": "SEL",
+    "rows": 49,
+    "complete": true,
+    "error": null,
+    "calls": 25,
+    "seconds": 0.3,
+    "seconds_with_start": 8.1,
+    "characters": 608,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "director_director",
+      "value": "Ron Clements",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "movies_total_gross_MPAA_rating",
+      "value": "PG",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "movies_total_gross_genre",
+      "value": "Adventure",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "disney",
+    "uuid": "34a533dfd727-bdca886a5f4f",
+    "style": "SEL",
+    "rows": 49,
+    "complete": true,
+    "error": null,
+    "calls": 23,
+    "seconds": 0.3,
+    "seconds_with_start": 6.9,
+    "characters": 450,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "movies_total_gross_MPAA_rating",
+      "value": "G",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "director_director",
+      "value": "Wolfgang Reitherman",
+      "shown": true,
+      "at": 0.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "food_inspection",
+    "uuid": "3683085b75b9-9a9cd487117d",
+    "style": "SEL",
+    "rows": 23764,
+    "complete": true,
+    "error": null,
+    "calls": 83,
+    "seconds": 6.0,
+    "seconds_with_start": 17.4,
+    "characters": 852,
+    "columns_shown": 6,
+    "values": [
+     {
+      "column": "businesses_name",
+      "value": "Tiramisu Kitchen",
+      "shown": true,
+      "at": 1.9,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "inspections_type",
+      "value": "Routine - Unscheduled",
+      "shown": true,
+      "at": 1.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "food_inspection",
+    "uuid": "3683085b75b9-c761baf01a5d",
+    "style": "SEL",
+    "rows": 23764,
+    "complete": true,
+    "error": null,
+    "calls": 50,
+    "seconds": 4.1,
+    "seconds_with_start": 11.6,
+    "characters": 606,
+    "columns_shown": 4,
+    "values": [
+     {
+      "column": "businesses_name",
+      "value": "Tiramisu Kitchen",
+      "shown": true,
+      "at": 0.9,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "food_inspection",
+    "uuid": "3683085b75b9-e502b20a6dcd",
+    "style": "SEL",
+    "rows": 36050,
+    "complete": true,
+    "error": null,
+    "calls": 97,
+    "seconds": 10.0,
+    "seconds_with_start": 17.9,
+    "characters": 945,
+    "columns_shown": 7,
+    "values": [
+     {
+      "column": "violations_description",
+      "value": "Contaminated or adulterated food",
+      "shown": true,
+      "at": 3.6,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "food_inspection",
+    "uuid": "3683085b75b9-f56a83df61d5",
+    "style": "SEL",
+    "rows": 6358,
+    "complete": true,
+    "error": null,
+    "calls": 25,
+    "seconds": 0.9,
+    "seconds_with_start": 7.5,
+    "characters": 360,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "city",
+      "value": "HAYWARD",
+      "shown": true,
+      "at": 0.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "genes",
+    "uuid": "912d5f84749d-012dca6e2ef4",
+    "style": "SLOT",
+    "rows": 5335,
+    "complete": true,
+    "error": null,
+    "calls": 22,
+    "seconds": 0.3,
+    "seconds_with_start": 10.3,
+    "characters": 448,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "Genes_Class",
+      "value": "Motorproteins",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "genes",
+    "uuid": "912d5f84749d-1850a2b13bd5",
+    "style": "SLOT",
+    "rows": 4346,
+    "complete": true,
+    "error": null,
+    "calls": 17,
+    "seconds": 0.5,
+    "seconds_with_start": 10.2,
+    "characters": 529,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "Localization",
+      "value": "cytoplasm",
+      "shown": true,
+      "at": 0.5,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "Function",
+      "value": "METABOLISM",
+      "shown": true,
+      "at": 0.4,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "genes",
+    "uuid": "912d5f84749d-71ab404b0168",
+    "style": "SLOT",
+    "rows": 5335,
+    "complete": true,
+    "error": null,
+    "calls": 22,
+    "seconds": 0.4,
+    "seconds_with_start": 7.8,
+    "characters": 451,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "Genes_Localization",
+      "value": "cytoplasm",
+      "shown": true,
+      "at": 0.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "genes",
+    "uuid": "912d5f84749d-c59a6f6623dc",
+    "style": "SLOT",
+    "rows": 5335,
+    "complete": true,
+    "error": null,
+    "calls": 23,
+    "seconds": 0.3,
+    "seconds_with_start": 9.3,
+    "characters": 608,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "Genes_Function",
+      "value": "TRANSCRIPTION",
+      "shown": false,
+      "at": 0.2,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     },
+     {
+      "column": "Genes_Essential",
+      "value": "Non-Essential",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "law_episode",
+    "uuid": "e71440999ce8-39fda688c2f6",
+    "style": "SLOT",
+    "rows": 33,
+    "complete": true,
+    "error": null,
+    "calls": 10,
+    "seconds": 0.1,
+    "seconds_with_start": 6.4,
+    "characters": 1308,
+    "columns_shown": 8,
+    "values": [
+     {
+      "column": "Keyword_keyword",
+      "value": "laundering money",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "law_episode",
+    "uuid": "e71440999ce8-4a1936d45835",
+    "style": "SLOT",
+    "rows": 22,
+    "complete": true,
+    "error": null,
+    "calls": 15,
+    "seconds": 0.3,
+    "seconds_with_start": 8.6,
+    "characters": 715,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "result",
+      "value": "Winner",
+      "shown": true,
+      "at": 0.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "award",
+      "value": "Television",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "organization",
+      "value": "American Bar Association Silver Gavel Awards for Media and the Arts",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "law_episode",
+    "uuid": "e71440999ce8-5ed991bd93d3",
+    "style": "SLOT",
+    "rows": 2231,
+    "complete": true,
+    "error": null,
+    "calls": 27,
+    "seconds": 0.5,
+    "seconds_with_start": 6.5,
+    "characters": 452,
+    "columns_shown": 4,
+    "values": [
+     {
+      "column": "Credit_episode_id",
+      "value": "tt0629204",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "Credit_role",
+      "value": "script supervisor",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "law_episode",
+    "uuid": "e71440999ce8-e9bff9d5e7a5",
+    "style": "SLOT",
+    "rows": 21,
+    "complete": true,
+    "error": null,
+    "calls": 30,
+    "seconds": 0.6,
+    "seconds_with_start": 8.6,
+    "characters": 1166,
+    "columns_shown": 11,
+    "values": [
+     {
+      "column": "Award_Result",
+      "value": "Nominee",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     },
+     {
+      "column": "Person_name",
+      "value": "Julia Roberts",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "menu",
+    "uuid": "398991009da1-220e96d8f907",
+    "style": "SLOT",
+    "rows": 1328130,
+    "complete": true,
+    "error": null,
+    "calls": 95,
+    "seconds": 62.9,
+    "seconds_with_start": 120.6,
+    "characters": 1484,
+    "columns_shown": 10,
+    "values": [
+     {
+      "column": "Menu_sponsor",
+      "value": "CHAS.BRADLEY'S OYSTER & DINING ROOM",
+      "shown": true,
+      "at": 31.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "menu",
+    "uuid": "398991009da1-66547e52095b",
+    "style": "SLOT",
+    "rows": 1328130,
+    "complete": true,
+    "error": null,
+    "calls": 86,
+    "seconds": 50.3,
+    "seconds_with_start": 103.3,
+    "characters": 1790,
+    "columns_shown": 10,
+    "values": [
+     {
+      "column": "Dish_name",
+      "value": "Fresh lobsters in every style",
+      "shown": true,
+      "at": 48.7,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "menu",
+    "uuid": "398991009da1-6724e3910981",
+    "style": "SLOT",
+    "rows": 17527,
+    "complete": true,
+    "error": null,
+    "calls": 74,
+    "seconds": 1.8,
+    "seconds_with_start": 8.2,
+    "characters": 1123,
+    "columns_shown": 8,
+    "values": [
+     {
+      "column": "name",
+      "value": "Waldorf Astoria",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "menu",
+    "uuid": "398991009da1-6cb7f45c3021",
+    "style": "SLOT",
+    "rows": 1334134,
+    "complete": true,
+    "error": null,
+    "calls": 14,
+    "seconds": 23.4,
+    "seconds_with_start": 57.7,
+    "characters": 394,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "Dish_name",
+      "value": "Clear green turtle",
+      "shown": true,
+      "at": 4.8,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "restaurant",
+    "uuid": "ee275d64dafc-1cbecae425f4",
+    "style": "SLOT",
+    "rows": 9590,
+    "complete": true,
+    "error": null,
+    "calls": 13,
+    "seconds": 0.1,
+    "seconds_with_start": 5.8,
+    "characters": 414,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "food_type",
+      "value": "european",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "restaurant",
+    "uuid": "ee275d64dafc-9aca527cde77",
+    "style": "SLOT",
+    "rows": 9539,
+    "complete": true,
+    "error": null,
+    "calls": 22,
+    "seconds": 0.5,
+    "seconds_with_start": 6.4,
+    "characters": 599,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "generalinfo_food_type",
+      "value": "bakery",
+      "shown": true,
+      "at": 0.5,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "generalinfo_city",
+      "value": "palo alto",
+      "shown": true,
+      "at": 0.5,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "location_street_name",
+      "value": "university ave.",
+      "shown": false,
+      "at": 0.2,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "restaurant",
+    "uuid": "ee275d64dafc-a260af925abb",
+    "style": "SLOT",
+    "rows": 9539,
+    "complete": true,
+    "error": null,
+    "calls": 6,
+    "seconds": 0.1,
+    "seconds_with_start": 8.7,
+    "characters": 354,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "street_name",
+      "value": "irving",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "restaurant",
+    "uuid": "ee275d64dafc-a8fbd2a2d4a0",
+    "style": "SLOT",
+    "rows": 9539,
+    "complete": true,
+    "error": null,
+    "calls": 29,
+    "seconds": 0.3,
+    "seconds_with_start": 5.4,
+    "characters": 674,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "generalinfo_city",
+      "value": "livermore",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "generalinfo_food_type",
+      "value": "chinese",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "location_street_name",
+      "value": "1st st",
+      "shown": true,
+      "at": 0.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "talkingdata",
+    "uuid": "35a1befb81d1-45fe99f4c2f5",
+    "style": "SEL",
+    "rows": 89181,
+    "complete": true,
+    "error": null,
+    "calls": 12,
+    "seconds": 1.0,
+    "seconds_with_start": 9.1,
+    "characters": 340,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "gender_age_gender",
+      "value": "M",
+      "shown": true,
+      "at": 0.4,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "phone_brand_device_model2_phone_brand",
+      "value": "HTC",
+      "shown": true,
+      "at": 0.8,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "talkingdata",
+    "uuid": "35a1befb81d1-6d6fa4dd9ff9",
+    "style": "SEL",
+    "rows": 89200,
+    "complete": true,
+    "error": null,
+    "calls": 7,
+    "seconds": 0.5,
+    "seconds_with_start": 9.3,
+    "characters": 269,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "phone_brand",
+      "value": "HTC",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "talkingdata",
+    "uuid": "35a1befb81d1-99995c63735c",
+    "style": "SEL",
+    "rows": 186697,
+    "complete": true,
+    "error": null,
+    "calls": 6,
+    "seconds": 0.6,
+    "seconds_with_start": 8.2,
+    "characters": 266,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "gender",
+      "value": "F",
+      "shown": true,
+      "at": 0.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "talkingdata",
+    "uuid": "35a1befb81d1-ad54832d612a",
+    "style": "SEL",
+    "rows": 89181,
+    "complete": true,
+    "error": null,
+    "calls": 18,
+    "seconds": 1.5,
+    "seconds_with_start": 10.7,
+    "characters": 351,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "phone_brand_device_model2_device_model",
+      "value": "Galaxy Note 2",
+      "shown": true,
+      "at": 0.8,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "university",
+    "uuid": "adba6c0ec8a8-4d01d110d392",
+    "style": "SLOT",
+    "rows": 1247,
+    "complete": true,
+    "error": null,
+    "calls": 5,
+    "seconds": 0.0,
+    "seconds_with_start": 6.0,
+    "characters": 358,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "country_country_name",
+      "value": "Spain",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "university",
+    "uuid": "adba6c0ec8a8-69df707e98ae",
+    "style": "SLOT",
+    "rows": 3,
+    "complete": true,
+    "error": null,
+    "calls": 2,
+    "seconds": 0.0,
+    "seconds_with_start": 6.3,
+    "characters": 372,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "system_name",
+      "value": "Center for World University Rankings",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "university",
+    "uuid": "adba6c0ec8a8-89523b928eae",
+    "style": "SLOT",
+    "rows": 29612,
+    "complete": true,
+    "error": null,
+    "calls": 13,
+    "seconds": 0.2,
+    "seconds_with_start": 7.8,
+    "characters": 456,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "ranking_criteria_criteria_name",
+      "value": "Publications Rank",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "university",
+    "uuid": "adba6c0ec8a8-c565357bd792",
+    "style": "SLOT",
+    "rows": 1085,
+    "complete": true,
+    "error": null,
+    "calls": 10,
+    "seconds": 0.1,
+    "seconds_with_start": 5.5,
+    "characters": 312,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "university_university_name",
+      "value": "University of Wisconsin-Madison",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "world",
+    "uuid": "486ea46224d1-0df17987bee7",
+    "style": "SEL",
+    "rows": 4079,
+    "complete": true,
+    "error": null,
+    "calls": 31,
+    "seconds": 0.5,
+    "seconds_with_start": 6.2,
+    "characters": 453,
+    "columns_shown": 4,
+    "values": [
+     {
+      "column": "Country_Name",
+      "value": "China",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "world",
+    "uuid": "486ea46224d1-2eab48cf8278",
+    "style": "SEL",
+    "rows": 4079,
+    "complete": true,
+    "error": null,
+    "calls": 34,
+    "seconds": 1.0,
+    "seconds_with_start": 6.9,
+    "characters": 481,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "City_Name",
+      "value": "Manila",
+      "shown": true,
+      "at": 0.9,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "world",
+    "uuid": "486ea46224d1-2f4978e61f73",
+    "style": "SEL",
+    "rows": 4079,
+    "complete": true,
+    "error": null,
+    "calls": 34,
+    "seconds": 0.5,
+    "seconds_with_start": 6.9,
+    "characters": 501,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "Country_Name",
+      "value": "Russian Federation",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "world",
+    "uuid": "486ea46224d1-9bae74dab965",
+    "style": "SEL",
+    "rows": 30670,
+    "complete": true,
+    "error": null,
+    "calls": 61,
+    "seconds": 5.1,
+    "seconds_with_start": 12.0,
+    "characters": 726,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "CountryLanguage_IsOfficial",
+      "value": "T",
+      "shown": true,
+      "at": 3.9,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   }
+  ],
+  "code_sha256": "6edd1c87af2731d1f15a4e9e48c5102899e14795350f989d5cd44956e607bf33"
+ },
+ "holdout": {
+  "summary": {
+   "SLOT": {
+    "questions": 28,
+    "all values shown": "22/28",
+    "values shown": "27/33",
+    "values shown, not written exactly in the question": "5/11",
+    "stopped by the time limit": 0,
+    "lookup failed": 0,
+    "median / p90 / longest seconds": [
+     0.3,
+     2.0,
+     3.7
+    ],
+    "values shown with a limit of n seconds": {
+     "15": 27,
+     "30": 27,
+     "60": 27,
+     "90": 27,
+     "120": 27
+    },
+    "questions longer than n seconds": {
+     "15": 0,
+     "30": 0,
+     "60": 0,
+     "90": 0,
+     "120": 0
+    },
+    "seconds to start the session and load the table (median, longest)": [
+     6.0,
+     30.4
+    ],
+    "calls per question": 16.4,
+    "characters per question": 512,
+    "columns shown per question": 3.2
+   },
+   "SEL": {
+    "questions": 36,
+    "all values shown": "27/36",
+    "values shown": "31/43",
+    "values shown, not written exactly in the question": "5/8",
+    "stopped by the time limit": 2,
+    "lookup failed": 4,
+    "median / p90 / longest seconds": [
+     0.3,
+     24.9,
+     60.0
+    ],
+    "values shown with a limit of n seconds": {
+     "15": 31,
+     "30": 31,
+     "60": 31,
+     "90": 31,
+     "120": 31
+    },
+    "questions longer than n seconds": {
+     "15": 4,
+     "30": 3,
+     "60": 0,
+     "90": 0,
+     "120": 0
+    },
+    "seconds to start the session and load the table (median, longest)": [
+     5.9,
+     192.0
+    ],
+    "calls per question": 21.7,
+    "characters per question": 431,
+    "columns shown per question": 2.8
+   },
+   "all": {
+    "questions": 64,
+    "all values shown": "49/64",
+    "values shown": "58/76",
+    "values shown, not written exactly in the question": "10/19",
+    "stopped by the time limit": 2,
+    "lookup failed": 4,
+    "median / p90 / longest seconds": [
+     0.3,
+     2.4,
+     60.0
+    ],
+    "values shown with a limit of n seconds": {
+     "15": 58,
+     "30": 58,
+     "60": 58,
+     "90": 58,
+     "120": 58
+    },
+    "questions longer than n seconds": {
+     "15": 4,
+     "30": 3,
+     "60": 0,
+     "90": 0,
+     "120": 0
+    },
+    "seconds to start the session and load the table (median, longest)": [
+     5.9,
+     192.0
+    ],
+    "calls per question": 19.4,
+    "characters per question": 467,
+    "columns shown per question": 3.0
+   }
+  },
+  "details": [
+   {
+    "domain": "airline",
+    "uuid": "1b288c5c6dc9-256147ab3ce2",
+    "style": "SLOT",
+    "rows": 701352,
+    "complete": true,
+    "error": null,
+    "calls": 11,
+    "seconds": 2.3,
+    "seconds_with_start": 29.6,
+    "characters": 282,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "FL_DATE",
+      "value": "2018/8/1",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "airline",
+    "uuid": "1b288c5c6dc9-28ad78a3239a",
+    "style": "SLOT",
+    "rows": 701352,
+    "complete": true,
+    "error": null,
+    "calls": 22,
+    "seconds": 3.7,
+    "seconds_with_start": 34.1,
+    "characters": 411,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "Airports_Description",
+      "value": "Boston, MA: Logan International",
+      "shown": true,
+      "at": 1.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     },
+     {
+      "column": "Airlines_DEST",
+      "value": "BOS",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "airline",
+    "uuid": "1b288c5c6dc9-56db7d1ddb4d",
+    "style": "SLOT",
+    "rows": 701352,
+    "complete": true,
+    "error": null,
+    "calls": 14,
+    "seconds": 2.0,
+    "seconds_with_start": 29.7,
+    "characters": 372,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "FL_DATE",
+      "value": "2018/8/1",
+      "shown": true,
+      "at": 0.7,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "airline",
+    "uuid": "1b288c5c6dc9-809c8629e008",
+    "style": "SLOT",
+    "rows": 6510,
+    "complete": true,
+    "error": null,
+    "calls": 11,
+    "seconds": 0.2,
+    "seconds_with_start": 19.2,
+    "characters": 456,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "Code",
+      "value": "A11",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "authors",
+    "uuid": "840942187214-2bc13e451ced",
+    "style": "SEL",
+    "rows": 536405,
+    "complete": true,
+    "error": null,
+    "calls": 55,
+    "seconds": 34.7,
+    "seconds_with_start": 46.7,
+    "characters": 1282,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "Conference_ShortName",
+      "value": "SSPR",
+      "shown": true,
+      "at": 11.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "authors",
+    "uuid": "840942187214-4238516794a4",
+    "style": "SEL",
+    "rows": 2313078,
+    "complete": false,
+    "error": null,
+    "calls": 26,
+    "seconds": 60.0,
+    "seconds_with_start": 78.2,
+    "characters": 467,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "PaperAuthor_Name",
+      "value": "Zuliang Du",
+      "shown": true,
+      "at": 11.7,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "authors",
+    "uuid": "840942187214-ceaf6863a206",
+    "style": "SEL",
+    "rows": 2313078,
+    "complete": false,
+    "error": null,
+    "calls": 16,
+    "seconds": 60.0,
+    "seconds_with_start": 80.6,
+    "characters": 320,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "Paper_Title",
+      "value": "Incremental Extraction of Keyterms for Classifying Multilingual Documents in the Web",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "PaperAuthor_Affiliation",
+      "value": "National Taiwan University Department of Computer Science and Information Engineering Taiwan",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "authors",
+    "uuid": "840942187214-e878126242ca",
+    "style": "SEL",
+    "rows": 536405,
+    "complete": true,
+    "error": null,
+    "calls": 38,
+    "seconds": 24.9,
+    "seconds_with_start": 34.0,
+    "characters": 1266,
+    "columns_shown": 4,
+    "values": [
+     {
+      "column": "Paper_Title",
+      "value": "Energy-efficiency bounds for noise-tolerant dynamic circuits",
+      "shown": true,
+      "at": 8.7,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "book_publishing_company",
+    "uuid": "5661cd917583-3c3392e57062",
+    "style": "SEL",
+    "rows": 43,
+    "complete": true,
+    "error": null,
+    "calls": 14,
+    "seconds": 0.1,
+    "seconds_with_start": 6.8,
+    "characters": 291,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "jobs_job_desc",
+      "value": "Chief Financial Officier",
+      "shown": false,
+      "at": 0.1,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "book_publishing_company",
+    "uuid": "5661cd917583-3f392d8766f8",
+    "style": "SEL",
+    "rows": 8,
+    "complete": true,
+    "error": null,
+    "calls": 11,
+    "seconds": 0.1,
+    "seconds_with_start": 5.6,
+    "characters": 333,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "country",
+      "value": "USA",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "book_publishing_company",
+    "uuid": "5661cd917583-6bc4f635e23a",
+    "style": "SEL",
+    "rows": 43,
+    "complete": true,
+    "error": null,
+    "calls": 12,
+    "seconds": 0.1,
+    "seconds_with_start": 5.2,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "minit",
+      "value": "",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "book_publishing_company",
+    "uuid": "5661cd917583-8bebb64d620f",
+    "style": "SEL",
+    "rows": 18,
+    "complete": true,
+    "error": null,
+    "calls": 31,
+    "seconds": 0.5,
+    "seconds_with_start": 5.5,
+    "characters": 609,
+    "columns_shown": 6,
+    "values": [
+     {
+      "column": "publishers_pub_name",
+      "value": "Binnet & Hardley",
+      "shown": true,
+      "at": 0.4,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "cars",
+    "uuid": "1f58b1e965af-7865b8615e15",
+    "style": "SEL",
+    "rows": 692,
+    "complete": true,
+    "error": null,
+    "calls": 9,
+    "seconds": 0.1,
+    "seconds_with_start": 5.3,
+    "characters": 285,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "data_car_name",
+      "value": "buick skylark 320",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "cars",
+    "uuid": "1f58b1e965af-8f8d0031e0a1",
+    "style": "SEL",
+    "rows": 692,
+    "complete": true,
+    "error": null,
+    "calls": 11,
+    "seconds": 0.2,
+    "seconds_with_start": 6.1,
+    "characters": 431,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "country_country",
+      "value": "USA",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "cars",
+    "uuid": "1f58b1e965af-90d36f78b725",
+    "style": "SEL",
+    "rows": 692,
+    "complete": true,
+    "error": null,
+    "calls": 5,
+    "seconds": 0.0,
+    "seconds_with_start": 4.8,
+    "characters": 291,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "country_country",
+      "value": "Europe",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "cars",
+    "uuid": "1f58b1e965af-f60755909cd9",
+    "style": "SEL",
+    "rows": 692,
+    "complete": true,
+    "error": null,
+    "calls": 5,
+    "seconds": 0.0,
+    "seconds_with_start": 5.4,
+    "characters": 291,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "country_country",
+      "value": "Europe",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "computer_student",
+    "uuid": "39a28b2592a2-420992137c2f",
+    "style": "SLOT",
+    "rows": 113,
+    "complete": true,
+    "error": null,
+    "calls": 8,
+    "seconds": 0.1,
+    "seconds_with_start": 5.2,
+    "characters": 439,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "person_yearsInProgram",
+      "value": "Year_1",
+      "shown": false,
+      "at": 0.1,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "computer_student",
+    "uuid": "39a28b2592a2-55b68ffc5625",
+    "style": "SLOT",
+    "rows": 113,
+    "complete": true,
+    "error": null,
+    "calls": 8,
+    "seconds": 0.1,
+    "seconds_with_start": 5.2,
+    "characters": 439,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "person_yearsInProgram",
+      "value": "Year_3",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "computer_student",
+    "uuid": "39a28b2592a2-57b28b83173e",
+    "style": "SLOT",
+    "rows": 189,
+    "complete": true,
+    "error": null,
+    "calls": 2,
+    "seconds": 0.0,
+    "seconds_with_start": 5.6,
+    "characters": 307,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "course_courseLevel",
+      "value": "Level_500",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "computer_student",
+    "uuid": "39a28b2592a2-b174a579b40a",
+    "style": "SLOT",
+    "rows": 113,
+    "complete": true,
+    "error": null,
+    "calls": 8,
+    "seconds": 0.1,
+    "seconds_with_start": 4.8,
+    "characters": 439,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "person_yearsInProgram",
+      "value": "Year_12",
+      "shown": false,
+      "at": 0.1,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "cookbook",
+    "uuid": "ec134bf7bda5-1011b856b367",
+    "style": "SLOT",
+    "rows": 878,
+    "complete": true,
+    "error": null,
+    "calls": 26,
+    "seconds": 0.4,
+    "seconds_with_start": 6.0,
+    "characters": 657,
+    "columns_shown": 4,
+    "values": [
+     {
+      "column": "Recipe_title",
+      "value": "Raspberry Chiffon Pie",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "cookbook",
+    "uuid": "ec134bf7bda5-1cd87cce4b58",
+    "style": "SLOT",
+    "rows": 878,
+    "complete": true,
+    "error": null,
+    "calls": 28,
+    "seconds": 0.3,
+    "seconds_with_start": 5.9,
+    "characters": 915,
+    "columns_shown": 4,
+    "values": [
+     {
+      "column": "Recipe_title",
+      "value": "Sherried Beef",
+      "shown": false,
+      "at": 0.1,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "cookbook",
+    "uuid": "ec134bf7bda5-3a0b8ca9745d",
+    "style": "SLOT",
+    "rows": 5092,
+    "complete": true,
+    "error": null,
+    "calls": 34,
+    "seconds": 0.3,
+    "seconds_with_start": 6.0,
+    "characters": 1286,
+    "columns_shown": 8,
+    "values": [
+     {
+      "column": "Ingredient_name",
+      "value": "almond extract",
+      "shown": true,
+      "at": 0.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "cookbook",
+    "uuid": "ec134bf7bda5-ca41d01e3687",
+    "style": "SLOT",
+    "rows": 878,
+    "complete": true,
+    "error": null,
+    "calls": 27,
+    "seconds": 0.4,
+    "seconds_with_start": 5.9,
+    "characters": 746,
+    "columns_shown": 4,
+    "values": [
+     {
+      "column": "Recipe_title",
+      "value": "Raspberry Chiffon Pie",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "european_football_1",
+    "uuid": "6d05804bb8d7-040eb9f48226",
+    "style": "SLOT",
+    "rows": 120637,
+    "complete": true,
+    "error": null,
+    "calls": 22,
+    "seconds": 0.5,
+    "seconds_with_start": 6.9,
+    "characters": 422,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "divisions_name",
+      "value": "Eredivisie",
+      "shown": true,
+      "at": 0.4,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "european_football_1",
+    "uuid": "6d05804bb8d7-9752b07aab00",
+    "style": "SLOT",
+    "rows": 120637,
+    "complete": true,
+    "error": null,
+    "calls": 15,
+    "seconds": 0.6,
+    "seconds_with_start": 7.9,
+    "characters": 354,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "divisions_name",
+      "value": "Bundesliga",
+      "shown": true,
+      "at": 0.5,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "european_football_1",
+    "uuid": "6d05804bb8d7-c55e0d793dd8",
+    "style": "SLOT",
+    "rows": 123404,
+    "complete": true,
+    "error": null,
+    "calls": 10,
+    "seconds": 0.3,
+    "seconds_with_start": 8.4,
+    "characters": 378,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "Date",
+      "value": "2009-04-26",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     },
+     {
+      "column": "HomeTeam",
+      "value": "Bursaspor",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "AwayTeam",
+      "value": "Denizlispor",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "european_football_1",
+    "uuid": "6d05804bb8d7-edec4181914e",
+    "style": "SLOT",
+    "rows": 120637,
+    "complete": true,
+    "error": null,
+    "calls": 22,
+    "seconds": 0.6,
+    "seconds_with_start": 8.8,
+    "characters": 454,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "divisions_name",
+      "value": "Bundesliga",
+      "shown": true,
+      "at": 0.6,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "ice_hockey_draft",
+    "uuid": "d0d7be63ebc2-34e8c8ad7320",
+    "style": "SEL",
+    "rows": 5485,
+    "complete": true,
+    "error": null,
+    "calls": 51,
+    "seconds": 1.6,
+    "seconds_with_start": 7.3,
+    "characters": 680,
+    "columns_shown": 7,
+    "values": [
+     {
+      "column": "SeasonStatus_SEASON",
+      "value": "2005-2006",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "SeasonStatus_TEAM",
+      "value": "Yale Univ.",
+      "shown": true,
+      "at": 0.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "ice_hockey_draft",
+    "uuid": "d0d7be63ebc2-6d75e8e8bbba",
+    "style": "SEL",
+    "rows": 5485,
+    "complete": true,
+    "error": null,
+    "calls": 32,
+    "seconds": 0.8,
+    "seconds_with_start": 6.3,
+    "characters": 508,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "SeasonStatus_LEAGUE",
+      "value": "QMJHL",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "ice_hockey_draft",
+    "uuid": "d0d7be63ebc2-a5d44df8c341",
+    "style": "SEL",
+    "rows": 5485,
+    "complete": true,
+    "error": null,
+    "calls": 32,
+    "seconds": 0.8,
+    "seconds_with_start": 6.1,
+    "characters": 506,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "SeasonStatus_SEASON",
+      "value": "1997-1998",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "SeasonStatus_LEAGUE",
+      "value": "OHL",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "ice_hockey_draft",
+    "uuid": "d0d7be63ebc2-fe7eab9789f6",
+    "style": "SEL",
+    "rows": 5485,
+    "complete": true,
+    "error": null,
+    "calls": 34,
+    "seconds": 0.8,
+    "seconds_with_start": 6.7,
+    "characters": 610,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "SeasonStatus_TEAM",
+      "value": "Chilliwack Chiefs",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "mondial_geo",
+    "uuid": "55b7e50368aa-386f6c443dcf",
+    "style": "SLOT",
+    "rows": 385,
+    "complete": true,
+    "error": null,
+    "calls": 29,
+    "seconds": 0.4,
+    "seconds_with_start": 6.4,
+    "characters": 505,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "river_Name",
+      "value": "Seine",
+      "shown": true,
+      "at": 0.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "mondial_geo",
+    "uuid": "55b7e50368aa-79f00f949bd5",
+    "style": "SLOT",
+    "rows": 295,
+    "complete": true,
+    "error": null,
+    "calls": 15,
+    "seconds": 0.1,
+    "seconds_with_start": 5.3,
+    "characters": 439,
+    "columns_shown": 4,
+    "values": [
+     {
+      "column": "country_Name",
+      "value": "Indonesia",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "mondial_geo",
+    "uuid": "55b7e50368aa-cae1bec7c507",
+    "style": "SLOT",
+    "rows": 328,
+    "complete": true,
+    "error": null,
+    "calls": 19,
+    "seconds": 0.1,
+    "seconds_with_start": 6.2,
+    "characters": 423,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "continent_Name",
+      "value": "Asia",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "mondial_geo",
+    "uuid": "55b7e50368aa-e5782f1d1846",
+    "style": "SLOT",
+    "rows": 238,
+    "complete": true,
+    "error": null,
+    "calls": 16,
+    "seconds": 0.2,
+    "seconds_with_start": 5.6,
+    "characters": 372,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "politics_Government",
+      "value": "republic",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "music_tracker",
+    "uuid": "afabd538bbfe-ab303b83124a",
+    "style": "SLOT",
+    "rows": 161283,
+    "complete": true,
+    "error": null,
+    "calls": 27,
+    "seconds": 0.7,
+    "seconds_with_start": 8.0,
+    "characters": 585,
+    "columns_shown": 4,
+    "values": [
+     {
+      "column": "tags_tag",
+      "value": "pop",
+      "shown": true,
+      "at": 0.7,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "torrents_releaseType",
+      "value": "album",
+      "shown": true,
+      "at": 0.6,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "music_tracker",
+    "uuid": "afabd538bbfe-be97c3ba89fc",
+    "style": "SLOT",
+    "rows": 161283,
+    "complete": true,
+    "error": null,
+    "calls": 17,
+    "seconds": 0.5,
+    "seconds_with_start": 8.1,
+    "characters": 690,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "torrents_groupName",
+      "value": "sugarhill gang",
+      "shown": true,
+      "at": 0.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "music_tracker",
+    "uuid": "afabd538bbfe-ed75354a3c72",
+    "style": "SLOT",
+    "rows": 161283,
+    "complete": true,
+    "error": null,
+    "calls": 23,
+    "seconds": 0.7,
+    "seconds_with_start": 8.0,
+    "characters": 461,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "torrents_groupName",
+      "value": "city funk",
+      "shown": true,
+      "at": 0.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "music_tracker",
+    "uuid": "afabd538bbfe-f8391f72851d",
+    "style": "SLOT",
+    "rows": 161283,
+    "complete": true,
+    "error": null,
+    "calls": 14,
+    "seconds": 0.5,
+    "seconds_with_start": 7.8,
+    "characters": 450,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "tags_tag",
+      "value": "1980s",
+      "shown": true,
+      "at": 0.5,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "olympics",
+    "uuid": "5caddc4c49de-121239954d64",
+    "style": "SEL",
+    "rows": 52,
+    "complete": true,
+    "error": null,
+    "calls": 18,
+    "seconds": 0.2,
+    "seconds_with_start": 5.7,
+    "characters": 398,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "games_games_name",
+      "value": "1992 Summer",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "olympics",
+    "uuid": "5caddc4c49de-a8299954aaed",
+    "style": "SEL",
+    "rows": 52,
+    "complete": true,
+    "error": null,
+    "calls": 9,
+    "seconds": 0.1,
+    "seconds_with_start": 5.4,
+    "characters": 325,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "city_city_name",
+      "value": "London",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "olympics",
+    "uuid": "5caddc4c49de-bdb7844f9f21",
+    "style": "SEL",
+    "rows": 66,
+    "complete": true,
+    "error": null,
+    "calls": 4,
+    "seconds": 0.0,
+    "seconds_with_start": 5.3,
+    "characters": 285,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "sport_name",
+      "value": "Hockey",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "olympics",
+    "uuid": "5caddc4c49de-c3c034346241",
+    "style": "SEL",
+    "rows": 180252,
+    "complete": true,
+    "error": null,
+    "calls": 15,
+    "seconds": 2.4,
+    "seconds_with_start": 9.1,
+    "characters": 332,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "games_games_name",
+      "value": "1984 Summer",
+      "shown": true,
+      "at": 1.8,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "professional_basketball",
+    "uuid": "d14bbb0be92d-08a74c67b8b6",
+    "style": "SEL",
+    "rows": 1719,
+    "complete": true,
+    "error": null,
+    "calls": 70,
+    "seconds": 1.4,
+    "seconds_with_start": 7.3,
+    "characters": 570,
+    "columns_shown": 6,
+    "values": [
+     {
+      "column": "awards_players_award",
+      "value": "Rookie of the Year",
+      "shown": true,
+      "at": 1.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "professional_basketball",
+    "uuid": "d14bbb0be92d-1674ff840631",
+    "style": "SEL",
+    "rows": 30083,
+    "complete": true,
+    "error": null,
+    "calls": 41,
+    "seconds": 4.4,
+    "seconds_with_start": 11.1,
+    "characters": 567,
+    "columns_shown": 7,
+    "values": [
+     {
+      "column": "series_post_round",
+      "value": "CSF",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     },
+     {
+      "column": "series_post_tmIDLoser",
+      "value": "LAL",
+      "shown": true,
+      "at": 1.5,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "professional_basketball",
+    "uuid": "d14bbb0be92d-1ad3dbc46b72",
+    "style": "SEL",
+    "rows": 1719,
+    "complete": true,
+    "error": null,
+    "calls": 79,
+    "seconds": 1.0,
+    "seconds_with_start": 7.3,
+    "characters": 1071,
+    "columns_shown": 9,
+    "values": [
+     {
+      "column": "players_hsCity",
+      "value": "Chicago",
+      "shown": true,
+      "at": 0.9,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "professional_basketball",
+    "uuid": "d14bbb0be92d-38fd614ba216",
+    "style": "SEL",
+    "rows": 1913,
+    "complete": true,
+    "error": null,
+    "calls": 36,
+    "seconds": 0.4,
+    "seconds_with_start": 6.8,
+    "characters": 512,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "awards_players_award",
+      "value": "Rookie of the Year",
+      "shown": true,
+      "at": 0.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "shakespeare",
+    "uuid": "ac8f8d8803cd-15e1ae679144",
+    "style": "SEL",
+    "rows": 35126,
+    "complete": true,
+    "error": null,
+    "calls": 26,
+    "seconds": 1.9,
+    "seconds_with_start": 7.6,
+    "characters": 633,
+    "columns_shown": 4,
+    "values": [
+     {
+      "column": "characters_CharName",
+      "value": "Gratiano",
+      "shown": true,
+      "at": 0.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "characters_Description",
+      "value": "friend to Antonio and Bassiano",
+      "shown": true,
+      "at": 0.9,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "shakespeare",
+    "uuid": "ac8f8d8803cd-a58a04eb9425",
+    "style": "SEL",
+    "rows": 945,
+    "complete": true,
+    "error": null,
+    "calls": 24,
+    "seconds": 0.3,
+    "seconds_with_start": 5.6,
+    "characters": 471,
+    "columns_shown": 2,
+    "values": [
+     {
+      "column": "works_GenreType",
+      "value": "History",
+      "shown": true,
+      "at": 0.3,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "shakespeare",
+    "uuid": "ac8f8d8803cd-b7e558e58d83",
+    "style": "SEL",
+    "rows": 43,
+    "complete": true,
+    "error": null,
+    "calls": 9,
+    "seconds": 0.1,
+    "seconds_with_start": 5.8,
+    "characters": 309,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "GenreType",
+      "value": "Comedy",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "shakespeare",
+    "uuid": "ac8f8d8803cd-d07760f6c7e9",
+    "style": "SEL",
+    "rows": 35126,
+    "complete": true,
+    "error": null,
+    "calls": 20,
+    "seconds": 0.9,
+    "seconds_with_start": 6.4,
+    "characters": 554,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "characters_CharName",
+      "value": "Aedile",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "soccer_2016",
+    "uuid": "fe971e7f850a-5043b60e8e7e",
+    "style": "SEL",
+    "rows": 469,
+    "complete": true,
+    "error": null,
+    "calls": 17,
+    "seconds": 0.2,
+    "seconds_with_start": 5.9,
+    "characters": 437,
+    "columns_shown": 3,
+    "values": [
+     {
+      "column": "Country_Country_Name",
+      "value": "South Africa",
+      "shown": true,
+      "at": 0.2,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "soccer_2016",
+    "uuid": "fe971e7f850a-912375a2d13d",
+    "style": "SEL",
+    "rows": 7469,
+    "complete": true,
+    "error": null,
+    "calls": 4,
+    "seconds": 0.0,
+    "seconds_with_start": 5.9,
+    "characters": 321,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "Extra_Type_Extra_Name",
+      "value": "noballs",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "soccer_2016",
+    "uuid": "fe971e7f850a-93bb64ef2ef8",
+    "style": "SEL",
+    "rows": 12694,
+    "complete": true,
+    "error": null,
+    "calls": 19,
+    "seconds": 0.3,
+    "seconds_with_start": 6.3,
+    "characters": 280,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "Player_player_name",
+      "value": "T Kohli",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "soccer_2016",
+    "uuid": "fe971e7f850a-cb4f99f6a83f",
+    "style": "SEL",
+    "rows": 52,
+    "complete": true,
+    "error": null,
+    "calls": 6,
+    "seconds": 0.1,
+    "seconds_with_start": 5.6,
+    "characters": 284,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "Umpire_Umpire_Name",
+      "value": "BR Doctrove",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "trains",
+    "uuid": "3e2b8f7655a2-15ce047f309f",
+    "style": "SLOT",
+    "rows": 63,
+    "complete": true,
+    "error": null,
+    "calls": 9,
+    "seconds": 0.1,
+    "seconds_with_start": 5.2,
+    "characters": 547,
+    "columns_shown": 5,
+    "values": [
+     {
+      "column": "roof",
+      "value": "none",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     }
+    ]
+   },
+   {
+    "domain": "trains",
+    "uuid": "3e2b8f7655a2-2a2dbf31ec8b",
+    "style": "SLOT",
+    "rows": 20,
+    "complete": true,
+    "error": null,
+    "calls": 2,
+    "seconds": 0.0,
+    "seconds_with_start": 5.1,
+    "characters": 275,
+    "columns_shown": 1,
+    "values": [
+     {
+      "column": "direction",
+      "value": "east",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "trains",
+    "uuid": "3e2b8f7655a2-3d86d3cbf67f",
+    "style": "SLOT",
+    "rows": 63,
+    "complete": true,
+    "error": null,
+    "calls": 10,
+    "seconds": 0.1,
+    "seconds_with_start": 5.6,
+    "characters": 622,
+    "columns_shown": 6,
+    "values": [
+     {
+      "column": "trains_direction",
+      "value": "east",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": false
+     },
+     {
+      "column": "cars_sides",
+      "value": "double",
+      "shown": true,
+      "at": 0.1,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "trains",
+    "uuid": "3e2b8f7655a2-a60af5dd3027",
+    "style": "SLOT",
+    "rows": 63,
+    "complete": true,
+    "error": null,
+    "calls": 10,
+    "seconds": 0.1,
+    "seconds_with_start": 5.6,
+    "characters": 622,
+    "columns_shown": 6,
+    "values": [
+     {
+      "column": "cars_shape",
+      "value": "ellipse",
+      "shown": true,
+      "at": 0.0,
+      "shown_in_another_column": true,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "world_development_indicators",
+    "uuid": "2ffd766bcf59-488711319b8d",
+    "style": "SEL",
+    "rows": null,
+    "complete": false,
+    "error": "RuntimeError: Cannot start MCP server in container mode: Neither podman nor docker found in PATH. Please install one of them.",
+    "calls": 0,
+    "seconds": 0,
+    "seconds_with_start": 93.3,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "Country_Region",
+      "value": "Sub-Saharan Africa",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "SeriesNotes_SeriesCode",
+      "value": "SP.DYN.AMRT.FE",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "world_development_indicators",
+    "uuid": "2ffd766bcf59-7063f22946f0",
+    "style": "SEL",
+    "rows": null,
+    "complete": false,
+    "error": "the table was not loaded in 90 s",
+    "calls": 1,
+    "seconds": 0,
+    "seconds_with_start": 192.0,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "Series_Topic",
+      "value": "Private Sector & Trade: Exports",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "world_development_indicators",
+    "uuid": "2ffd766bcf59-c97135c6aa85",
+    "style": "SEL",
+    "rows": null,
+    "complete": false,
+    "error": "the table was not loaded in 90 s",
+    "calls": 1,
+    "seconds": 0,
+    "seconds_with_start": 116.5,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "Indicators_IndicatorName",
+      "value": "Urban population",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": false,
+      "in_question_ignoring_case": true
+     }
+    ]
+   },
+   {
+    "domain": "world_development_indicators",
+    "uuid": "2ffd766bcf59-fc8458bb335b",
+    "style": "SEL",
+    "rows": null,
+    "complete": false,
+    "error": "RuntimeError: Cannot start MCP server in container mode: Neither podman nor docker found in PATH. Please install one of them.",
+    "calls": 0,
+    "seconds": 0,
+    "seconds_with_start": 65.2,
+    "characters": 0,
+    "columns_shown": 0,
+    "values": [
+     {
+      "column": "Region",
+      "value": "East Asia & Pacific",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     },
+     {
+      "column": "IncomeGroup",
+      "value": "High income: nonOECD",
+      "shown": false,
+      "at": null,
+      "shown_in_another_column": false,
+      "exactly_in_question": true,
+      "in_question_ignoring_case": true
+     }
+    ]
+   }
+  ],
+  "code_sha256": "dae0dfcf141c27df58fe1e94af6a4dbb10aa55a6229397b864a59e417775668c"
+ },
+ "leak": {
+  "passed": true,
+  "fields of the input files": [
+   "dialogue",
+   "domain",
+   "num_turns",
+   "uuid"
+  ],
+  "files opened that hold reference answers": [],
+  "files opened": 6014,
+  "questions": 25,
+  "same text as in hints.json": 24,
+  "different text": [
+   "bike_share_1"
+  ],
+  "stopped by the time limit in one of the two": [
+   "bike_share_1"
+  ],
+  "calls counted": 654,
+  "requests counted by the sessions": {
+   "initialize": 25,
+   "tools/call": 654,
+   "tools/list": 50
+  }
+ },
+ "replay": {
+  "passed": true,
+  "questions": 25,
+  "requests": 95,
+  "same: system message = old + values": 95,
+  "same: all other messages": 95,
+  "same: tools": 95,
+  "same: settings": 95,
+  "tool replies with a table number": 45,
+  "same predictions (calls and answers)": "25/25",
+  "problems": []
+ }
+}

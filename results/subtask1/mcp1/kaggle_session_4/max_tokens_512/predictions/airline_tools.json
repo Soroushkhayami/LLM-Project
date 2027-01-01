@@ -1,0 +1,29 @@
+[
+  {
+    "uuid": "1b288c5c6dc9-4b1523dfe516",
+    "domain": "airline",
+    "query": "How many flights from Charlotte Douglas International Airport to Austin - Bergstrom International Airport experienced serious reasons that cause flight cancellation?",
+    "all_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ],
+    "shortlisted_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ]
+  }
+]

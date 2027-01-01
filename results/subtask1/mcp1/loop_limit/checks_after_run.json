@@ -1,0 +1,1100 @@
+{
+ "full_result_check": {
+  "total": {
+   "questions": 23,
+   "calls": 60,
+   "useless": 7,
+   "questions with a useless call": [
+    "computer_student",
+    "menu",
+    "olympics",
+    "bike_share_1",
+    "cars"
+   ],
+   "kinds": {
+    "same call": 7
+   },
+   "checks on the real server": {
+    "same result": 7
+   },
+   "tools would close in": {},
+   "same call as before, but allowed": 0
+  },
+  "questions": [
+   {
+    "domain": "mondial_geo",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "books",
+    "replies": 5,
+    "calls": 4,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "computer_student",
+    "replies": 9,
+    "calls": 8,
+    "useless": 2,
+    "kinds": {
+     "same call": 2
+    },
+    "checks": {
+     "same result": 2
+    },
+    "first_useless_reply": 5,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [
+     {
+      "reply": 5,
+      "name": "filter_data",
+      "args": {
+       "data_label": "retrieved_course_1",
+       "key_name": "courseLevel",
+       "value": "Professional",
+       "condition": "equal_to"
+      },
+      "limit": "same call",
+      "check": "same result"
+     },
+     {
+      "reply": 6,
+      "name": "filter_data",
+      "args": {
+       "data_label": "retrieved_course_1",
+       "key_name": "courseLevel",
+       "value": "Professional",
+       "condition": "equal_to"
+      },
+      "limit": "same call",
+      "check": "same result"
+     }
+    ],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "restaurant",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "coinmarketcap",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "european_football_1",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "airline",
+    "replies": 2,
+    "calls": 5,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "music_tracker",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "menu",
+    "replies": 3,
+    "calls": 3,
+    "useless": 1,
+    "kinds": {
+     "same call": 1
+    },
+    "checks": {
+     "same result": 1
+    },
+    "first_useless_reply": 2,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [
+     {
+      "reply": 2,
+      "name": "filter_data",
+      "args": {
+       "data_label": "retrieved_Menu_1",
+       "key_name": "MenuPage_page_number",
+       "value": 130,
+       "condition": "equal_to"
+      },
+      "limit": "same call",
+      "check": "same result"
+     }
+    ],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "law_episode",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "address",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "university",
+    "replies": 3,
+    "calls": 3,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "authors",
+    "replies": 5,
+    "calls": 4,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "world_development_indicators",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "codebase_comments",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "soccer_2016",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "talkingdata",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "world",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "disney",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "olympics",
+    "replies": 6,
+    "calls": 5,
+    "useless": 2,
+    "kinds": {
+     "same call": 2
+    },
+    "checks": {
+     "same result": 2
+    },
+    "first_useless_reply": 4,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [
+     {
+      "reply": 4,
+      "name": "compute_data_count",
+      "args": {
+       "data_label": "filtered_event_2",
+       "key_name": ""
+      },
+      "limit": "same call",
+      "check": "same result"
+     },
+     {
+      "reply": 5,
+      "name": "compute_data_count",
+      "args": {
+       "data_label": "filtered_event_2",
+       "key_name": ""
+      },
+      "limit": "same call",
+      "check": "same result"
+     }
+    ],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "bike_share_1",
+    "replies": 4,
+    "calls": 3,
+    "useless": 1,
+    "kinds": {
+     "same call": 1
+    },
+    "checks": {
+     "same result": 1
+    },
+    "first_useless_reply": 2,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [
+     {
+      "reply": 2,
+      "name": "select_data_equal_to",
+      "args": {
+       "data_label": "retrieved_trip_1",
+       "key_name": "trip_start_station_installation_date",
+       "value": "2013"
+      },
+      "limit": "same call",
+      "check": "same result"
+     }
+    ],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "cars",
+    "replies": 5,
+    "calls": 4,
+    "useless": 1,
+    "kinds": {
+     "same call": 1
+    },
+    "checks": {
+     "same result": 1
+    },
+    "first_useless_reply": 4,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [
+     {
+      "reply": 4,
+      "name": "select_data_equal_to",
+      "args": {
+       "data_label": "retrieved_data_1",
+       "key_name": "data_car_name",
+       "value": "Chevrolet Malibu"
+      },
+      "limit": "same call",
+      "check": "same result"
+     }
+    ],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "beer_factory",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   }
+  ],
+  "cost": {
+   "replies": 79,
+   "reply_tokens": 6530,
+   "prompt_tokens": 361072
+  },
+  "cost_per_question": {
+   "address": {
+    "replies": 3,
+    "reply_tokens": 100,
+    "prompt_tokens": 13718,
+    "model_seconds": 17.1
+   },
+   "airline": {
+    "replies": 2,
+    "reply_tokens": 551,
+    "prompt_tokens": 6907,
+    "model_seconds": 25.1
+   },
+   "authors": {
+    "replies": 5,
+    "reply_tokens": 479,
+    "prompt_tokens": 30709,
+    "model_seconds": 37.2
+   },
+   "beer_factory": {
+    "replies": 3,
+    "reply_tokens": 127,
+    "prompt_tokens": 18470,
+    "model_seconds": 23.6
+   },
+   "bike_share_1": {
+    "replies": 4,
+    "reply_tokens": 366,
+    "prompt_tokens": 25379,
+    "model_seconds": 35.0
+   },
+   "book_publishing_company": {
+    "replies": 1,
+    "reply_tokens": 0,
+    "prompt_tokens": 0,
+    "model_seconds": 300.1
+   },
+   "books": {
+    "replies": 5,
+    "reply_tokens": 502,
+    "prompt_tokens": 15700,
+    "model_seconds": 29.5
+   },
+   "cars": {
+    "replies": 5,
+    "reply_tokens": 574,
+    "prompt_tokens": 32155,
+    "model_seconds": 45.6
+   },
+   "codebase_comments": {
+    "replies": 3,
+    "reply_tokens": 118,
+    "prompt_tokens": 19009,
+    "model_seconds": 24.5
+   },
+   "coinmarketcap": {
+    "replies": 3,
+    "reply_tokens": 141,
+    "prompt_tokens": 10262,
+    "model_seconds": 14.6
+   },
+   "computer_student": {
+    "replies": 9,
+    "reply_tokens": 854,
+    "prompt_tokens": 26971,
+    "model_seconds": 35.4
+   },
+   "disney": {
+    "replies": 3,
+    "reply_tokens": 148,
+    "prompt_tokens": 18375,
+    "model_seconds": 23.9
+   },
+   "european_football_1": {
+    "replies": 3,
+    "reply_tokens": 94,
+    "prompt_tokens": 7611,
+    "model_seconds": 7.5
+   },
+   "law_episode": {
+    "replies": 2,
+    "reply_tokens": 138,
+    "prompt_tokens": 5806,
+    "model_seconds": 10.1
+   },
+   "menu": {
+    "replies": 3,
+    "reply_tokens": 334,
+    "prompt_tokens": 10125,
+    "model_seconds": 19.6
+   },
+   "mondial_geo": {
+    "replies": 2,
+    "reply_tokens": 101,
+    "prompt_tokens": 5617,
+    "model_seconds": 8.8
+   },
+   "music_tracker": {
+    "replies": 2,
+    "reply_tokens": 238,
+    "prompt_tokens": 5419,
+    "model_seconds": 12.4
+   },
+   "olympics": {
+    "replies": 6,
+    "reply_tokens": 648,
+    "prompt_tokens": 39590,
+    "model_seconds": 45.7
+   },
+   "restaurant": {
+    "replies": 2,
+    "reply_tokens": 75,
+    "prompt_tokens": 5097,
+    "model_seconds": 6.7
+   },
+   "shakespeare": {
+    "replies": 1,
+    "reply_tokens": 0,
+    "prompt_tokens": 0,
+    "model_seconds": 300.1
+   },
+   "soccer_2016": {
+    "replies": 3,
+    "reply_tokens": 171,
+    "prompt_tokens": 18436,
+    "model_seconds": 24.3
+   },
+   "talkingdata": {
+    "replies": 2,
+    "reply_tokens": 64,
+    "prompt_tokens": 11923,
+    "model_seconds": 19.8
+   },
+   "university": {
+    "replies": 3,
+    "reply_tokens": 249,
+    "prompt_tokens": 8314,
+    "model_seconds": 12.9
+   },
+   "world": {
+    "replies": 2,
+    "reply_tokens": 230,
+    "prompt_tokens": 12661,
+    "model_seconds": 28.3
+   },
+   "world_development_indicators": {
+    "replies": 2,
+    "reply_tokens": 228,
+    "prompt_tokens": 12818,
+    "model_seconds": 28.7
+   }
+  }
+ },
+ "loop_limit": {
+  "total": {
+   "questions": 23,
+   "calls": 61,
+   "useless": 5,
+   "questions with a useless call": [
+    "computer_student",
+    "menu",
+    "olympics",
+    "bike_share_1",
+    "cars"
+   ],
+   "kinds": {
+    "same call": 5
+   },
+   "checks on the real server": {
+    "same result": 5
+   },
+   "tools would close in": {},
+   "same call as before, but allowed": 0
+  },
+  "questions": [
+   {
+    "domain": "mondial_geo",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "books",
+    "replies": 5,
+    "calls": 4,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "computer_student",
+    "replies": 9,
+    "calls": 8,
+    "useless": 1,
+    "kinds": {
+     "same call": 1
+    },
+    "checks": {
+     "same result": 1
+    },
+    "first_useless_reply": 5,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [
+     {
+      "reply": 5,
+      "name": "filter_data",
+      "args": {
+       "data_label": "retrieved_course_1",
+       "key_name": "courseLevel",
+       "value": "Professional",
+       "condition": "equal_to"
+      },
+      "limit": "same call",
+      "check": "same result"
+     }
+    ],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "restaurant",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "coinmarketcap",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "european_football_1",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "airline",
+    "replies": 2,
+    "calls": 5,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "music_tracker",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "menu",
+    "replies": 3,
+    "calls": 3,
+    "useless": 1,
+    "kinds": {
+     "same call": 1
+    },
+    "checks": {
+     "same result": 1
+    },
+    "first_useless_reply": 2,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [
+     {
+      "reply": 2,
+      "name": "filter_data",
+      "args": {
+       "data_label": "retrieved_Menu_1",
+       "key_name": "MenuPage_page_number",
+       "value": 130,
+       "condition": "equal_to"
+      },
+      "limit": "same call",
+      "check": "same result"
+     }
+    ],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "law_episode",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "address",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "university",
+    "replies": 3,
+    "calls": 3,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "authors",
+    "replies": 5,
+    "calls": 4,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "world_development_indicators",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "codebase_comments",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "soccer_2016",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "talkingdata",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "world",
+    "replies": 2,
+    "calls": 1,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "disney",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "olympics",
+    "replies": 5,
+    "calls": 4,
+    "useless": 1,
+    "kinds": {
+     "same call": 1
+    },
+    "checks": {
+     "same result": 1
+    },
+    "first_useless_reply": 4,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [
+     {
+      "reply": 4,
+      "name": "compute_data_count",
+      "args": {
+       "data_label": "filtered_event_2",
+       "key_name": ""
+      },
+      "limit": "same call",
+      "check": "same result"
+     }
+    ],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "bike_share_1",
+    "replies": 4,
+    "calls": 3,
+    "useless": 1,
+    "kinds": {
+     "same call": 1
+    },
+    "checks": {
+     "same result": 1
+    },
+    "first_useless_reply": 2,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [
+     {
+      "reply": 2,
+      "name": "select_data_equal_to",
+      "args": {
+       "data_label": "retrieved_trip_1",
+       "key_name": "trip_start_station_installation_date",
+       "value": "2013"
+      },
+      "limit": "same call",
+      "check": "same result"
+     }
+    ],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "cars",
+    "replies": 7,
+    "calls": 6,
+    "useless": 1,
+    "kinds": {
+     "same call": 1
+    },
+    "checks": {
+     "same result": 1
+    },
+    "first_useless_reply": 4,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [
+     {
+      "reply": 4,
+      "name": "select_data_equal_to",
+      "args": {
+       "data_label": "retrieved_data_1",
+       "key_name": "data_car_name",
+       "value": "Chevrolet Malibu"
+      },
+      "limit": "same call",
+      "check": "same result"
+     }
+    ],
+    "repeats_allowed": []
+   },
+   {
+    "domain": "beer_factory",
+    "replies": 3,
+    "calls": 2,
+    "useless": 0,
+    "kinds": {},
+    "checks": {},
+    "first_useless_reply": null,
+    "tools_would_close_in_reply": null,
+    "useless_calls": [],
+    "repeats_allowed": []
+   }
+  ],
+  "cost": {
+   "replies": 80,
+   "reply_tokens": 6547,
+   "prompt_tokens": 368904
+  },
+  "cost_per_question": {
+   "address": {
+    "replies": 3,
+    "reply_tokens": 100,
+    "prompt_tokens": 13718,
+    "model_seconds": 18.3
+   },
+   "airline": {
+    "replies": 2,
+    "reply_tokens": 551,
+    "prompt_tokens": 6907,
+    "model_seconds": 25.9
+   },
+   "authors": {
+    "replies": 5,
+    "reply_tokens": 479,
+    "prompt_tokens": 30709,
+    "model_seconds": 37.9
+   },
+   "beer_factory": {
+    "replies": 3,
+    "reply_tokens": 127,
+    "prompt_tokens": 18470,
+    "model_seconds": 23.6
+   },
+   "bike_share_1": {
+    "replies": 4,
+    "reply_tokens": 312,
+    "prompt_tokens": 25418,
+    "model_seconds": 33.9
+   },
+   "book_publishing_company": {
+    "replies": 1,
+    "reply_tokens": 0,
+    "prompt_tokens": 0,
+    "model_seconds": 300.0
+   },
+   "books": {
+    "replies": 5,
+    "reply_tokens": 502,
+    "prompt_tokens": 15700,
+    "model_seconds": 29.5
+   },
+   "cars": {
+    "replies": 7,
+    "reply_tokens": 821,
+    "prompt_tokens": 46945,
+    "model_seconds": 57.0
+   },
+   "codebase_comments": {
+    "replies": 3,
+    "reply_tokens": 118,
+    "prompt_tokens": 19009,
+    "model_seconds": 23.9
+   },
+   "coinmarketcap": {
+    "replies": 3,
+    "reply_tokens": 141,
+    "prompt_tokens": 10262,
+    "model_seconds": 14.5
+   },
+   "computer_student": {
+    "replies": 9,
+    "reply_tokens": 861,
+    "prompt_tokens": 27058,
+    "model_seconds": 34.5
+   },
+   "disney": {
+    "replies": 3,
+    "reply_tokens": 148,
+    "prompt_tokens": 18375,
+    "model_seconds": 23.5
+   },
+   "european_football_1": {
+    "replies": 3,
+    "reply_tokens": 94,
+    "prompt_tokens": 7611,
+    "model_seconds": 7.5
+   },
+   "law_episode": {
+    "replies": 2,
+    "reply_tokens": 138,
+    "prompt_tokens": 5806,
+    "model_seconds": 10.2
+   },
+   "menu": {
+    "replies": 3,
+    "reply_tokens": 313,
+    "prompt_tokens": 10159,
+    "model_seconds": 19.0
+   },
+   "mondial_geo": {
+    "replies": 2,
+    "reply_tokens": 101,
+    "prompt_tokens": 5617,
+    "model_seconds": 8.7
+   },
+   "music_tracker": {
+    "replies": 2,
+    "reply_tokens": 238,
+    "prompt_tokens": 5419,
+    "model_seconds": 12.5
+   },
+   "olympics": {
+    "replies": 5,
+    "reply_tokens": 486,
+    "prompt_tokens": 32472,
+    "model_seconds": 39.5
+   },
+   "restaurant": {
+    "replies": 2,
+    "reply_tokens": 75,
+    "prompt_tokens": 5097,
+    "model_seconds": 6.6
+   },
+   "shakespeare": {
+    "replies": 1,
+    "reply_tokens": 0,
+    "prompt_tokens": 0,
+    "model_seconds": 300.0
+   },
+   "soccer_2016": {
+    "replies": 3,
+    "reply_tokens": 171,
+    "prompt_tokens": 18436,
+    "model_seconds": 27.0
+   },
+   "talkingdata": {
+    "replies": 2,
+    "reply_tokens": 64,
+    "prompt_tokens": 11923,
+    "model_seconds": 20.2
+   },
+   "university": {
+    "replies": 3,
+    "reply_tokens": 249,
+    "prompt_tokens": 8314,
+    "model_seconds": 12.9
+   },
+   "world": {
+    "replies": 2,
+    "reply_tokens": 230,
+    "prompt_tokens": 12661,
+    "model_seconds": 28.3
+   },
+   "world_development_indicators": {
+    "replies": 2,
+    "reply_tokens": 228,
+    "prompt_tokens": 12818,
+    "model_seconds": 29.0
+   }
+  }
+ }
+}

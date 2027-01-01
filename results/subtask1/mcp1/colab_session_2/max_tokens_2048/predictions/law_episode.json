@@ -1,0 +1,29 @@
+[
+  {
+    "uuid": "e71440999ce8-0cabbb1b3885",
+    "domain": "law_episode",
+    "status": "success",
+    "error": "",
+    "duration_s": 10.72018055800072,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "Who was the nominee playing the role of Katrina Ludlow in the Law & Order series?",
+        "answer": "The nominee playing the role of Katrina Ludlow in the Law & Order series was Julia Roberts.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_Award_1",
+                "key_name": "Award_role",
+                "value": "Katrina Ludlow",
+                "condition": "equal_to"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

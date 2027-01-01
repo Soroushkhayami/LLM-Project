@@ -1,0 +1,45 @@
+[
+  {
+    "uuid": "06e387dae8db-15002c39ae40",
+    "domain": "coinmarketcap",
+    "status": "success",
+    "error": "",
+    "duration_s": 26.361275276000015,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "List the names of coins that cannot be traded in 2014.",
+        "answer": "The names of the coins that cannot be traded in 2014 are:\n\nNovacoin, Devcoin, Mincoin.\n\nThese coins were added before 2014 and are not active, meaning they cannot be traded.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_data_1",
+                "key_name": "date_added",
+                "value": "2014-12-31",
+                "condition": "less_than"
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "filtered_data_1",
+                "key_name": "status",
+                "value": "active",
+                "condition": "not_equal_to"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "filtered_data_2",
+                "key_name": "name"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

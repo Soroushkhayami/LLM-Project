@@ -1,0 +1,36 @@
+[
+  {
+    "uuid": "6d05804bb8d7-ce9c739adff4",
+    "domain": "european_football_1",
+    "status": "success",
+    "error": "",
+    "duration_s": 8.501449324001442,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "What's the name of the football division in the Netherlands?",
+        "answer": "The name of the football division in the Netherlands is Eredivisie.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_data_1",
+                "key_name": "country",
+                "value": "Netherlands",
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "filtered_data_1",
+                "key_name": "name"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

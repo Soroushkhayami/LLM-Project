@@ -1,0 +1,47 @@
+[
+  {
+    "uuid": "adba6c0ec8a8-ed30570addcf",
+    "domain": "university",
+    "status": "success",
+    "error": "",
+    "duration_s": 13.444742858000609,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "What is the total number of ranking criteria under the ranking system called Shanghai Ranking?",
+        "answer": "The total number of ranking criteria under the ranking system called Shanghai Ranking is 7.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_ranking_1",
+                "key_name": "ranking_system_system_name",
+                "value": "Shanghai Ranking",
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "aggregate_data",
+              "arguments": {
+                "data_label": "filtered_retrieved_ranking_1",
+                "key_name": "ranking_criteria_id",
+                "aggregation_operation": "count",
+                "distinct": true
+              }
+            },
+            {
+              "name": "aggregate_data",
+              "arguments": {
+                "data_label": "filtered_ranking_1",
+                "key_name": "ranking_criteria_id",
+                "aggregation_operation": "count",
+                "distinct": true
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

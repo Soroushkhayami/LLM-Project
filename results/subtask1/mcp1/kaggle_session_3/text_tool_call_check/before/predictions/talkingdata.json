@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "35a1befb81d1-1bd0be018db0",
+    "domain": "talkingdata",
+    "status": "success",
+    "error": "",
+    "duration_s": 21.266786012995,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "How many users belong to \"Financial Information\" category?",
+        "answer": "The number of users who belong to the \"Financial Information\" category is 2208.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "select_data_equal_to",
+              "arguments": {
+                "data_label": "retrieved_app_1",
+                "key_name": "label_categories_category",
+                "value": "Finance"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "uuid": "398991009da1-46b627593b44",
+    "domain": "menu",
+    "query": "What is the page count for menu with page ID of 130?",
+    "all_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ],
+    "shortlisted_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ]
+  }
+]

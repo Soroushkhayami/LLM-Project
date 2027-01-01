@@ -1,0 +1,221 @@
+{
+ "levels (without the crash)": {
+  "first run, 10 questions, mcp 2.4.0": {
+   "questions": 5,
+   "replies": 5,
+   "calls in these replies": 6,
+   "broken calls": 3
+  },
+  "old baseline, 25 questions, mcp 2.4.0": {
+   "questions": 2,
+   "replies": 2,
+   "calls in these replies": 5,
+   "broken calls": 3
+  },
+  "new baseline, 25 questions, mcp 1.30.0": {
+   "questions": 1,
+   "replies": 1,
+   "calls in these replies": 1,
+   "broken calls": 1
+  }
+ },
+ "saved replies with text calls": {
+  "replies": 8,
+  "calls": 12,
+  "passed": 8,
+  "details": {
+   "486ea46224d1-c6678e44d30a": {
+    "calls": 4,
+    "reasons": [
+     "call 3 (concatenate_data): the arguments are a list; they must be one JSON object with argument names",
+     "call 4 (compute_data_mean): the JSON is not valid: Expecting ',' delimiter at character 121"
+    ],
+    "broken": 2,
+    "passed": true
+   },
+   "2ffd766bcf59-bbadd6012d19": {
+    "calls": 1,
+    "reasons": [
+     "the call (compute_data_count): the JSON is missing a closing }"
+    ],
+    "broken": 1,
+    "passed": true
+   },
+   "NEW fe971e7f850a-7ea21d155f66": {
+    "calls": 1,
+    "reasons": [
+     "the call (select_unique_values): the arguments contain program code; only plain JSON values are allowed"
+    ],
+    "broken": 1,
+    "passed": true
+   },
+   "fe971e7f850a-a5f491ddb001": {
+    "calls": 1,
+    "reasons": [
+     "the call (select_data_like): the call was cut off before its end"
+    ],
+    "broken": 1,
+    "passed": true
+   },
+   "fe971e7f850a-8e56a89d2cac": {
+    "calls": 1,
+    "reasons": [
+     "the call (select_data_equal_to): the JSON is missing a closing }"
+    ],
+    "broken": 1,
+    "passed": true
+   },
+   "912d5f84749d-d2c0982ba770": {
+    "calls": 1,
+    "reasons": [
+     "the call was written as text and not made as a real tool call"
+    ],
+    "broken": 0,
+    "passed": true
+   },
+   "912d5f84749d-312780d3b08b": {
+    "calls": 2,
+    "reasons": [
+     "the call was written as text and not made as a real tool call"
+    ],
+    "broken": 0,
+    "passed": true
+   },
+   "912d5f84749d-2cae827e21f0": {
+    "calls": 1,
+    "reasons": [
+     "the call (sort_data): True is Python, not JSON; JSON uses true"
+    ],
+    "broken": 1,
+    "passed": true
+   }
+  }
+ },
+ "saved crash (books, rebuilt from its error message)": {
+  "without the check": "ValidationError",
+  "real calls left": 0,
+  "calls": 2,
+  "reasons": [
+   "call 2 (aggregate_data): the arguments are a list; they must be one JSON object with argument names"
+  ],
+  "passed": true
+ },
+ "normal answers": {
+  "normal answers": 33,
+  "wrongly caught": []
+ },
+ "scenarios": {
+  "normal question": {
+   "passed": true,
+   "outcome": null,
+   "real tool runs": 1,
+   "requests to the model": 2,
+   "tries": 0,
+   "text executed": false,
+   "errors sent": []
+  },
+  "corrected after one error": {
+   "passed": true,
+   "outcome": "recovered",
+   "real tool runs": 1,
+   "requests to the model": 3,
+   "tries": 1,
+   "text executed": false,
+   "errors sent": [
+    "Error: your last reply contains a tool call that was written as text, so nothing was executed. Reason: the call (filter_data): the JSON is missing a closing }. Make exactly one valid tool call now. Its arguments must be a JSON object that uses the argument names of the tool. Give the final answer only if you do not need a tool."
+   ]
+  },
+  "corrected after two errors": {
+   "passed": true,
+   "outcome": "recovered",
+   "real tool runs": 1,
+   "requests to the model": 4,
+   "tries": 2,
+   "text executed": false,
+   "errors sent": [
+    "Error: your last reply contains a tool call that was written as text, so nothing was executed. Reason: the call (filter_data): the JSON is missing a closing }. Make exactly one valid tool call now. Its arguments must be a JSON object that uses the argument names of the tool. Give the final answer only if you do not need a tool.",
+    "Error: your last reply contains a tool call that was written as text, so nothing was executed. Reason: the call (filter_data): the JSON is missing a closing }. Make exactly one valid tool call now. Its arguments must be a JSON object that uses the argument names of the tool. Give the final answer only if you do not need a tool."
+   ]
+  },
+  "never corrected": {
+   "passed": true,
+   "outcome": "kept first answer",
+   "real tool runs": 0,
+   "requests to the model": 3,
+   "tries": 2,
+   "text executed": false,
+   "errors sent": [
+    "Error: your last reply contains a tool call that was written as text, so nothing was executed. Reason: the call (filter_data): the JSON is missing a closing }. Make exactly one valid tool call now. Its arguments must be a JSON object that uses the argument names of the tool. Give the final answer only if you do not need a tool.",
+    "Error: your last reply contains a tool call that was written as text, so nothing was executed. Reason: the call (filter_data): the JSON is missing a closing }. Make exactly one valid tool call now. Its arguments must be a JSON object that uses the argument names of the tool. Give the final answer only if you do not need a tool."
+   ]
+  },
+  "valid JSON as text is not executed": {
+   "passed": true,
+   "outcome": "kept first answer",
+   "real tool runs": 0,
+   "requests to the model": 3,
+   "tries": 2,
+   "text executed": false,
+   "errors sent": [
+    "Error: your last reply contains a tool call that was written as text, so nothing was executed. Reason: the call was written as text and not made as a real tool call. Make exactly one valid tool call now. Its arguments must be a JSON object that uses the argument names of the tool. Give the final answer only if you do not need a tool.",
+    "Error: your last reply contains a tool call that was written as text, so nothing was executed. Reason: the call was written as text and not made as a real tool call. Make exactly one valid tool call now. Its arguments must be a JSON object that uses the argument names of the tool. Give the final answer only if you do not need a tool."
+   ]
+  },
+  "text call again after a real call": {
+   "passed": true,
+   "outcome": "kept first answer",
+   "real tool runs": 1,
+   "requests to the model": 4,
+   "tries": 2,
+   "text executed": false,
+   "errors sent": [
+    "Error: your last reply contains a tool call that was written as text, so nothing was executed. Reason: the call (filter_data): the JSON is missing a closing }. Make exactly one valid tool call now. Its arguments must be a JSON object that uses the argument names of the tool. Give the final answer only if you do not need a tool.",
+    "Error: your last reply contains a tool call that was written as text, so nothing was executed. Reason: the call (filter_data): the JSON is missing a closing }. Make exactly one valid tool call now. Its arguments must be a JSON object that uses the argument names of the tool. Give the final answer only if you do not need a tool."
+   ]
+  },
+  "list as arguments, then corrected": {
+   "passed": true,
+   "outcome": "recovered",
+   "real tool runs": 1,
+   "requests to the model": 3,
+   "tries": 1,
+   "text executed": false,
+   "errors sent": [
+    "Error: your last reply contains a tool call that was written as text, so nothing was executed. Reason: the call (filter_data): the arguments are a list; they must be one JSON object with argument names. Make exactly one valid tool call now. Its arguments must be a JSON object that uses the argument names of the tool. Give the final answer only if you do not need a tool."
+   ]
+  },
+  "one good and one bad call: none is executed": {
+   "passed": true,
+   "outcome": "recovered",
+   "real tool runs": 0,
+   "requests to the model": 2,
+   "tries": 1,
+   "text executed": false,
+   "errors sent": [
+    "Error: your last reply contains a tool call that was written as text, so nothing was executed. Reason: call 2 (filter_data): the arguments are a list; they must be one JSON object with argument names. Make exactly one valid tool call now. Its arguments must be a JSON object that uses the argument names of the tool. Give the final answer only if you do not need a tool."
+   ]
+  },
+  "server error on the second try": {
+   "passed": true,
+   "outcome": "kept first answer",
+   "real tool runs": 0,
+   "requests to the model": 2,
+   "tries": 1,
+   "text executed": false,
+   "errors sent": [
+    "Error: your last reply contains a tool call that was written as text, so nothing was executed. Reason: the call (filter_data): the JSON is missing a closing }. Make exactly one valid tool call now. Its arguments must be a JSON object that uses the argument names of the tool. Give the final answer only if you do not need a tool."
+   ]
+  },
+  "no time left": {
+   "passed": true,
+   "outcome": "kept first answer",
+   "real tool runs": 0,
+   "requests to the model": 2,
+   "tries": 1,
+   "text executed": false,
+   "errors sent": [
+    "Error: your last reply contains a tool call that was written as text, so nothing was executed. Reason: the call (filter_data): the JSON is missing a closing }. Make exactly one valid tool call now. Its arguments must be a JSON object that uses the argument names of the tool. Give the final answer only if you do not need a tool."
+   ]
+  }
+ }
+}

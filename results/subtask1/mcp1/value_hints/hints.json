@@ -1,0 +1,1516 @@
+[
+ {
+  "domain": "address",
+  "uuid": "d80c9bf910f1-7b744d74a88a",
+  "query": "What is the state for area code of 787?",
+  "style": "SLOT",
+  "rows": 53658,
+  "text_columns": 9,
+  "complete": true,
+  "columns": {
+   "zip_data_city": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Coden"
+    ],
+    "at": 0.1
+   },
+   "zip_data_multi_county": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "No",
+     "Yes"
+    ],
+    "at": 0.3
+   },
+   "zip_data_organization": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Eastern Area",
+     "Northeast Area",
+     "Southeast Area",
+     "Bar Coded I R S",
+     "Shared Zip Code"
+    ],
+    "at": 0.7
+   },
+   "zip_data_daylight_savings": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "Yes",
+     "No"
+    ],
+    "at": 0.9
+   },
+   "zip_data_region": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "Northeast",
+     "South",
+     "Midwest",
+     "West"
+    ],
+    "at": 1.0
+   }
+  },
+  "failed_columns": [],
+  "calls": 20,
+  "calls_by_tool": {
+   "get_data": 1,
+   "retrieve_data": 9,
+   "filter_data": 10
+  },
+  "seconds": 1.1,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- zip_data_multi_county (all values): [\"No\", \"Yes\"]\n- zip_data_daylight_savings (all values): [\"Yes\", \"No\"]\n- zip_data_region (all values): [\"Northeast\", \"South\", \"Midwest\", \"West\"]\n- zip_data_city (some values): [\"Coden\"]\n- zip_data_organization (some values): [\"Eastern Area\", \"Northeast Area\", \"Southeast Area\", \"Bar Coded I R S\", \"Shared Zip Code\"]\n",
+  "seconds_with_start": 22.0
+ },
+ {
+  "domain": "airline",
+  "uuid": "1b288c5c6dc9-4b1523dfe516",
+  "query": "How many flights from Charlotte Douglas International Airport to Austin - Bergstrom International Airport experienced serious reasons that cause flight cancellation?",
+  "style": "SLOT",
+  "rows": 701352,
+  "text_columns": 7,
+  "complete": true,
+  "columns": {
+   "Airlines_CANCELLATION_CODE": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "A",
+     "B",
+     "C"
+    ],
+    "at": 2.6
+   },
+   "Airports_Description": {
+    "kind": "close",
+    "words": 4,
+    "values": [
+     "Austin, TX: Austin - Bergstrom International"
+    ],
+    "at": 4.0
+   }
+  },
+  "failed_columns": [],
+  "calls": 20,
+  "calls_by_tool": {
+   "get_data": 1,
+   "retrieve_data": 7,
+   "filter_data": 12
+  },
+  "seconds": 4.0,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- Airports_Description (some values): [\"Austin, TX: Austin - Bergstrom International\"]\n- Airlines_CANCELLATION_CODE (all values): [\"A\", \"B\", \"C\"]\n",
+  "seconds_with_start": 54.0
+ },
+ {
+  "domain": "authors",
+  "uuid": "840942187214-2831cfb2d99a",
+  "query": "What is the oldest published book?",
+  "style": "SEL",
+  "rows": 2254920,
+  "text_columns": 2,
+  "complete": true,
+  "columns": {
+   "Title": {
+    "kind": "close",
+    "words": 2,
+    "values": [
+     "Recently Published Books",
+     "COMPLETE LIST OF PUBLISHED BOOKS TEACHER REFERENCE BOOKS"
+    ],
+    "at": 27.6
+   },
+   "Keyword": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "3D UI|3D books|eBooks|electronic publishing|sensemaking",
+     "Book reviews,Energy harvesting,,",
+     "Keywords: IPO; Public offering; Book building; Underpricing; Partial adjustment",
+     "Keywords: History system, bookmarks, web browsers.",
+     "Bookmark organization; Document clustering; Information retrieval"
+    ],
+    "at": 38.2
+   }
+  },
+  "failed_columns": [],
+  "calls": 16,
+  "calls_by_tool": {
+   "get_data": 1,
+   "compute_data_count": 4,
+   "select_data_contains": 11
+  },
+  "seconds": 38.2,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- Title (some values): [\"Recently Published Books\", \"COMPLETE LIST OF PUBLISHED BOOKS TEACHER REFERENCE BOOKS\"]\n- Keyword (some values): [\"3D UI|3D books|eBooks|electronic publishing|sensemaking\", \"Book reviews,Energy harvesting,,\", \"Keywords: IPO; Public offering; Book building; Underpricing; Partial adjustment\", \"Keywords: History system, bookmarks, web browsers.\", \"Bookmark organization; Document clustering; Information retrieval\"]\n",
+  "seconds_with_start": 63.0
+ },
+ {
+  "domain": "beer_factory",
+  "uuid": "a823e527d383-640fed4063ec",
+  "query": "State the coordinate of Sac State American River Courtyard.",
+  "style": "SEL",
+  "rows": 3,
+  "text_columns": 4,
+  "complete": true,
+  "columns": {
+   "location_LocationName": {
+    "kind": "all",
+    "words": 5,
+    "values": [
+     "LOST",
+     "Sac State American River Courtyard",
+     "Sac State Union"
+    ],
+    "at": 0.0
+   },
+   "location_StreetAddress": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "6000 J St"
+    ],
+    "at": 0.0
+   },
+   "location_City": {
+    "kind": "all",
+    "words": 1,
+    "values": [
+     "Sacramento"
+    ],
+    "at": 0.0
+   },
+   "location_State": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "CA"
+    ],
+    "at": 0.0
+   }
+  },
+  "failed_columns": [],
+  "calls": 5,
+  "calls_by_tool": {
+   "get_data": 1,
+   "compute_data_count": 4
+  },
+  "seconds": 0.0,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- location_LocationName (all values): [\"LOST\", \"Sac State American River Courtyard\", \"Sac State Union\"]\n- location_StreetAddress (all values): [\"6000 J St\"]\n- location_City (all values): [\"Sacramento\"]\n- location_State (all values): [\"CA\"]\n",
+  "seconds_with_start": 16.7
+ },
+ {
+  "domain": "bike_share_1",
+  "uuid": "10050cfaf017-e0a24798f9e8",
+  "query": "Please list bikes id were used in trips which start station were installed in 2013.",
+  "style": "SEL",
+  "rows": 647906,
+  "text_columns": 8,
+  "complete": false,
+  "columns": {
+   "trip_start_date": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "8/29/2013 9:08",
+     "8/29/2013 9:24",
+     "8/29/2013 9:25",
+     "8/29/2013 9:31",
+     "8/29/2013 9:35"
+    ],
+    "at": 19.1
+   },
+   "trip_start_station_name": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Palo Alto Caltrain Station",
+     "San Antonio Caltrain Station",
+     "Redwood City Caltrain Station",
+     "Mountain View Caltrain Station",
+     "California Ave Caltrain Station"
+    ],
+    "at": 30.5
+   },
+   "trip_end_date": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "8/29/2013 9:11",
+     "8/29/2013 9:42",
+     "8/29/2013 9:43",
+     "8/29/2013 9:52",
+     "8/29/2013 9:49"
+    ],
+    "at": 48.8
+   },
+   "trip_end_station_name": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Palo Alto Caltrain Station",
+     "San Antonio Caltrain Station",
+     "Redwood City Caltrain Station",
+     "Mountain View Caltrain Station",
+     "California Ave Caltrain Station"
+    ],
+    "at": 59.4
+   }
+  },
+  "failed_columns": [],
+  "calls": 35,
+  "calls_by_tool": {
+   "get_data": 1,
+   "compute_data_count": 9,
+   "select_data_contains": 25
+  },
+  "seconds": 60.0,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- trip_start_date (some values): [\"8/29/2013 9:08\", \"8/29/2013 9:24\", \"8/29/2013 9:25\", \"8/29/2013 9:31\", \"8/29/2013 9:35\"]\n- trip_start_station_name (some values): [\"Palo Alto Caltrain Station\", \"San Antonio Caltrain Station\", \"Redwood City Caltrain Station\", \"Mountain View Caltrain Station\", \"California Ave Caltrain Station\"]\n- trip_end_date (some values): [\"8/29/2013 9:11\", \"8/29/2013 9:42\", \"8/29/2013 9:43\", \"8/29/2013 9:52\", \"8/29/2013 9:49\"]\n- trip_end_station_name (some values): [\"Palo Alto Caltrain Station\", \"San Antonio Caltrain Station\", \"Redwood City Caltrain Station\", \"Mountain View Caltrain Station\", \"California Ave Caltrain Station\"]\n",
+  "seconds_with_start": 100.7
+ },
+ {
+  "domain": "book_publishing_company",
+  "uuid": "5661cd917583-3db42fe063eb",
+  "query": "Among all employees, who have job level greater than 200. State the employee name and job description.",
+  "style": "SEL",
+  "rows": 43,
+  "text_columns": 7,
+  "complete": true,
+  "columns": {},
+  "failed_columns": [],
+  "calls": 15,
+  "calls_by_tool": {
+   "get_data": 1,
+   "compute_data_count": 7,
+   "select_data_contains": 7
+  },
+  "seconds": 0.2,
+  "text": "",
+  "seconds_with_start": 10.3
+ },
+ {
+  "domain": "books",
+  "uuid": "6e317bcd6839-8f174b8bf941",
+  "query": "How many books were ordered in the last month of the year 2020?",
+  "style": "SLOT",
+  "rows": 7550,
+  "text_columns": 1,
+  "complete": true,
+  "columns": {
+   "order_date": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "2020-08-16 17:26:41",
+     "2020-08-16 13:23:20",
+     "2020-10-26 12:04:55",
+     "2020-10-20 22:34:10",
+     "2020-08-28 20:21:07"
+    ],
+    "at": 0.1
+   }
+  },
+  "failed_columns": [],
+  "calls": 9,
+  "calls_by_tool": {
+   "get_data": 1,
+   "retrieve_data": 1,
+   "filter_data": 7
+  },
+  "seconds": 0.1,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- order_date (some values): [\"2020-08-16 17:26:41\", \"2020-08-16 13:23:20\", \"2020-10-26 12:04:55\", \"2020-10-20 22:34:10\", \"2020-08-28 20:21:07\"]\n",
+  "seconds_with_start": 9.6
+ },
+ {
+  "domain": "cars",
+  "uuid": "1f58b1e965af-29698d7878a1",
+  "query": "Show the origin country of Chevrolet Malibu.",
+  "style": "SEL",
+  "rows": 692,
+  "text_columns": 2,
+  "complete": true,
+  "columns": {
+   "data_car_name": {
+    "kind": "close",
+    "words": 2,
+    "values": [
+     "chevrolet malibu",
+     "chevrolet malibu classic (sw)"
+    ],
+    "at": 0.1
+   },
+   "country_country": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "USA",
+     "Japan",
+     "Europe"
+    ],
+    "at": 0.2
+   }
+  },
+  "failed_columns": [],
+  "calls": 14,
+  "calls_by_tool": {
+   "get_data": 1,
+   "compute_data_count": 3,
+   "select_data_contains": 10
+  },
+  "seconds": 0.2,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- data_car_name (some values): [\"chevrolet malibu\", \"chevrolet malibu classic (sw)\"]\n- country_country (all values): [\"USA\", \"Japan\", \"Europe\"]\n",
+  "seconds_with_start": 8.3
+ },
+ {
+  "domain": "codebase_comments",
+  "uuid": "1960f609e439-e2b0d07a9c7c",
+  "query": "How many solutions are in \"https://github.com/derickbailey/presentations-and-training.git\"?",
+  "style": "SEL",
+  "rows": 338087,
+  "text_columns": 2,
+  "complete": true,
+  "columns": {
+   "Repo_Url": {
+    "kind": "close",
+    "words": 9,
+    "values": [
+     "https://github.com/derickbailey/presentations-and-training.git"
+    ],
+    "at": 2.5
+   },
+   "Solution_Path": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "mokhan_mars.rover\\solution.sln",
+     "stgwilli_SimIoc\\src\\Solution.sln",
+     "mokhan_gorilla.commons\\solution.sln",
+     "ferventcoder_developwithpassion.bdd\\solution.sln",
+     "EntropyZero_deltaRunner\\deltaRunner Solution.sln"
+    ],
+    "at": 5.5
+   }
+  },
+  "failed_columns": [],
+  "calls": 15,
+  "calls_by_tool": {
+   "get_data": 1,
+   "compute_data_count": 4,
+   "select_data_contains": 10
+  },
+  "seconds": 5.5,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- Repo_Url (some values): [\"https://github.com/derickbailey/presentations-and-training.git\"]\n- Solution_Path (some values): [\"mokhan_mars.rover\\\\solution.sln\", \"stgwilli_SimIoc\\\\src\\\\Solution.sln\", \"mokhan_gorilla.commons\\\\solution.sln\", \"ferventcoder_developwithpassion.bdd\\\\solution.sln\", \"EntropyZero_deltaRunner\\\\deltaRunner Solution.sln\"]\n",
+  "seconds_with_start": 19.5
+ },
+ {
+  "domain": "coinmarketcap",
+  "uuid": "06e387dae8db-15002c39ae40",
+  "query": "List the names of coins that cannot be traded in 2014.",
+  "style": "SLOT",
+  "rows": 8927,
+  "text_columns": 13,
+  "complete": true,
+  "columns": {
+   "name": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Coino",
+     "Coin2",
+     "CoinoUSD",
+     "42-coin",
+     "66 Coin"
+    ],
+    "at": 0.3
+   },
+   "slug": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "coin",
+     "coino",
+     "coin2",
+     "42-coin",
+     "66-coin"
+    ],
+    "at": 0.5
+   },
+   "symbol": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "COIN",
+     "$COIN"
+    ],
+    "at": 0.6
+   },
+   "status": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "active",
+     "untracked",
+     "inactive",
+     "extinct"
+    ],
+    "at": 0.6
+   },
+   "category": {
+    "kind": "all",
+    "words": 1,
+    "values": [
+     "coin",
+     "token"
+    ],
+    "at": 0.6
+   },
+   "description": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "FCKBanksCoin describes itself as a protest coin.",
+     "## **What Is Bitcoin (BTC)?**\\n\\nBitcoin is a decentralized cryptocurrency originally described in a 2008 [whitepaper](https://coinmarketcap.com/alexandria/glossary/whitepaper) by a person, or group of people, using the alias [Satoshi Nakamoto](https://co",
+     "Ixcoin (IXC) is a cryptocurrency . Ixcoin has a current supply of 21,189,333.00000002. The last known price of Ixcoin is 0.6317621 USD and is up 6.35 over the last 24 hours. It is currently trading on 2 active market(s) with $3,646.14 traded over the last",
+     "## What Is Dimecoin (DIME)? \\n\\nDimecoin (DIME) is a [digital currency](https://coinmarketcap.com/alexandria/glossary/digital-currency) which aims to bridge the gap between traditional fiat and blockchain technology. First launched in December 2013, Dimec",
+     "Launched in 2014, Aricoin aims to make cryptocurrency simple for the public. Aricoin announced new features in 2020 that were designed to offer an easy gateway into digital currency, allowing the tipping of any social media user or website with just a use"
+    ],
+    "at": 1.2
+   },
+   "subreddit": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Coinvest",
+     "Coinbig",
+     "CoinDeal",
+     "coinloan",
+     "mtt-coin"
+    ],
+    "at": 1.4
+   },
+   "notice": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "CoinMeet has upgraded MEE to MEET. For more information please navigate here: https://twitter.com/CoinMeetCoin/status/981498554681245696",
+     "ARNX is previously known as ARN: https://coinmarketcap.com/currencies/aeron/. The migration: https://i.aeron.aero/migrate",
+     "TIPS has undergone a [swap](https://bitcointalk.org/index.php?topic=5137508.0) to [Fedora Gold](https://coinmarketcap.com/currencies/fedora-gold) (FED).",
+     "Jibrel Network has undergone a swap with a ratio of 10 JNT to 1 SLICE (10:1). [Check SLICE page for market data.](https://coinmarketcap.com/currencies/tranche-finance/)",
+     "For details on the upgrade from Flexacoin (FXC) to Amp (AMP), please click [here](https://flexacoin.org).\\nVisit AMP coin page [here](https://coinmarketcap.com/currencies/amp/)"
+    ],
+    "at": 1.6
+   },
+   "tags": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "defi, asset-backed-coin",
+     "mineable, pow, scrypt, coinbase-ventures-portfolio",
+     "polychain-capital-portfolio, coinfund-portfolio, kinetic-capital",
+     "platform, enterprise-solutions, state-channels, coinbase-ventures-portfolio, binance-launchpad, binance-labs-portfolio",
+     "store-of-value, defi, stablecoin, stablecoin-asset-backed, coinbase-ventures-portfolio, arrington-xrp-capital, dcg-portfolio"
+    ],
+    "at": 1.8
+   },
+   "tag_names": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "DeFi, Asset Backed Coin",
+     "Mineable, PoW, Scrypt, Coinbase Ventures Portfolio",
+     "Polychain Capital Portfolio, Coinfund Portfolio, Kinetic Capital",
+     "Platform, Enterprise solutions, State channels, Coinbase Ventures Portfolio, Binance Launchpad, Binance Labs Portfolio",
+     "Three Arrows Capital Portfolio, CMS Holdings Portfolio, Coinfund Portfolio, LedgerPrime Portfolio, Alameda Research Portfolio"
+    ],
+    "at": 2.1
+   },
+   "website": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "http://42-coin.org/",
+     "http://hot-coin.org/",
+     "http://game-coin.org/",
+     "http://tesla-coin.com/",
+     "http://anime-coin.com/"
+    ],
+    "at": 2.4
+   },
+   "date_added": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "2014-08-26T00:00:00.000Z",
+     "2014-01-06T00:00:00.000Z",
+     "2014-01-16T00:00:00.000Z",
+     "2014-01-14T00:00:00.000Z",
+     "2014-01-20T00:00:00.000Z"
+    ],
+    "at": 2.5
+   }
+  },
+  "failed_columns": [],
+  "calls": 80,
+  "calls_by_tool": {
+   "get_data": 1,
+   "retrieve_data": 13,
+   "filter_data": 66
+  },
+  "seconds": 2.6,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- status (all values): [\"active\", \"untracked\", \"inactive\", \"extinct\"]\n- category (all values): [\"coin\", \"token\"]\n- name (some values): [\"Coino\", \"Coin2\", \"CoinoUSD\", \"42-coin\", \"66 Coin\"]\n- slug (some values): [\"coin\", \"coino\", \"coin2\", \"42-coin\", \"66-coin\"]\n- symbol (some values): [\"COIN\", \"$COIN\"]\n- description (some values): [\"FCKBanksCoin describes itself as a protest coin.\"]\n- subreddit (some values): [\"Coinvest\", \"Coinbig\", \"CoinDeal\", \"coinloan\", \"mtt-coin\"]\n- notice (some values): [\"CoinMeet has upgraded MEE to MEET. For more information please navigate here: https://twitter.com/CoinMeetCoin/status/981498554681245696\", \"ARNX is previously known as ARN: https://coinmarketcap.com/currencies/aeron/. The migration: https://i.aeron.aero/migrate\"]\n- tags (some values): [\"defi, asset-backed-coin\", \"mineable, pow, scrypt, coinbase-ventures-portfolio\", \"polychain-capital-portfolio, coinfund-portfolio, kinetic-capital\", \"platform, enterprise-solutions, state-channels, coinbase-ventures-portfolio, binance-launchpad, binance-labs-portfolio\", \"store-of-value, defi, stablecoin, stablecoin-asset-backed, coinbase-ventures-portfolio, arrington-xrp-capital, dcg-portfolio\"]\n- tag_names (some values): [\"DeFi, Asset Backed Coin\", \"Mineable, PoW, Scrypt, Coinbase Ventures Portfolio\", \"Polychain Capital Portfolio, Coinfund Portfolio, Kinetic Capital\", \"Platform, Enterprise solutions, State channels, Coinbase Ventures Portfolio, Binance Launchpad, Binance Labs Portfolio\", \"Three Arrows Capital Portfolio, CMS Holdings Portfolio, Coinfund Portfolio, LedgerPrime Portfolio, Alameda Research Portfolio\"]\n- website (some values): [\"http://42-coin.org/\", \"http://hot-coin.org/\", \"http://game-coin.org/\", \"http://tesla-coin.com/\", \"http://anime-coin.com/\"]\n- date_added (some values): [\"2014-08-26T00:00:00.000Z\", \"2014-01-06T00:00:00.000Z\", \"2014-01-16T00:00:00.000Z\", \"2014-01-14T00:00:00.000Z\", \"2014-01-20T00:00:00.000Z\"]\n",
+  "seconds_with_start": 11.9
+ },
+ {
+  "domain": "computer_student",
+  "uuid": "39a28b2592a2-c089830d9f27",
+  "query": "List all the course IDs for professional or master/graduate courses.",
+  "style": "SLOT",
+  "rows": 132,
+  "text_columns": 1,
+  "complete": true,
+  "columns": {
+   "courseLevel": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "Level_500",
+     "Level_300",
+     "Level_400"
+    ],
+    "at": 0.0
+   }
+  },
+  "failed_columns": [],
+  "calls": 2,
+  "calls_by_tool": {
+   "get_data": 1,
+   "retrieve_data": 1
+  },
+  "seconds": 0.0,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- courseLevel (all values): [\"Level_500\", \"Level_300\", \"Level_400\"]\n",
+  "seconds_with_start": 12.6
+ },
+ {
+  "domain": "disney",
+  "uuid": "34a533dfd727-1bd5ad982571",
+  "query": "How many horror movies are there?",
+  "style": "SEL",
+  "rows": 579,
+  "text_columns": 6,
+  "complete": true,
+  "columns": {
+   "movie_title": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "A Goofy Movie",
+     "Doug's 1st Movie",
+     "The Tigger Movie",
+     "Piglet's Big Movie",
+     "X Games 3D: The Movie"
+    ],
+    "at": 0.1
+   },
+   "genre": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Horror"
+    ],
+    "at": 0.3
+   }
+  },
+  "failed_columns": [],
+  "calls": 23,
+  "calls_by_tool": {
+   "get_data": 1,
+   "compute_data_count": 8,
+   "select_data_contains": 14
+  },
+  "seconds": 0.6,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- movie_title (some values): [\"A Goofy Movie\", \"Doug's 1st Movie\", \"The Tigger Movie\", \"Piglet's Big Movie\", \"X Games 3D: The Movie\"]\n- genre (some values): [\"Horror\"]\n",
+  "seconds_with_start": 10.6
+ },
+ {
+  "domain": "european_football_1",
+  "uuid": "6d05804bb8d7-ce9c739adff4",
+  "query": "What's the name of the football division in the Netherlands?",
+  "style": "SLOT",
+  "rows": 21,
+  "text_columns": 3,
+  "complete": true,
+  "columns": {
+   "name": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Division 1A"
+    ],
+    "at": 0.0
+   },
+   "country": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Netherlands"
+    ],
+    "at": 0.1
+   }
+  },
+  "failed_columns": [],
+  "calls": 7,
+  "calls_by_tool": {
+   "get_data": 1,
+   "retrieve_data": 3,
+   "filter_data": 3
+  },
+  "seconds": 0.1,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- name (some values): [\"Division 1A\"]\n- country (some values): [\"Netherlands\"]\n",
+  "seconds_with_start": 9.2
+ },
+ {
+  "domain": "law_episode",
+  "uuid": "e71440999ce8-0cabbb1b3885",
+  "query": "Who was the nominee playing the role of Katrina Ludlow in the Law & Order series?",
+  "style": "SLOT",
+  "rows": 21,
+  "text_columns": 16,
+  "complete": true,
+  "columns": {
+   "Award_organization": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "International Monitor Awards",
+     "Primetime Emmy Awards",
+     "American Bar Association Silver Gavel Awards for Media and the Arts",
+     "Edgar Allan Poe Awards"
+    ],
+    "at": 0.0
+   },
+   "Award_award_category": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "Monitor",
+     "Primetime Emmy",
+     "Silver Gavel Award",
+     "Edgar"
+    ],
+    "at": 0.1
+   },
+   "Award_award": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Outstanding Costume Design for a Series",
+     "Outstanding Directing for a Drama Series",
+     "Outstanding Guest Actress in a Drama Series",
+     "Outstanding Sound Mixing for a Drama Series",
+     "Film Originated Television Series - Best Achievement"
+    ],
+    "at": 0.1
+   },
+   "Award_series": {
+    "kind": "all",
+    "words": 1,
+    "values": [
+     "Law and Order"
+    ],
+    "at": 0.1
+   },
+   "Award_role": {
+    "kind": "close",
+    "words": 2,
+    "values": [
+     "Katrina Ludlow"
+    ],
+    "at": 0.2
+   },
+   "Award_result": {
+    "kind": "all",
+    "words": 1,
+    "values": [
+     "Winner",
+     "Nominee"
+    ],
+    "at": 0.2
+   },
+   "Person_birthdate": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "1946-12-20",
+     "1930-01-15",
+     "1954-02-09",
+     "1967-10-28"
+    ],
+    "at": 0.3
+   },
+   "Person_birth_name": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "Richard A. Wolf",
+     "Rene Chenevert Balcer",
+     "Julia Fiona Roberts",
+     "William M. Nicholson"
+    ],
+    "at": 0.4
+   },
+   "Person_birth_place": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "New York City",
+     "Harrisburg",
+     "Montreal",
+     "Smyrna"
+    ],
+    "at": 0.4
+   },
+   "Person_birth_region": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "New York",
+     "Pennsylvania",
+     "Quebec",
+     "Georgia"
+    ],
+    "at": 0.5
+   },
+   "Person_birth_country": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "USA",
+     "Canada"
+    ],
+    "at": 0.5
+   },
+   "Person_nickname": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "Ed",
+     "Jules",
+     "Gus"
+    ],
+    "at": 0.5
+   }
+  },
+  "failed_columns": [],
+  "calls": 31,
+  "calls_by_tool": {
+   "get_data": 1,
+   "retrieve_data": 16,
+   "filter_data": 14
+  },
+  "seconds": 0.5,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- Award_role (some values): [\"Katrina Ludlow\"]\n- Award_organization (all values): [\"International Monitor Awards\", \"Primetime Emmy Awards\", \"American Bar Association Silver Gavel Awards for Media and the Arts\", \"Edgar Allan Poe Awards\"]\n- Award_award_category (all values): [\"Monitor\", \"Primetime Emmy\", \"Silver Gavel Award\", \"Edgar\"]\n- Award_series (all values): [\"Law and Order\"]\n- Award_result (all values): [\"Winner\", \"Nominee\"]\n- Person_birthdate (all values): [\"1946-12-20\", \"1930-01-15\", \"1954-02-09\", \"1967-10-28\"]\n- Person_birth_name (all values): [\"Richard A. Wolf\", \"Rene Chenevert Balcer\", \"Julia Fiona Roberts\", \"William M. Nicholson\"]\n- Person_birth_place (all values): [\"New York City\", \"Harrisburg\", \"Montreal\", \"Smyrna\"]\n- Person_birth_region (all values): [\"New York\", \"Pennsylvania\", \"Quebec\", \"Georgia\"]\n- Person_birth_country (all values): [\"USA\", \"Canada\"]\n- Person_nickname (all values): [\"Ed\", \"Jules\", \"Gus\"]\n- Award_award (some values): [\"Outstanding Costume Design for a Series\", \"Outstanding Directing for a Drama Series\", \"Outstanding Guest Actress in a Drama Series\", \"Outstanding Sound Mixing for a Drama Series\", \"Film Originated Television Series - Best Achievement\"]\n",
+  "seconds_with_start": 9.1
+ },
+ {
+  "domain": "menu",
+  "uuid": "398991009da1-46b627593b44",
+  "query": "What is the page count for menu with page ID of 130?",
+  "style": "SLOT",
+  "rows": 61030,
+  "text_columns": 18,
+  "complete": true,
+  "columns": {
+   "Menu_sponsor": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Menu, Palace Hotel",
+     "IDAN-HA HOTEL",
+     "Dinner Menu, S.S. Vaderland",
+     "U.S.M.S. Philadelphia, Menu.",
+     "THE IDEALA CLUB"
+    ],
+    "at": 0.2
+   },
+   "Menu_event": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "MENU",
+     "DAILY MENU",
+     "LUNCH MENU",
+     "DINNER MENU",
+     "DAILY MENUS"
+    ],
+    "at": 0.4
+   },
+   "Menu_place": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "130 BROADWAY, NEW YORK",
+     "ST. LOUIS, [MO] MENU SAYS U.S.A.",
+     "130 BROADWAY, [NEW YORK]",
+     "SODA SPRINGS, ID",
+     "130 BROADWAY, 440 BWAY, NEW YORK"
+    ],
+    "at": 0.6
+   },
+   "Menu_physical_description": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "8 PAGE BOOKLET;COL;4.5X9;",
+     "BOOKLET;12 PAGES;4.5 X 5.75;",
+     "2 SEPARATE PAGES, 6 X 10 & 6 X 11;",
+     "4 PAGE BOOKLET;ILLUS COVER;6.25 X 9;",
+     "CARD;ENGRAVED MENU IN FRENCH;4 X 6.5;"
+    ],
+    "at": 0.7
+   },
+   "Menu_occasion": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "CAFE MENU",
+     "DAILY MENU",
+     "DAILY MENU;",
+     "DINNER MENU",
+     "MONDAY MENU;"
+    ],
+    "at": 0.9
+   },
+   "Menu_notes": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "HOTEL CREST IN BLUE; PRICED MENU;",
+     "ITEMS ON MENU ARE NUMBERED; FLAG LOGO;",
+     "MENU TYPED IN ENGLISH; ORNAMENTAL BORDER;",
+     "A LA CARTE MENU; HOTEL SEAL AT TOP OF MENU;",
+     "A LA CARTE DU JOUR; HOTEL SEAL AT TOP OF MENU;"
+    ],
+    "at": 1.1
+   },
+   "Menu_call_number": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "1901-130",
+     "1894-130",
+     "189L-130",
+     "1892-130",
+     "1900-130"
+    ],
+    "at": 1.3
+   },
+   "Menu_location": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Menu, Palace Hotel",
+     "Idan Ha Hotel",
+     "Dinner Menu, S.S. Vaderland",
+     "U.S.M.S. Philadelphia, Menu.",
+     "The Ideala Club"
+    ],
+    "at": 1.7
+   },
+   "Menu_status": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "complete"
+    ],
+    "at": 1.9
+   },
+   "MenuPage_uuid": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "a4ceabf2-1302-a128-e040-e00a18065c26",
+     "a4ceabf2-1303-a128-e040-e00a18065c26",
+     "a4ceabf2-1304-a128-e040-e00a18065c26"
+    ],
+    "at": 2.3
+   }
+  },
+  "failed_columns": [],
+  "calls": 79,
+  "calls_by_tool": {
+   "get_data": 1,
+   "retrieve_data": 18,
+   "filter_data": 60
+  },
+  "seconds": 2.3,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- Menu_status (all values): [\"complete\"]\n- Menu_sponsor (some values): [\"Menu, Palace Hotel\", \"IDAN-HA HOTEL\", \"Dinner Menu, S.S. Vaderland\", \"U.S.M.S. Philadelphia, Menu.\", \"THE IDEALA CLUB\"]\n- Menu_event (some values): [\"MENU\", \"DAILY MENU\", \"LUNCH MENU\", \"DINNER MENU\", \"DAILY MENUS\"]\n- Menu_place (some values): [\"130 BROADWAY, NEW YORK\", \"ST. LOUIS, [MO] MENU SAYS U.S.A.\", \"130 BROADWAY, [NEW YORK]\", \"SODA SPRINGS, ID\", \"130 BROADWAY, 440 BWAY, NEW YORK\"]\n- Menu_physical_description (some values): [\"8 PAGE BOOKLET;COL;4.5X9;\", \"BOOKLET;12 PAGES;4.5 X 5.75;\", \"2 SEPARATE PAGES, 6 X 10 & 6 X 11;\", \"4 PAGE BOOKLET;ILLUS COVER;6.25 X 9;\", \"CARD;ENGRAVED MENU IN FRENCH;4 X 6.5;\"]\n- Menu_occasion (some values): [\"CAFE MENU\", \"DAILY MENU\", \"DAILY MENU;\", \"DINNER MENU\", \"MONDAY MENU;\"]\n- Menu_notes (some values): [\"HOTEL CREST IN BLUE; PRICED MENU;\", \"ITEMS ON MENU ARE NUMBERED; FLAG LOGO;\", \"MENU TYPED IN ENGLISH; ORNAMENTAL BORDER;\", \"A LA CARTE MENU; HOTEL SEAL AT TOP OF MENU;\", \"A LA CARTE DU JOUR; HOTEL SEAL AT TOP OF MENU;\"]\n- Menu_call_number (some values): [\"1901-130\", \"1894-130\", \"189L-130\", \"1892-130\", \"1900-130\"]\n- Menu_location (some values): [\"Menu, Palace Hotel\", \"Idan Ha Hotel\", \"Dinner Menu, S.S. Vaderland\", \"U.S.M.S. Philadelphia, Menu.\", \"The Ideala Club\"]\n- MenuPage_uuid (some values): [\"a4ceabf2-1302-a128-e040-e00a18065c26\", \"a4ceabf2-1303-a128-e040-e00a18065c26\", \"a4ceabf2-1304-a128-e040-e00a18065c26\"]\n",
+  "seconds_with_start": 13.2
+ },
+ {
+  "domain": "mondial_geo",
+  "uuid": "55b7e50368aa-a06e76a0726d",
+  "query": "Which two countries have the border in length of 803 km? Give the full names of the countries.",
+  "style": "SLOT",
+  "rows": 320,
+  "text_columns": 10,
+  "complete": true,
+  "columns": {},
+  "failed_columns": [],
+  "calls": 21,
+  "calls_by_tool": {
+   "get_data": 1,
+   "retrieve_data": 10,
+   "filter_data": 10
+  },
+  "seconds": 0.2,
+  "text": "",
+  "seconds_with_start": 8.4
+ },
+ {
+  "domain": "music_tracker",
+  "uuid": "afabd538bbfe-b95775431438",
+  "query": "Please list the releases that have been downloaded for more than 20000 times.",
+  "style": "SLOT",
+  "rows": 75719,
+  "text_columns": 3,
+  "complete": true,
+  "columns": {
+   "groupName": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "times up",
+     "time machine",
+     "this is an e.p. release",
+     "our time has come!",
+     "it&#39;s tee time"
+    ],
+    "at": 0.4
+   },
+   "artist": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "time",
+     "time crisis",
+     "radio 200000",
+     "time zone",
+     "three times dope"
+    ],
+    "at": 0.7
+   }
+  },
+  "failed_columns": [],
+  "calls": 19,
+  "calls_by_tool": {
+   "get_data": 1,
+   "retrieve_data": 3,
+   "filter_data": 15
+  },
+  "seconds": 0.7,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- groupName (some values): [\"times up\", \"time machine\", \"this is an e.p. release\", \"our time has come!\", \"it&#39;s tee time\"]\n- artist (some values): [\"time\", \"time crisis\", \"radio 200000\", \"time zone\", \"three times dope\"]\n",
+  "seconds_with_start": 12.7
+ },
+ {
+  "domain": "olympics",
+  "uuid": "5caddc4c49de-95b66cea17d7",
+  "query": "How many gold medals were given to the winners in the Ice Hockey Men's Ice Hockey event?",
+  "style": "SEL",
+  "rows": 260971,
+  "text_columns": 1,
+  "complete": true,
+  "columns": {
+   "event_event_name": {
+    "kind": "close",
+    "words": 3,
+    "values": [
+     "Ice Hockey Men's Ice Hockey"
+    ],
+    "at": 7.7
+   }
+  },
+  "failed_columns": [],
+  "calls": 12,
+  "calls_by_tool": {
+   "get_data": 1,
+   "compute_data_count": 2,
+   "select_data_contains": 9
+  },
+  "seconds": 7.7,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- event_event_name (some values): [\"Ice Hockey Men's Ice Hockey\"]\n",
+  "seconds_with_start": 19.0
+ },
+ {
+  "domain": "restaurant",
+  "uuid": "ee275d64dafc-2507f0fbbcca",
+  "query": "Calculate the average rating of reviews for restaurants in Santa Cruz County.",
+  "style": "SLOT",
+  "rows": 9590,
+  "text_columns": 6,
+  "complete": true,
+  "columns": {
+   "geographic_city": {
+    "kind": "close",
+    "words": 2,
+    "values": [
+     "santa cruz"
+    ],
+    "at": 0.0
+   },
+   "geographic_county": {
+    "kind": "close",
+    "words": 3,
+    "values": [
+     "santa cruz county"
+    ],
+    "at": 0.1
+   },
+   "generalinfo_label": {
+    "kind": "close",
+    "words": 2,
+    "values": [
+     "hobee's santa cruz",
+     "taqueria santa cruz",
+     "santa cruz brewing company",
+     "georgianas cafe santa cruz",
+     "little caesar's santa cruz"
+    ],
+    "at": 0.4
+   },
+   "generalinfo_city": {
+    "kind": "close",
+    "words": 2,
+    "values": [
+     "santa cruz"
+    ],
+    "at": 0.5
+   }
+  },
+  "failed_columns": [],
+  "calls": 29,
+  "calls_by_tool": {
+   "get_data": 1,
+   "retrieve_data": 6,
+   "filter_data": 22
+  },
+  "seconds": 0.5,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- geographic_county (some values): [\"santa cruz county\"]\n- geographic_city (some values): [\"santa cruz\"]\n- generalinfo_label (some values): [\"hobee's santa cruz\", \"taqueria santa cruz\", \"santa cruz brewing company\", \"georgianas cafe santa cruz\", \"little caesar's santa cruz\"]\n- generalinfo_city (some values): [\"santa cruz\"]\n",
+  "seconds_with_start": 10.4
+ },
+ {
+  "domain": "shakespeare",
+  "uuid": "ac8f8d8803cd-ff24d176e3af",
+  "query": "List the scene numbers involving the character named Sir Toby Belch in the Twelfth Night.",
+  "style": "SEL",
+  "rows": 35126,
+  "text_columns": 8,
+  "complete": true,
+  "columns": {
+   "works_Title": {
+    "kind": "close",
+    "words": 2,
+    "values": [
+     "Twelfth Night"
+    ],
+    "at": 0.4
+   },
+   "works_LongTitle": {
+    "kind": "close",
+    "words": 2,
+    "values": [
+     "Twelfth Night, Or What You Will"
+    ],
+    "at": 1.0
+   },
+   "works_GenreType": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "Comedy",
+     "Tragedy",
+     "History",
+     "Poem",
+     "Sonnet"
+    ],
+    "at": 1.9
+   },
+   "paragraphs_PlainText": {
+    "kind": "close",
+    "words": 3,
+    "values": [
+     "[Enter SIR TOBY BELCH]",
+     "[Enter SIR TOBY BELCH and MARIA]",
+     "[Exeunt SIR TOBY BELCH and MARIA]",
+     "[Re-enter SIR TOBY BELCH and FABIAN]",
+     "[Enter SIR TOBY BELCH and SIR ANDREW]"
+    ],
+    "at": 5.2
+   },
+   "characters_CharName": {
+    "kind": "close",
+    "words": 3,
+    "values": [
+     "Sir Toby Belch"
+    ],
+    "at": 5.6
+   },
+   "characters_Abbrev": {
+    "kind": "close",
+    "words": 3,
+    "values": [
+     "SIR TOBY BELCH"
+    ],
+    "at": 6.1
+   },
+   "characters_Description": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Sir John Falstaff",
+     "wife to Sir Robert Faulconbridge",
+     "son of Sir Robert Faulconbridge",
+     "son of Sir Rowland de Boys",
+     "brother to Sir Humphrey Stafford"
+    ],
+    "at": 6.7
+   }
+  },
+  "failed_columns": [],
+  "calls": 62,
+  "calls_by_tool": {
+   "get_data": 1,
+   "compute_data_count": 14,
+   "select_data_contains": 47
+  },
+  "seconds": 6.7,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- paragraphs_PlainText (some values): [\"[Enter SIR TOBY BELCH]\", \"[Enter SIR TOBY BELCH and MARIA]\", \"[Exeunt SIR TOBY BELCH and MARIA]\", \"[Re-enter SIR TOBY BELCH and FABIAN]\", \"[Enter SIR TOBY BELCH and SIR ANDREW]\"]\n- characters_CharName (some values): [\"Sir Toby Belch\"]\n- characters_Abbrev (some values): [\"SIR TOBY BELCH\"]\n- works_Title (some values): [\"Twelfth Night\"]\n- works_LongTitle (some values): [\"Twelfth Night, Or What You Will\"]\n- works_GenreType (all values): [\"Comedy\", \"Tragedy\", \"History\", \"Poem\", \"Sonnet\"]\n- characters_Description (some values): [\"Sir John Falstaff\", \"wife to Sir Robert Faulconbridge\", \"son of Sir Robert Faulconbridge\", \"son of Sir Rowland de Boys\", \"brother to Sir Humphrey Stafford\"]\n",
+  "seconds_with_start": 17.1
+ },
+ {
+  "domain": "soccer_2016",
+  "uuid": "fe971e7f850a-7ea21d155f66",
+  "query": "Identify by their ID all the overs in which the player with ID 7 was on strike.",
+  "style": "SEL",
+  "rows": 136590,
+  "text_columns": 0,
+  "complete": true,
+  "columns": {},
+  "failed_columns": [],
+  "calls": 1,
+  "calls_by_tool": {
+   "get_data": 1
+  },
+  "seconds": 0.0,
+  "text": "",
+  "seconds_with_start": 10.6
+ },
+ {
+  "domain": "talkingdata",
+  "uuid": "35a1befb81d1-1bd0be018db0",
+  "query": "How many users belong to \"Financial Information\" category?",
+  "style": "SEL",
+  "rows": 459943,
+  "text_columns": 1,
+  "complete": true,
+  "columns": {
+   "label_categories_category": {
+    "kind": "close",
+    "words": 9,
+    "values": [
+     "Financial Information"
+    ],
+    "at": 1.7
+   }
+  },
+  "failed_columns": [],
+  "calls": 14,
+  "calls_by_tool": {
+   "get_data": 1,
+   "compute_data_count": 2,
+   "select_data_contains": 11
+  },
+  "seconds": 1.7,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- label_categories_category (some values): [\"Financial Information\"]\n",
+  "seconds_with_start": 12.6
+ },
+ {
+  "domain": "university",
+  "uuid": "adba6c0ec8a8-ed30570addcf",
+  "query": "What is the total number of ranking criteria under the ranking system called Shanghai Ranking?",
+  "style": "SLOT",
+  "rows": 21,
+  "text_columns": 2,
+  "complete": true,
+  "columns": {
+   "ranking_system_system_name": {
+    "kind": "all",
+    "words": 2,
+    "values": [
+     "Times Higher Education World University Ranking",
+     "Shanghai Ranking",
+     "Center for World University Rankings"
+    ],
+    "at": 0.0
+   },
+   "ranking_criteria_criteria_name": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Total Shanghai"
+    ],
+    "at": 0.0
+   }
+  },
+  "failed_columns": [],
+  "calls": 4,
+  "calls_by_tool": {
+   "get_data": 1,
+   "retrieve_data": 2,
+   "filter_data": 1
+  },
+  "seconds": 0.0,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- ranking_system_system_name (all values): [\"Times Higher Education World University Ranking\", \"Shanghai Ranking\", \"Center for World University Rankings\"]\n- ranking_criteria_criteria_name (some values): [\"Total Shanghai\"]\n",
+  "seconds_with_start": 9.8
+ },
+ {
+  "domain": "world",
+  "uuid": "486ea46224d1-c6678e44d30a",
+  "query": "What is the GNP of the country where district \"Entre Rios\" belongs?",
+  "style": "SEL",
+  "rows": 4079,
+  "text_columns": 11,
+  "complete": true,
+  "columns": {
+   "City_District": {
+    "kind": "close",
+    "words": 9,
+    "values": [
+     "Entre Rios"
+    ],
+    "at": 0.2
+   }
+  },
+  "failed_columns": [],
+  "calls": 27,
+  "calls_by_tool": {
+   "get_data": 1,
+   "compute_data_count": 12,
+   "select_data_contains": 14
+  },
+  "seconds": 0.6,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- City_District (some values): [\"Entre Rios\"]\n",
+  "seconds_with_start": 9.5
+ },
+ {
+  "domain": "world_development_indicators",
+  "uuid": "2ffd766bcf59-bbadd6012d19",
+  "query": "How many countries using the 1993 System of National Accounts methodology?",
+  "style": "SEL",
+  "rows": 247,
+  "text_columns": 28,
+  "complete": true,
+  "columns": {
+   "ShortName": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Heavily indebted poor countries (HIPC)",
+     "Least developed countries: UN classification"
+    ],
+    "at": 0.1
+   },
+   "TableName": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Heavily indebted poor countries (HIPC)",
+     "Least developed countries: UN classification"
+    ],
+    "at": 0.1
+   },
+   "LongName": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Heavily indebted poor countries (HIPC)",
+     "Least developed countries: UN classification"
+    ],
+    "at": 0.1
+   },
+   "SpecialNotes": {
+    "kind": "close",
+    "words": 2,
+    "values": [
+     "Fiscal year end: March 31; reporting period for national accounts data: CY.",
+     "Based on IMF data, national accounts data have been revised for 2005 onward; the new base year is 2005.",
+     "Fiscal year end: June 30; reporting period for national accounts data: FY. The new base year is 2005/06.",
+     "Fiscal year end: June 30; reporting period for national accounts data: FY. The new base year is 2001/02.",
+     "April 2013 database update: Based on IMF data, national accounts data were revised for 2000 onward; the base year changed to 2002."
+    ],
+    "at": 0.4
+   },
+   "SnaPriceValuation": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "Value added at basic prices (VAB)",
+     "",
+     "Value added at producer prices (VAP)"
+    ],
+    "at": 0.6
+   },
+   "LendingCategory": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "IDA",
+     "IBRD",
+     "",
+     "Blend"
+    ],
+    "at": 0.7
+   },
+   "OtherGroups": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "HIPC",
+     "",
+     "Euro area"
+    ],
+    "at": 0.7
+   },
+   "SystemOfNationalAccounts": {
+    "kind": "all",
+    "words": 6,
+    "values": [
+     "Country uses the 1993 System of National Accounts methodology.",
+     "Country uses the 1968 System of National Accounts methodology.",
+     "",
+     "Country uses the 2008 System of National Accounts methodology."
+    ],
+    "at": 0.8
+   },
+   "AlternativeConversionFactor": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "1993"
+    ],
+    "at": 0.9
+   },
+   "PppSurveyYear": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "",
+     "Rolling",
+     "2011",
+     "2011 (household consumption only)."
+    ],
+    "at": 0.9
+   },
+   "BalanceOfPaymentsManualInUse": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "",
+     "IMF Balance of Payments Manual, 6th edition."
+    ],
+    "at": 0.9
+   },
+   "ExternalDebtReportingStatus": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "Actual",
+     "",
+     "Preliminary",
+     "Estimate"
+    ],
+    "at": 1.0
+   },
+   "SystemOfTrade": {
+    "kind": "all",
+    "words": 1,
+    "values": [
+     "General trade system",
+     "Special trade system",
+     ""
+    ],
+    "at": 1.0
+   },
+   "GovernmentAccountingConcept": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "Consolidated central government",
+     "Budgetary central government",
+     ""
+    ],
+    "at": 1.1
+   },
+   "ImfDataDisseminationStandard": {
+    "kind": "all",
+    "words": 1,
+    "values": [
+     "General Data Dissemination System (GDDS)",
+     "",
+     "Special Data Dissemination Standard (SDDS)"
+    ],
+    "at": 1.1
+   },
+   "LatestPopulationCensus": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "1993"
+    ],
+    "at": 1.2
+   },
+   "LatestHouseholdSurvey": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "National Health Survey (NHS), 2010",
+     "National Survey of Demographic Dynamics (ENADID), 2009",
+     "National Sample Survey on Population Change (NSS), 2013"
+    ],
+    "at": 1.2
+   },
+   "SourceOfMostRecentIncomeAndExpenditureData": {
+    "kind": "close",
+    "words": 1,
+    "values": [
+     "Priority survey (PS), 1993"
+    ],
+    "at": 1.3
+   },
+   "VitalRegistrationComplete": {
+    "kind": "all",
+    "words": 0,
+    "values": [
+     "",
+     "Yes",
+     "Yes. Vital registration for Guernsey and Jersey."
+    ],
+    "at": 1.3
+   }
+  },
+  "failed_columns": [],
+  "calls": 91,
+  "calls_by_tool": {
+   "get_data": 1,
+   "compute_data_count": 36,
+   "select_data_contains": 54
+  },
+  "seconds": 1.3,
+  "text": "\nREAL COLUMN VALUES:\n- These stored values were found by comparing the question with the data. A filter needs the exact stored value, including upper and lower case.\n- They are only suggestions: some do not matter for the question.\n- SystemOfNationalAccounts (some values): [\"Country uses the 1993 System of National Accounts methodology.\", \"Country uses the 1968 System of National Accounts methodology.\", \"Country uses the 2008 System of National Accounts methodology.\"]\n- SpecialNotes (some values): [\"Fiscal year end: March 31; reporting period for national accounts data: CY.\", \"Based on IMF data, national accounts data have been revised for 2005 onward; the new base year is 2005.\", \"Fiscal year end: June 30; reporting period for national accounts data: FY. The new base year is 2005/06.\", \"Fiscal year end: June 30; reporting period for national accounts data: FY. The new base year is 2001/02.\", \"April 2013 database update: Based on IMF data, national accounts data were revised for 2000 onward; the base year changed to 2002.\"]\n- SnaPriceValuation (some values): [\"Value added at basic prices (VAB)\", \"Value added at producer prices (VAP)\"]\n- LendingCategory (some values): [\"IDA\", \"IBRD\", \"Blend\"]\n- OtherGroups (some values): [\"HIPC\", \"Euro area\"]\n- PppSurveyYear (some values): [\"Rolling\", \"2011\", \"2011 (household consumption only).\"]\n- BalanceOfPaymentsManualInUse (some values): [\"IMF Balance of Payments Manual, 6th edition.\"]\n- ExternalDebtReportingStatus (some values): [\"Actual\", \"Preliminary\", \"Estimate\"]\n- SystemOfTrade (some values): [\"General trade system\", \"Special trade system\"]\n- GovernmentAccountingConcept (some values): [\"Consolidated central government\", \"Budgetary central government\"]\n- ImfDataDisseminationStandard (some values): [\"General Data Dissemination System (GDDS)\", \"Special Data Dissemination Standard (SDDS)\"]\n- VitalRegistrationComplete (some values): [\"Yes\", \"Yes. Vital registration for Guernsey and Jersey.\"]\n- ShortName (some values): [\"Heavily indebted poor countries (HIPC)\", \"Least developed countries: UN classification\"]\n- TableName (some values): [\"Heavily indebted poor countries (HIPC)\", \"Least developed countries: UN classification\"]\n- LongName (some values): [\"Heavily indebted poor countries (HIPC)\", \"Least developed countries: UN classification\"]\n- AlternativeConversionFactor (some values): [\"1993\"]\n- LatestPopulationCensus (some values): [\"1993\"]\n- LatestHouseholdSurvey (some values): [\"National Health Survey (NHS), 2010\", \"National Survey of Demographic Dynamics (ENADID), 2009\", \"National Sample Survey on Population Change (NSS), 2013\"]\n- SourceOfMostRecentIncomeAndExpenditureData (some values): [\"Priority survey (PS), 1993\"]\n",
+  "seconds_with_start": 11.2
+ }
+]

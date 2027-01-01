@@ -1,0 +1,29 @@
+[
+  {
+    "uuid": "ee275d64dafc-2507f0fbbcca",
+    "domain": "restaurant",
+    "query": "Calculate the average rating of reviews for restaurants in Santa Cruz County.",
+    "all_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ],
+    "shortlisted_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "uuid": "ee275d64dafc-2507f0fbbcca",
+    "domain": "restaurant",
+    "status": "success",
+    "error": "",
+    "duration_s": 20.23588570999982,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "Calculate the average rating of reviews for restaurants in Santa Cruz County.",
+        "answer": "The average rating of reviews for restaurants in Santa Cruz County is approximately 2.3.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_geographic_1",
+                "key_name": "geographic_county",
+                "value": "santa cruz county",
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "filtered_geographic_1",
+                "key_name": "generalinfo_review"
+              }
+            },
+            {
+              "name": "aggregate_data",
+              "arguments": {
+                "data_label": "retrieved_generalinfo_2",
+                "aggregation_operation": "mean"
+              }
+            },
+            {
+              "name": "aggregate_data",
+              "arguments": {
+                "data_label": "retrieved_generalinfo_2",
+                "key_name": "generalinfo_review",
+                "aggregation_operation": "mean"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

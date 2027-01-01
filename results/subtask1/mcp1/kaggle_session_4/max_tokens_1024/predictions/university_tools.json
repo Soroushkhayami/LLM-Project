@@ -1,0 +1,29 @@
+[
+  {
+    "uuid": "adba6c0ec8a8-ed30570addcf",
+    "domain": "university",
+    "query": "What is the total number of ranking criteria under the ranking system called Shanghai Ranking?",
+    "all_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ],
+    "shortlisted_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "1f58b1e965af-29698d7878a1",
+    "domain": "cars",
+    "status": "success",
+    "error": "",
+    "duration_s": 22.41736134599978,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "Show the origin country of Chevrolet Malibu.",
+        "answer": "The origin country of Chevrolet Malibu is USA.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "select_data_equal_to",
+              "arguments": {
+                "data_label": "retrieved_data_1",
+                "key_name": "data_car_name",
+                "value": "chevrolet malibu"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

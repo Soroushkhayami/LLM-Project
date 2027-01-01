@@ -1,0 +1,35 @@
+[
+  {
+    "uuid": "34a533dfd727-1bd5ad982571",
+    "domain": "disney",
+    "status": "success",
+    "error": "",
+    "duration_s": 25.830554196996673,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "How many horror movies are there?",
+        "answer": "There are 6 horror movies in the given dataset.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "select_data_equal_to",
+              "arguments": {
+                "data_label": "retrieved_movie_1",
+                "key_name": "genre",
+                "value": "Horror"
+              }
+            },
+            {
+              "name": "compute_data_count",
+              "arguments": {
+                "data_label": "filtered_movie_1",
+                "key_name": "movie_title"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

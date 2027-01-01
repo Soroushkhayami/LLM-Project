@@ -1,0 +1,322 @@
+{
+  "counts": {
+    "questions": {
+      "all": 25,
+      "caught": 0,
+      "recovered": 0,
+      "kept first answer": 0,
+      "with bad arguments (a crash without this check)": 0
+    },
+    "replies": {
+      "with text calls": 0,
+      "with bad arguments": 0,
+      "repeating the same text": 0
+    },
+    "calls": {
+      "written as text": 0,
+      "broken": 0
+    }
+  },
+  "questions": [
+    {
+      "domain": "mondial_geo",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "books",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "computer_student",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "restaurant",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "coinmarketcap",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "european_football_1",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "airline",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "music_tracker",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "menu",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "law_episode",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "address",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "university",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "authors",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "world_development_indicators",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "shakespeare",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "codebase_comments",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "soccer_2016",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "talkingdata",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "book_publishing_company",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "world",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "disney",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "olympics",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "bike_share_1",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "cars",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    },
+    {
+      "domain": "beer_factory",
+      "caught": false,
+      "outcome": null,
+      "tries": 0,
+      "replies_with_text_calls": 0,
+      "calls_written_as_text": 0,
+      "broken_calls": 0,
+      "replies_with_bad_arguments": 0,
+      "replies_repeating_the_same_text": 0,
+      "problems": []
+    }
+  ]
+}

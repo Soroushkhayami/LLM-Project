@@ -1,0 +1,9311 @@
+{
+ "mcp": "2.4.0",
+ "domains": {
+  "mondial_geo": {
+   "tools": 9,
+   "wrong_names": 9,
+   "details": [
+    {
+     "tool": "aggregate_data",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "aggregation_operation",
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "filter_data",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "retrieve_data",
+     "server": [
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data",
+     "server": [
+      "data_label",
+      "key_name",
+      "operation_args",
+      "operation_type"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "operation_type"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "books": {
+   "tools": 9,
+   "wrong_names": 9,
+   "details": [
+    {
+     "tool": "aggregate_data",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "aggregation_operation",
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "filter_data",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "retrieve_data",
+     "server": [
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data",
+     "server": [
+      "data_label",
+      "key_name",
+      "operation_args",
+      "operation_type"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "operation_type"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "computer_student": {
+   "tools": 9,
+   "wrong_names": 9,
+   "details": [
+    {
+     "tool": "aggregate_data",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "aggregation_operation",
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "filter_data",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "retrieve_data",
+     "server": [
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data",
+     "server": [
+      "data_label",
+      "key_name",
+      "operation_args",
+      "operation_type"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "operation_type"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "restaurant": {
+   "tools": 9,
+   "wrong_names": 9,
+   "details": [
+    {
+     "tool": "aggregate_data",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "aggregation_operation",
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "filter_data",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "retrieve_data",
+     "server": [
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data",
+     "server": [
+      "data_label",
+      "key_name",
+      "operation_args",
+      "operation_type"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "operation_type"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "coinmarketcap": {
+   "tools": 9,
+   "wrong_names": 9,
+   "details": [
+    {
+     "tool": "aggregate_data",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "aggregation_operation",
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "filter_data",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "retrieve_data",
+     "server": [
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data",
+     "server": [
+      "data_label",
+      "key_name",
+      "operation_args",
+      "operation_type"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "operation_type"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "european_football_1": {
+   "tools": 9,
+   "wrong_names": 9,
+   "details": [
+    {
+     "tool": "aggregate_data",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "aggregation_operation",
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "filter_data",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "retrieve_data",
+     "server": [
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data",
+     "server": [
+      "data_label",
+      "key_name",
+      "operation_args",
+      "operation_type"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "operation_type"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "airline": {
+   "tools": 9,
+   "wrong_names": 9,
+   "details": [
+    {
+     "tool": "aggregate_data",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "aggregation_operation",
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "filter_data",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "retrieve_data",
+     "server": [
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data",
+     "server": [
+      "data_label",
+      "key_name",
+      "operation_args",
+      "operation_type"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "operation_type"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "music_tracker": {
+   "tools": 9,
+   "wrong_names": 9,
+   "details": [
+    {
+     "tool": "aggregate_data",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "aggregation_operation",
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "filter_data",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "retrieve_data",
+     "server": [
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data",
+     "server": [
+      "data_label",
+      "key_name",
+      "operation_args",
+      "operation_type"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "operation_type"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "menu": {
+   "tools": 9,
+   "wrong_names": 9,
+   "details": [
+    {
+     "tool": "aggregate_data",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "aggregation_operation",
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "filter_data",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "retrieve_data",
+     "server": [
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data",
+     "server": [
+      "data_label",
+      "key_name",
+      "operation_args",
+      "operation_type"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "operation_type"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "law_episode": {
+   "tools": 9,
+   "wrong_names": 9,
+   "details": [
+    {
+     "tool": "aggregate_data",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "aggregation_operation",
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "filter_data",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "retrieve_data",
+     "server": [
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data",
+     "server": [
+      "data_label",
+      "key_name",
+      "operation_args",
+      "operation_type"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "operation_type"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "address": {
+   "tools": 9,
+   "wrong_names": 9,
+   "details": [
+    {
+     "tool": "aggregate_data",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "aggregation_operation",
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "filter_data",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "retrieve_data",
+     "server": [
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data",
+     "server": [
+      "data_label",
+      "key_name",
+      "operation_args",
+      "operation_type"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "operation_type"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "university": {
+   "tools": 9,
+   "wrong_names": 9,
+   "details": [
+    {
+     "tool": "aggregate_data",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "aggregation_operation",
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "filter_data",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "retrieve_data",
+     "server": [
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data",
+     "server": [
+      "data_label",
+      "key_name",
+      "operation_args",
+      "operation_type"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "operation_type"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "authors": {
+   "tools": 26,
+   "wrong_names": 26,
+   "details": [
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_substring",
+     "server": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_absolute_value",
+     "server": [
+      "data_label",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_datetime_part",
+     "server": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "truncate",
+     "server": [
+      "n",
+      "truncate_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "n",
+      "truncate_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_not_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_contains",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_like",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_ascending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_descending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_min",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_max",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_sum",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_mean",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_count",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_std",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmin",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmax",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "world_development_indicators": {
+   "tools": 26,
+   "wrong_names": 26,
+   "details": [
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_substring",
+     "server": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_absolute_value",
+     "server": [
+      "data_label",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_datetime_part",
+     "server": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "truncate",
+     "server": [
+      "n",
+      "truncate_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "n",
+      "truncate_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_not_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_contains",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_like",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_ascending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_descending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_min",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_max",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_sum",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_mean",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_count",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_std",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmin",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmax",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "shakespeare": {
+   "tools": 26,
+   "wrong_names": 26,
+   "details": [
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_substring",
+     "server": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_absolute_value",
+     "server": [
+      "data_label",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_datetime_part",
+     "server": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "truncate",
+     "server": [
+      "n",
+      "truncate_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "n",
+      "truncate_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_not_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_contains",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_like",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_ascending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_descending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_min",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_max",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_sum",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_mean",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_count",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_std",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmin",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmax",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "codebase_comments": {
+   "tools": 26,
+   "wrong_names": 26,
+   "details": [
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_substring",
+     "server": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_absolute_value",
+     "server": [
+      "data_label",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_datetime_part",
+     "server": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "truncate",
+     "server": [
+      "n",
+      "truncate_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "n",
+      "truncate_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_not_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_contains",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_like",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_ascending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_descending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_min",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_max",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_sum",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_mean",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_count",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_std",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmin",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmax",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "soccer_2016": {
+   "tools": 26,
+   "wrong_names": 26,
+   "details": [
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_substring",
+     "server": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_absolute_value",
+     "server": [
+      "data_label",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_datetime_part",
+     "server": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "truncate",
+     "server": [
+      "n",
+      "truncate_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "n",
+      "truncate_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_not_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_contains",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_like",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_ascending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_descending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_min",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_max",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_sum",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_mean",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_count",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_std",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmin",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmax",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "talkingdata": {
+   "tools": 26,
+   "wrong_names": 26,
+   "details": [
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_substring",
+     "server": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_absolute_value",
+     "server": [
+      "data_label",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_datetime_part",
+     "server": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "truncate",
+     "server": [
+      "n",
+      "truncate_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "n",
+      "truncate_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_not_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_contains",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_like",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_ascending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_descending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_min",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_max",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_sum",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_mean",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_count",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_std",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmin",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmax",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "book_publishing_company": {
+   "tools": 26,
+   "wrong_names": 26,
+   "details": [
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_substring",
+     "server": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_absolute_value",
+     "server": [
+      "data_label",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_datetime_part",
+     "server": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "truncate",
+     "server": [
+      "n",
+      "truncate_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "n",
+      "truncate_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_not_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_contains",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_like",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_ascending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_descending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_min",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_max",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_sum",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_mean",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_count",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_std",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmin",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmax",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "world": {
+   "tools": 26,
+   "wrong_names": 26,
+   "details": [
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_substring",
+     "server": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_absolute_value",
+     "server": [
+      "data_label",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_datetime_part",
+     "server": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "truncate",
+     "server": [
+      "n",
+      "truncate_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "n",
+      "truncate_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_not_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_contains",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_like",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_ascending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_descending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_min",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_max",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_sum",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_mean",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_count",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_std",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmin",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmax",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "disney": {
+   "tools": 26,
+   "wrong_names": 26,
+   "details": [
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_substring",
+     "server": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_absolute_value",
+     "server": [
+      "data_label",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_datetime_part",
+     "server": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "truncate",
+     "server": [
+      "n",
+      "truncate_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "n",
+      "truncate_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_not_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_contains",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_like",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_ascending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_descending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_min",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_max",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_sum",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_mean",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_count",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_std",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmin",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmax",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "olympics": {
+   "tools": 26,
+   "wrong_names": 26,
+   "details": [
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_substring",
+     "server": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_absolute_value",
+     "server": [
+      "data_label",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_datetime_part",
+     "server": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "truncate",
+     "server": [
+      "n",
+      "truncate_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "n",
+      "truncate_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_not_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_contains",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_like",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_ascending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_descending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_min",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_max",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_sum",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_mean",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_count",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_std",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmin",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmax",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "bike_share_1": {
+   "tools": 26,
+   "wrong_names": 26,
+   "details": [
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_substring",
+     "server": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_absolute_value",
+     "server": [
+      "data_label",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_datetime_part",
+     "server": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "truncate",
+     "server": [
+      "n",
+      "truncate_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "n",
+      "truncate_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_not_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_contains",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_like",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_ascending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_descending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_min",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_max",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_sum",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_mean",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_count",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_std",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmin",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmax",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "cars": {
+   "tools": 26,
+   "wrong_names": 26,
+   "details": [
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_substring",
+     "server": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_absolute_value",
+     "server": [
+      "data_label",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_datetime_part",
+     "server": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "truncate",
+     "server": [
+      "n",
+      "truncate_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "n",
+      "truncate_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_not_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_contains",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_like",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_ascending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_descending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_min",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_max",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_sum",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_mean",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_count",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_std",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmin",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmax",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  },
+  "beer_factory": {
+   "tools": 26,
+   "wrong_names": 26,
+   "details": [
+    {
+     "tool": "Calculator",
+     "server": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "input_1",
+      "input_2",
+      "operation"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "concatenate_data",
+     "server": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label_1",
+      "data_label_2"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_unique_values",
+     "server": [
+      "unique_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "unique_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_substring",
+     "server": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "end_index",
+      "key_name",
+      "start_index"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_absolute_value",
+     "server": [
+      "data_label",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "transform_data_to_datetime_part",
+     "server": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "datetime_pattern",
+      "key_name"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "truncate",
+     "server": [
+      "n",
+      "truncate_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "n",
+      "truncate_array"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_not_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_greater_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_less_than_equal_to",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_contains",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "select_data_like",
+     "server": [
+      "condition",
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label",
+      "key_name",
+      "value"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_ascending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "sort_data_descending",
+     "server": [
+      "ascending",
+      "data_label",
+      "key_name",
+      "ranking_array"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_min",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_max",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_sum",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_mean",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_count",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_std",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmin",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "compute_data_argmax",
+     "server": [
+      "aggregation_operation",
+      "data_label",
+      "distinct",
+      "key_name",
+      "limit"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [
+      "data_label"
+     ],
+     "model_required": [
+      "config"
+     ]
+    },
+    {
+     "tool": "get_data",
+     "server": [
+      "tool_universe_id"
+     ],
+     "model": [
+      "args",
+      "config",
+      "kwargs"
+     ],
+     "server_required": [],
+     "model_required": [
+      "config"
+     ]
+    }
+   ]
+  }
+ },
+ "tools": 446,
+ "wrong_names": 446
+}

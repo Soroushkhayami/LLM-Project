@@ -1,0 +1,36 @@
+[
+  {
+    "uuid": "d80c9bf910f1-7b744d74a88a",
+    "domain": "address",
+    "status": "success",
+    "error": "",
+    "duration_s": 20.3912875209935,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "What is the state for area code of 787?",
+        "answer": "The state for area code 787 is Puerto Rico (PR).",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_area_1",
+                "key_name": "area_code_area_code",
+                "value": 787,
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "filtered_area_1",
+                "key_name": "zip_data_state"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,200 @@
+{
+  "groundedness_k": 1,
+  "metrics_version": 2,
+  "capability_name": "capability_bi_apis",
+  "tool_connection": {
+    "backend": "local",
+    "mode": "stdio",
+    "server_url": null
+  },
+  "groundtruth_dir": "<vakra>/data/splits/mcp1_mini_dev/capability_1_bi_apis/output",
+  "prediction_dir": "<repo>/results/subtask1/mcp1/loop_limit/predictions",
+  "domains": {
+    "olympics": {
+      "domain": "olympics",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "5caddc4c49de-95b66cea17d7",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "olympics",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How many gold medals were given to the winners in the Ice Hockey Men's Ice Hockey event?",
+                "pred_answer": "The number of gold medals given to the winners in the Ice Hockey Men's Ice Hockey event is 404, as determined by counting the records in the filtered dataset.\n\nTherefore, the answer is 404 gold medals.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 4,
+                  "pred_steps": 4,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 1.0,
+                  "groundedness_score": 0.0,
+                  "groundedness_pass_at_k": 0.0,
+                  "groundedness_pass_power_k": 0.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 0.0,
+                      "explanation": "The response asserts that there were 404 gold medals, but the document never defines which medal_id corresponds to gold, so this claim cannot be derived from the provided information."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": "The prediction confidently states the number of gold medals as 404, exactly matching the ground truth.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['404']\n",
+                    "groundedness": "The response asserts that there were 404 gold medals, but the document never defines which medal_id corresponds to gold, so this claim cannot be derived from the provided information."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    }
+  },
+  "summary": {
+    "n_domains": 1,
+    "n_paired_dialogues": 1,
+    "n_missing_predictions": 0,
+    "n_extra_predictions": 0,
+    "n_samples": 1,
+    "n_correct": 0.0,
+    "mean_dialogue_score": 0.0,
+    "min_dialogue_score": 0.0,
+    "max_dialogue_score": 0.0,
+    "pass_at_k": 0.0,
+    "pass_power_k": 0.0
+  },
+  "evaluation_errors": {
+    "olympics": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_like",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "olympics",
+        "uuid": "5caddc4c49de-95b66cea17d7",
+        "time": "2026-12-29T15:16:01.685441+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_equal_to",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "olympics",
+        "uuid": "5caddc4c49de-95b66cea17d7",
+        "time": "2026-12-29T15:16:08.752253+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "compute_data_count",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 3,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "olympics",
+        "uuid": "5caddc4c49de-95b66cea17d7",
+        "time": "2026-12-29T15:16:15.816251+00:00"
+      }
+    ]
+  },
+  "error_report_file": "<repo>/results/subtask1/mcp1/loop_limit/eval_judge_retry/olympics_1/results.errors.json"
+}

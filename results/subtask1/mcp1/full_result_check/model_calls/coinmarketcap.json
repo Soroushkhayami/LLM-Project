@@ -1,0 +1,115 @@
+[
+  {
+    "uuid": "06e387dae8db-15002c39ae40",
+    "domain": "coinmarketcap",
+    "status": "success",
+    "error": "",
+    "duration_s": 75.29637577600079,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "List the names of coins that cannot be traded in 2014.",
+        "answer": "The names of coins that cannot be traded in 2014 are:\n\n- Devcoin\n- BBQCoin\n- Bytecoin\n\nThese coins were inactive as of 2014 according to the provided data.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_data_1",
+                "key_name": "date_added",
+                "value": 2014,
+                "condition": "not_equal_to"
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "filtered_data_1",
+                "key_name": "status",
+                "value": "inactive",
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "select_unique_values",
+              "arguments": {
+                "unique_array": [
+                  {
+                    "name": "Devcoin"
+                  },
+                  {
+                    "name": "BBQCoin"
+                  },
+                  {
+                    "name": "Bytecoin"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "filtered_data_2",
+                "key_name": "name",
+                "value": [
+                  "Devcoin",
+                  "BBQCoin",
+                  "Bytecoin"
+                ],
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "filtered_data_2",
+                "key_name": "name",
+                "value": "Devcoin",
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "concatenate_data",
+              "arguments": {
+                "data_label_1": "filtered_data_3",
+                "data_label_2": "filtered_data_3"
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "filtered_data_2",
+                "key_name": "name",
+                "value": "BBQCoin",
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "filtered_data_2",
+                "key_name": "name",
+                "value": "Bytecoin",
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "concatenate_data",
+              "arguments": {
+                "data_label_1": "filtered_data_3",
+                "data_label_2": "filtered_data_4"
+              }
+            },
+            {
+              "name": "concatenate_data",
+              "arguments": {
+                "data_label_1": "concatenated_data_2",
+                "data_label_2": "filtered_data_5"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

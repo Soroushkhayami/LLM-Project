@@ -1,0 +1,12 @@
+{
+ "frozen": "2026-12-29T10:23:25+01:00",
+ "loop_limit.py sha256": "f7fc6b57acea1603ce51925859f950db7b7876c69f66e6d90ec791a5f45c2f14",
+ "max_notes": 2,
+ "max_replies": 15,
+ "note": "Frozen before the tests reference and side_runs. Developed with the 25 baseline questions and the scenarios.",
+ "change after freezing": {
+  "at": "2026-12-29T11:33:31+01:00",
+  "loop_limit.py sha256": "3168c9d0cba834e23ae1a079a075b875701da5d36b3e2c9b1d3be2a4d3b59f61",
+  "what": "The log field \"name\" is now called \"tool\" (2 places). It had the same name as a parameter of runner.write, so every question with a useless call crashed. Found by the replay of the 25 questions. No rule, text to the model or setting was changed."
+ }
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "uuid": "55b7e50368aa-a06e76a0726d",
+    "domain": "mondial_geo",
+    "status": "error",
+    "error": "OpenAIConnectionError Connection error.",
+    "duration_s": 8.364456822004286,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "Which two countries have the border in length of 803 km? Give the full names of the countries.",
+        "answer": "",
+        "sequence": {
+          "tool_call": []
+        }
+      }
+    ]
+  }
+]

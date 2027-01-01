@@ -1,0 +1,19 @@
+[
+  {
+    "uuid": "840942187214-2831cfb2d99a",
+    "domain": "authors",
+    "status": "error",
+    "error": "Agent timed out after 300.0 seconds",
+    "duration_s": 310.68773053899986,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "What is the oldest published book?",
+        "answer": "",
+        "sequence": {
+          "tool_call": []
+        }
+      }
+    ]
+  }
+]

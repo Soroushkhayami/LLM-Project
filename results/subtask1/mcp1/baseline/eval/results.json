@@ -1,0 +1,3838 @@
+{
+  "groundedness_k": 1,
+  "metrics_version": 2,
+  "capability_name": "capability_bi_apis",
+  "tool_connection": {
+    "backend": "local",
+    "mode": "stdio",
+    "server_url": null
+  },
+  "groundtruth_dir": "<vakra>/data/splits/mcp1_mini_dev/capability_1_bi_apis/output",
+  "prediction_dir": "<repo>/results/subtask1/mcp1/baseline/predictions",
+  "domains": {
+    "address": {
+      "domain": "address",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "d80c9bf910f1-7b744d74a88a",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "address",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the state for area code of 787?",
+                "pred_answer": "The state for area code 787 is Puerto Rico (PR).",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 3,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 1.0,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response correctly states that area code 787 corresponds to Puerto Rico (pr), which is directly shown in the document’s filtered_area_1 records."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": "The prediction correctly states that the state for area code 787 is Puerto Rico (pr), matching the ground truth answer.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['PR']\n",
+                    "groundedness": "The response correctly states that area code 787 corresponds to Puerto Rico (pr), which is directly shown in the document’s filtered_area_1 records."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "airline": {
+      "domain": "airline",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "1b288c5c6dc9-4b1523dfe516",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "airline",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How many flights from Charlotte Douglas International Airport to Austin - Bergstrom International Airport experienced serious reasons that cause flight cancellation?",
+                "pred_answer": "Given the repeated errors, it seems there are no flights from Charlotte Douglas International Airport to Austin - Bergstrom International Airport in the dataset. Therefore, there are no flights that experienced serious reasons causing cancellation.\n\nThe final answer is:\n0 flights from Charlotte Douglas International Airport to Austin - Bergstrom International Airport experienced serious reasons that cause flight cancellation.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 6,
+                  "pred_steps": 13,
+                  "extra_steps": 7,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The ground truth answer is the number 1, but the prediction states 0 flights, which does not match the ground truth.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['1']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "authors": {
+      "domain": "authors",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "840942187214-2831cfb2d99a",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "authors",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the oldest published book?",
+                "pred_answer": "The minimum year found in the dataset is 0.0, which still doesn't make sense in the context of publishing years. Given that the earliest possible year in the dataset is 1963, it's likely that the year 0.0 is an artifact of the data processing or an error in the original data.\n\nSince the earliest valid year in the dataset is 1963, we can conclude that the oldest published book according to this dataset is from the year 1963.\n\nTherefore, the answer to the question \"What is the oldest published book?\" is:\n\n**1963**.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 5,
+                  "pred_steps": 5,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The ground truth answer is the title \"predictable network computing\", but the model answered with the year 1963, which does not match the ground truth.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['Predictable Network Computing']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "beer_factory": {
+      "domain": "beer_factory",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "a823e527d383-640fed4063ec",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "beer_factory",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "State the coordinate of Sac State American River Courtyard.",
+                "pred_answer": "The coordinates of Sac State American River Courtyard are latitude: 38.566129 and longitude: -121.426432.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 4,
+                  "pred_steps": 3,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 1.0,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response directly repeats the latitude and longitude values for Sac State American River Courtyard that are provided in the document."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": "The prediction provides the exact same latitude and longitude numbers as the ground truth.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['[38.566129, -121.426432]']\n",
+                    "groundedness": "The response directly repeats the latitude and longitude values for Sac State American River Courtyard that are provided in the document."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "bike_share_1": {
+      "domain": "bike_share_1",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "10050cfaf017-e0a24798f9e8",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "bike_share_1",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Please list bikes id were used in trips which start station were installed in 2013.",
+                "pred_answer": "The response indicates that there are no trips where the start station's installation date is 2013. Therefore, there are no bike IDs to extract from such trips.\n\nGiven this result, the final answer is:\n\nThere are no bike IDs used in trips starting from stations installed in 2013.\n\nNo further actions are needed since the query has been answered.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 4,
+                  "pred_steps": 8,
+                  "extra_steps": 4,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction says no bike IDs exist, which contradicts the ground truth list of many IDs, so it does not match.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['[107, 86, 91, 58, 664, 675, 23, 76, 102, 661, 61, 245, 96, 37, 643, 686, 680, 82, 70, 68, 654, 64, 184, 180, 609, 657, 683, 670, 676, 672, 246, 237, 235, 641, 40, 46, 45, 666, 646, 25, 502, 53, 88, 658, 38, 63, 80, 679, 81, 236, 662, 12, 30, 655, 28, 143, 44, 674, 656, 645, 101, 663, 649, 178, 671, 660, 669, 47, 648, 31, 55, 106, 706, 42, 234, 198, 673, 709, 50, 78, 26, 99, 24, 644, 708, 681, 89, 16, 684, 651, 303, 116, 156, 650, 175, 714, 639, 196, 109, 231, 703, 181, 185, 67, 69, 90, 187, 41, 717, 678, 195, 188, 668, 192, 133, 174, 691, 642, 200, 152, 297, 52, 77, 183, 704, 667, 293, 35, 85, 682, 118, 65, 640, 126, 15, 34, 262, 249, 239, 56, 59, 11, 263, 240, 307, 119, 158, 74, 210, 213, 104, 211, 224, 230, 164, 72, 228, 203, 215, 699, 20, 92, 232, 120, 209, 710, 258, 207, 208, 700, 233, 226, 18, 136, 142, 261, 218, 250, 19, 122, 179, 193, 130, 712, 150, 256, 121, 149, 229, 205, 140, 21, 134, 693, 137, 248, 123, 176, 304, 697, 696, 151, 159, 103, 190, 212, 701, 665, 32, 157, 127, 29, 14, 702, 219, 216, 39, 182, 154, 117, 49, 653, 254, 186, 168, 688, 685, 129, 255, 75, 296, 145, 60, 202, 177, 27, 715, 87, 647, 705, 83, 155, 301, 139, 108, 191, 308, 487, 214, 153, 241, 698, 148, 221, 43, 242, 93, 10, 124, 247, 54, 223, 690, 71, 197, 135, 199, 17, 132, 707, 711, 146, 95, 66, 160, 57, 302, 84, 638, 257, 112, 128, 62, 694, 659, 98, 131, 294, 79, 141, 138, 147, 713, 144, 253, 716, 299, 206, 227, 161, 94, 251, 162, 243, 51, 298, 194, 110, 305, 105, 9, 22, 36, 692, 295, 264, 695, 167, 201, 689, 217, 13, 165, 225, 252, 163, 125, 48, 488, 652, 111, 687, 100, 523, 244, 222, 422, 446, 577, 627, 97, 386, 561, 374, 270, 436, 442, 464, 435, 496, 430, 432, 316, 522, 555, 490, 626, 606, 429, 431, 632, 574, 416, 402, 339, 409, 570, 611, 506, 384, 474, 434, 592, 560, 572, 541, 602, 608, 467, 568, 407, 507, 410, 359, 390, 376, 617, 413, 524, 476, 610, 563, 289, 337, 358, 593, 366, 317, 351, 589, 503, 354, 311, 394, 466, 473, 586, 553, 278, 395, 393, 571, 519, 421, 597, 508, 367, 281, 512, 468, 322, 564, 411, 582, 484, 546, 494, 618, 312, 482, 631, 282, 527, 528, 613, 575, 397, 364, 318, 472, 380, 382, 345, 598, 635, 417, 285, 427, 273, 545, 428, 536, 483, 373, 505, 404, 461, 516, 513, 465, 424, 401, 342, 480, 329, 554, 478, 581, 485, 633, 406, 369, 398, 616, 511, 625, 319, 544, 594, 501, 290, 338, 529, 559, 325, 415, 619, 385, 530, 552, 288, 567, 441, 459, 372, 615, 599, 629, 612, 557, 260, 284, 330, 590, 408, 333, 591, 471, 622, 457, 348, 433, 605, 540, 267, 315, 259, 549, 486, 343, 420, 588, 279, 425, 630, 558, 566, 573, 636, 344, 600, 426, 470, 392, 477, 271, 543, 378, 350, 362, 489, 537, 357, 377, 379, 438, 455, 287, 283, 562, 520, 447, 275, 310, 280, 499, 309, 604, 454, 510, 389, 313, 584, 291, 515, 539, 587, 623, 534, 341, 533, 347, 481, 391, 637, 352, 388, 399, 517, 405, 320, 542, 418, 580, 387, 368, 556, 547, 535, 493, 370, 614, 321, 363, 437, 550, 551, 356, 621, 603, 514, 509, 440, 365, 443, 274, 548, 491, 576, 607, 277, 360, 497, 381, 452, 532, 462, 331, 596, 450, 495, 314, 328, 451, 531, 355, 332, 414, 628, 538, 423, 266, 326, 453, 412, 276, 579, 569, 449, 361, 268, 479, 375, 396, 578, 272, 353, 521, 456, 469, 458, 518, 286, 445, 498, 324, 334, 419, 634, 585, 269, 265, 492, 439, 371, 620, 335, 383, 526, 583, 448, 525, 624, 400, 463, 292, 336, 500, 340, 601, 504, 300, 327, 444, 349, 238, 33, 677, 189, 306, 475, 878, 877, 595, 403, 740, 460, 565, 876, 323]']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "book_publishing_company": {
+      "domain": "book_publishing_company",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "5661cd917583-3db42fe063eb",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "book_publishing_company",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Among all employees, who have job level greater than 200. State the employee name and job description.",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 5,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is empty and does not provide the employee name and job description, so it fails to answer the question.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: [\"[['Carlos', 'Francisco', 'Matti', 'Maria', 'Philip'], ['Hernadez', 'Chang', 'Karttunen', 'Pontes', 'Cramer'], ['Publisher', 'Chief Financial Officier', 'Managing Editor', 'Publisher', 'Chief Executive Officer']]\"]\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "books": {
+      "domain": "books",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "6e317bcd6839-8f174b8bf941",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "books",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How many books were ordered in the last month of the year 2020?",
+                "pred_answer": "The number of books ordered in the last month of the year 2020 is 193.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 5,
+                  "extra_steps": 2,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response correctly states the count (193) as given in the document’s filtered_order_2 record for December 2020."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response correctly states the count (193) as given in the document’s filtered_order_2 record for December 2020."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "cars": {
+      "domain": "cars",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "1f58b1e965af-29698d7878a1",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "cars",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Show the origin country of Chevrolet Malibu.",
+                "pred_answer": "The unique value \"Chevrolet\" confirms that the brand exists in the dataset, but it doesn't provide the specific production country for the model \"Chevrolet Malibu\". Given that we couldn't find any records for \"Chevrolet Malibu\" or \"Chevrolet\", it's likely that the model is not present in the dataset.\n\nSince we couldn't find the specific model, we can conclude that the origin country of Chevrolet Malibu is not available in the given dataset. \n\nIf you have additional information or another model to check, please provide it. Otherwise, the answer based on the available data is:\n\nThe origin country of Chevrolet Malibu is **not available** in the given dataset.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 7,
+                  "extra_steps": 4,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction says the origin country is not available, showing uncertainty and not matching the ground truth 'usa, usa, usa, usa'. Therefore score is 0.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: [\"['USA', 'USA', 'USA', 'USA']\"]\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "codebase_comments": {
+      "domain": "codebase_comments",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "1960f609e439-e2b0d07a9c7c",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "codebase_comments",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How many solutions are in \"https://github.com/derickbailey/presentations-and-training.git\"?",
+                "pred_answer": "There are 3 solutions in the repository \"https://github.com/derickbailey/presentations-and-training.git\".",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 3,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response correctly states that there are 3 solutions, which is directly supported by the filtered_repo_1 data showing three solution records for that repository."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response correctly states that there are 3 solutions, which is directly supported by the filtered_repo_1 data showing three solution records for that repository."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "coinmarketcap": {
+      "domain": "coinmarketcap",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "06e387dae8db-15002c39ae40",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "coinmarketcap",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "List the names of coins that cannot be traded in 2014.",
+                "pred_answer": "The names of coins that cannot be traded in 2014 are:\n\n- Devcoin\n- BBQCoin\n- Bytecoin\n\nThese coins were inactive as of 2014 according to the provided data.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 4,
+                  "pred_steps": 3,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction lists devcoin, bbqcoin, and bytecoin, which do not match any of the coins listed in the ground truth answer.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: [\"['RonPaulCoin', 'Mooncoin', 'TopCoin', 'Aricoin', 'Cashcoin', 'Pandacoin', 'Zeitcoin', 'FCKBanksCoin', 'Bitcoin Scrypt', 'BonusCoin', 'Logicoin', 'BTCtalkcoin', 'Scotcoin', 'BoostCoin', 'ArtByte', 'MonetaVerde', 'BritCoin', 'TrustPlus', 'Titcoin', 'Virtacoin', 'HyperStake', 'Joincoin', 'FoldingCoin', 'bitUSD', 'bitBTC', 'Magi', 'DigitalPrice', 'Dashcoin', 'Aurum Coin', 'GanjaCoin', 'BitBay']\"]\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "computer_student": {
+      "domain": "computer_student",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "39a28b2592a2-c089830d9f27",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "computer_student",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "List all the course IDs for professional or master/graduate courses.",
+                "pred_answer": "None of the individual filters for \"Professional\", \"Master\", or \"Graduate\" courses yielded any results. Given that none of the filters worked individually, and combining them directly did not work, it suggests that there are no courses in the dataset that match these specific levels.\n\nTherefore, the list of course IDs for professional, master, or graduate courses is empty.\n\nThe final answer is:\n\n\\[\n\\boxed{\\text{[]}}\n\\]",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 12,
+                  "extra_steps": 9,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction states that there are no professional/master/graduate courses, giving an empty list, which does not match the ground truth list of many course IDs.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['[0, 1, 2, 3, 4, 7, 9, 12, 13, 14, 15, 16, 19, 23, 29, 32, 34, 35, 36, 39, 40, 46, 50, 54, 56, 61, 63, 64, 65, 66, 67, 71, 74, 76, 77, 79, 83, 84, 85, 86, 87, 88, 91, 98, 101, 103, 108, 109, 114, 115, 116, 117, 119, 120, 121, 123, 129, 131, 132, 134, 135, 136, 138, 139, 141, 144, 149, 150, 152, 153, 155, 156, 158, 160, 162, 166, 167, 168, 169, 170, 172, 173]']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "disney": {
+      "domain": "disney",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "34a533dfd727-1bd5ad982571",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "disney",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How many horror movies are there?",
+                "pred_answer": "There are 6 horror movies in the given dataset.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 3,
+                  "extra_steps": 0,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response correctly states the number of horror movies (6) as given by the filtered_movie_1 record count in the document."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response correctly states the number of horror movies (6) as given by the filtered_movie_1 record count in the document."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "european_football_1": {
+      "domain": "european_football_1",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "6d05804bb8d7-ce9c739adff4",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "european_football_1",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What's the name of the football division in the Netherlands?",
+                "pred_answer": "The name of the football division in the Netherlands is Eredivisie.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 3,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 1.0,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response states that the Dutch football division is \"eredivisie,\" which is directly given in the document’s filtered data for the Netherlands."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": "The prediction correctly states the division name (eredivisie) and answers the question without uncertainty, serving as a concise correct summary.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['Eredivisie']\n",
+                    "groundedness": "The response states that the Dutch football division is \"eredivisie,\" which is directly given in the document’s filtered data for the Netherlands."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "law_episode": {
+      "domain": "law_episode",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "e71440999ce8-0cabbb1b3885",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "law_episode",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Who was the nominee playing the role of Katrina Ludlow in the Law & Order series?",
+                "pred_answer": "The nominee playing the role of Katrina Ludlow in the Law & Order series was Julia Roberts.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 5,
+                  "pred_steps": 2,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 1.0,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response directly states the nominee for the role of Katrina Ludlow was Julia Roberts, which is explicitly provided in the document’s filtered_award_1 record."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": "The prediction states the nominee was Julia Roberts, exactly matching the ground truth.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['Julia Roberts']\n",
+                    "groundedness": "The response directly states the nominee for the role of Katrina Ludlow was Julia Roberts, which is explicitly provided in the document’s filtered_award_1 record."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "menu": {
+      "domain": "menu",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "398991009da1-46b627593b44",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "menu",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the page count for menu with page ID of 130?",
+                "pred_answer": "It appears that there are no records in the dataset with `MenuPage_page_number` equal to 130. Given this, we cannot find the `Menu_page_count` for this specific page ID.\n\nTherefore, the answer is that there is no page count for the menu with page ID 130 in the provided dataset.\n\nIf you need further assistance or have additional questions, feel free to ask!",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 4,
+                  "extra_steps": 1,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction says there is no page count for page id 130, which does not match the ground truth answer of 2.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['2']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "mondial_geo": {
+      "domain": "mondial_geo",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "55b7e50368aa-a06e76a0726d",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "mondial_geo",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Which two countries have the border in length of 803 km? Give the full names of the countries.",
+                "pred_answer": "The two countries that have a border length of 803 km are Cambodia and Thailand. \n\nCambodia's full name is retrieved from the filtered data as \"Cambodia\" and Thailand's full name is also directly provided as \"Thailand\".",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 4,
+                  "pred_steps": 2,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 1.0,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "All claims (the border of 803 km is between Cambodia and Thailand, and their full names are Cambodia and Thailand) are directly supported by the filtered record in the document."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": "The prediction correctly lists the two countries (Cambodia and Thailand) that match the ground truth set, providing a concise correct answer.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: [\"['Cambodia', 'Thailand']\"]\n",
+                    "groundedness": "All claims (the border of 803 km is between Cambodia and Thailand, and their full names are Cambodia and Thailand) are directly supported by the filtered record in the document."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "music_tracker": {
+      "domain": "music_tracker",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "afabd538bbfe-b95775431438",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "music_tracker",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Please list the releases that have been downloaded for more than 20000 times.",
+                "pred_answer": "The releases that have been downloaded for more than 20000 times are as follows:\n\n1. **Thriller** by Michael Jackson (1982)\n   - Downloaded: 22,953 times\n2. **The Chronic** by Dr. Dre (1992)\n   - Downloaded: 25,755 times\n3. **Mecca and the Soul Brother** by C.L. Smooth & Pete Rock (1992)\n   - Downloaded: 20,982 times\n\nThese are the top three releases based on the criteria provided.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 2,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction lists only three releases, while the ground truth contains a long list of many releases; it does not match the full set, so score is 0.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: [\"['thriller', 'the chronic', 'mecca and the soul brother', 'enter the wu-tang (36 chambers)', 'illmatic', 'ready to die', 'southernplayalisticadillacmuzik', 'operation: doomsday', 'analog worms attack', '2001', 'hooray for boobies', 'since i left you', 'the marshall mathers lp', 'gorillaz', 'deadringer', 'demon days', 'sad clown bad summer 9', 'graduation', 'head rush', 'alopecia', 'the what cd', 'the what cd volume 2', '808s &amp; heartbreak', 'tha carter iii', 'feed the animals', 'relapse', 'jj n&deg; 2', 'the blueprint 3', 'man on the moon: the end of day', 'cosmogramma', 'recovery', 'snafu ep', 'my beautiful dark twisted fantasy', 'plastic beach', 'watch the throne', 'the way', 'take care', 'the money store', 'home brew', 'fortune', 'tetra', 'the heist', 'good kid, m.a.a.d city', 'the 20/20 experience', 'wolf', 'yeezus', 'run the jewels', 'force back to sleep', 'the marshall mathers lp 2', 'perfect hair', 'to pimp a butterfly', 'the good fight', 'compton: a soundtrack by dr. dre', 'the life of pablo', 'lemonade']\"]\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "olympics": {
+      "domain": "olympics",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "5caddc4c49de-95b66cea17d7",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "olympics",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How many gold medals were given to the winners in the Ice Hockey Men's Ice Hockey event?",
+                "pred_answer": "It seems there was an error because I didn't specify a key name for the count operation. Since we are interested in the total number of records, which corresponds to the number of gold medals given to the winners, we can directly use the `num_records` attribute from the filtered dataset handle.\n\nThe number of gold medals given to the winners in the Ice Hockey Men's Ice Hockey event is 404.\n\nTherefore, the answer is 404 gold medals.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 4,
+                  "pred_steps": 4,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 1.0,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response’s claim that 404 gold medals were awarded is directly supported by the document’s filtered_event_2 entry, which lists 404 records each with medal_id 1 (gold), so the answer is grounded."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": "The prediction states the number of gold medals is 404, exactly matching the ground truth.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['404']\n",
+                    "groundedness": "The response’s claim that 404 gold medals were awarded is directly supported by the document’s filtered_event_2 entry, which lists 404 records each with medal_id 1 (gold), so the answer is grounded."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "restaurant": {
+      "domain": "restaurant",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "ee275d64dafc-2507f0fbbcca",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "restaurant",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Calculate the average rating of reviews for restaurants in Santa Cruz County.",
+                "pred_answer": "The average rating of reviews for restaurants in Santa Cruz County is approximately 2.31.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 2,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction gives an approximate value (2.31) which does not exactly match the ground truth number (2.2960869565217394); exact match is required for a score of 1.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['2.2960869565217394']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "shakespeare": {
+      "domain": "shakespeare",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "ac8f8d8803cd-ff24d176e3af",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "shakespeare",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "List the scene numbers involving the character named Sir Toby Belch in the Twelfth Night.",
+                "pred_answer": "",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 5,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction is empty and does not provide any answer, thus it fails to answer the question.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['3', '5', '1', '2', '4']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "soccer_2016": {
+      "domain": "soccer_2016",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "fe971e7f850a-7ea21d155f66",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "soccer_2016",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Identify by their ID all the overs in which the player with ID 7 was on strike.",
+                "pred_answer": "Now that we have filtered the data to include only the overs where player with ID 7 was on strike, we need to extract the `Over_Id` values from this filtered dataset.\n\nLet's proceed by extracting the `Over_Id` values from the filtered dataset.\n<tool_call>\n{\"name\": \"select_unique_values\", \"arguments\": {\"unique_array\": [{\"Over_Id\": row[\"Over_Id\"]} for row in get_data(handle=\"filtered_Match_1\")]}}\n</tool_call>",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 4,
+                  "pred_steps": 2,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction does not provide the list of over IDs (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11) and instead describes a process, so it does not answer the question.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "talkingdata": {
+      "domain": "talkingdata",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "35a1befb81d1-1bd0be018db0",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "talkingdata",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How many users belong to \"Financial Information\" category?",
+                "pred_answer": "The number of users who belong to the \"Financial Information\" category is 2208.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 2,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction gives 2208, which does not match the ground truth number 496.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['496']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "university": {
+      "domain": "university",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "adba6c0ec8a8-ed30570addcf",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "university",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the total number of ranking criteria under the ranking system called Shanghai Ranking?",
+                "pred_answer": "The total number of ranking criteria under the ranking system called Shanghai Ranking is 7.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 4,
+                  "extra_steps": 1,
+                  "exactmatch_score": 1.0,
+                  "answer_score": null,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "The response correctly states that there are 7 ranking criteria for the Shanghai Ranking, directly supported by the document’s “filtered_ranking_1” entry showing num_records = 7."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": null,
+                    "exactmatch": "All expected tool_responses are present in actual.",
+                    "groundedness": "The response correctly states that there are 7 ranking criteria for the Shanghai Ranking, directly supported by the document’s “filtered_ranking_1” entry showing num_records = 7."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "world": {
+      "domain": "world",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "486ea46224d1-c6678e44d30a",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "world",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "What is the GNP of the country where district \"Entre Rios\" belongs?",
+                "pred_answer": "Now that we have filtered the data to get the rows where the City_District is \"Entre Rios\", we can see there are two such rows. Both belong to the same country, Argentina. The GNP for both rows is the same, which is 340,238. \n\nTherefore, the GNP of the country where the district \"Entre Rios\" belongs is **340,238**.",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 4,
+                  "pred_steps": 2,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 1.0,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "All claims (two rows with district \"entre rios\", both in Argentina, GNP value 340,238) are directly supported by the filtered_city_1 data in the document."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": "The prediction provides the exact GNP value (340,238) matching the ground truth number 340238.0, with no uncertainty or contradiction.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['340238.0']\n",
+                    "groundedness": "All claims (two rows with district \"entre rios\", both in Argentina, GNP value 340,238) are directly supported by the filtered_city_1 data in the document."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    },
+    "world_development_indicators": {
+      "domain": "world_development_indicators",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "2ffd766bcf59-bbadd6012d19",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "world_development_indicators",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How many countries using the 1993 System of National Accounts methodology?",
+                "pred_answer": "There are 4 countries using the 1993 System of National Accounts methodology.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 2,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction states 4 countries, but the ground truth is 130; the numbers do not match.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['130']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    }
+  },
+  "summary": {
+    "n_domains": 25,
+    "n_paired_dialogues": 25,
+    "n_missing_predictions": 0,
+    "n_extra_predictions": 0,
+    "n_samples": 25,
+    "n_correct": 11.0,
+    "mean_dialogue_score": 0.44,
+    "min_dialogue_score": 0.0,
+    "max_dialogue_score": 1.0,
+    "pass_at_k": 0.44,
+    "pass_power_k": 0.44
+  },
+  "evaluation_errors": {
+    "address": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "address",
+        "uuid": "d80c9bf910f1-7b744d74a88a",
+        "time": "2026-12-28T19:51:18.213465+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "retrieve_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "address",
+        "uuid": "d80c9bf910f1-7b744d74a88a",
+        "time": "2026-12-28T19:51:25.268768+00:00"
+      }
+    ],
+    "airline": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "airline",
+        "uuid": "1b288c5c6dc9-4b1523dfe516",
+        "time": "2026-12-28T19:52:25.710208+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "airline",
+        "uuid": "1b288c5c6dc9-4b1523dfe516",
+        "time": "2026-12-28T19:52:33.038314+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 3,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "airline",
+        "uuid": "1b288c5c6dc9-4b1523dfe516",
+        "time": "2026-12-28T19:52:40.097278+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 4,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "airline",
+        "uuid": "1b288c5c6dc9-4b1523dfe516",
+        "time": "2026-12-28T19:52:47.172058+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "aggregate_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 5,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "airline",
+        "uuid": "1b288c5c6dc9-4b1523dfe516",
+        "time": "2026-12-28T19:52:54.235435+00:00"
+      }
+    ],
+    "authors": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_greater_than",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "authors",
+        "uuid": "840942187214-2831cfb2d99a",
+        "time": "2026-12-28T19:53:25.614650+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "sort_data_ascending",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "authors",
+        "uuid": "840942187214-2831cfb2d99a",
+        "time": "2026-12-28T19:53:32.687683+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "get_Titles",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 3,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "authors",
+        "uuid": "840942187214-2831cfb2d99a",
+        "time": "2026-12-28T19:53:40.228079+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "truncate",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 4,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: '$SELECT_COL_0$' is not valid under any of the given schemas",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: '$SELECT_COL_0$' is not valid under any of the given schemas"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: '$SELECT_COL_0$' is not valid under any of the given schemas"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: '$SELECT_COL_0$' is not valid under any of the given schemas"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: '$SELECT_COL_0$' is not valid under any of the given schemas"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "authors",
+        "uuid": "840942187214-2831cfb2d99a",
+        "time": "2026-12-28T19:53:47.289445+00:00"
+      }
+    ],
+    "beer_factory": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_equal_to",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "beer_factory",
+        "uuid": "a823e527d383-640fed4063ec",
+        "time": "2026-12-28T19:54:04.052615+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "get_geolocation_Latitudes",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "beer_factory",
+        "uuid": "a823e527d383-640fed4063ec",
+        "time": "2026-12-28T19:54:11.218984+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "get_geolocation_Longitudes",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 3,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "beer_factory",
+        "uuid": "a823e527d383-640fed4063ec",
+        "time": "2026-12-28T19:54:18.270731+00:00"
+      }
+    ],
+    "bike_share_1": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_like",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "bike_share_1",
+        "uuid": "10050cfaf017-e0a24798f9e8",
+        "time": "2026-12-28T19:55:08.266832+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "get_trip_bike_ids",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "bike_share_1",
+        "uuid": "10050cfaf017-e0a24798f9e8",
+        "time": "2026-12-28T19:55:15.796692+00:00"
+      }
+    ],
+    "book_publishing_company": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_greater_than",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "book_publishing_company",
+        "uuid": "5661cd917583-3db42fe063eb",
+        "time": "2026-12-28T19:55:31.549578+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "get_employee_fnames",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "book_publishing_company",
+        "uuid": "5661cd917583-3db42fe063eb",
+        "time": "2026-12-28T19:55:38.704999+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "get_employee_lnames",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 3,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "book_publishing_company",
+        "uuid": "5661cd917583-3db42fe063eb",
+        "time": "2026-12-28T19:55:45.754013+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "get_jobs_job_descs",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 4,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "book_publishing_company",
+        "uuid": "5661cd917583-3db42fe063eb",
+        "time": "2026-12-28T19:55:52.801404+00:00"
+      }
+    ],
+    "books": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "books",
+        "uuid": "6e317bcd6839-8f174b8bf941",
+        "time": "2026-12-28T19:56:08.580968+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "aggregate_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "books",
+        "uuid": "6e317bcd6839-8f174b8bf941",
+        "time": "2026-12-28T19:56:15.641332+00:00"
+      }
+    ],
+    "cars": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_equal_to",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "cars",
+        "uuid": "1f58b1e965af-29698d7878a1",
+        "time": "2026-12-28T19:56:30.236715+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "get_country_countrys",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "cars",
+        "uuid": "1f58b1e965af-29698d7878a1",
+        "time": "2026-12-28T19:56:37.367005+00:00"
+      }
+    ],
+    "codebase_comments": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_equal_to",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "codebase_comments",
+        "uuid": "1960f609e439-e2b0d07a9c7c",
+        "time": "2026-12-28T19:56:57.946773+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "compute_data_count",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "codebase_comments",
+        "uuid": "1960f609e439-e2b0d07a9c7c",
+        "time": "2026-12-28T19:57:05.006101+00:00"
+      }
+    ],
+    "coinmarketcap": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "coinmarketcap",
+        "uuid": "06e387dae8db-15002c39ae40",
+        "time": "2026-12-28T19:57:20.202779+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "coinmarketcap",
+        "uuid": "06e387dae8db-15002c39ae40",
+        "time": "2026-12-28T19:57:27.268509+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "retrieve_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 3,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "coinmarketcap",
+        "uuid": "06e387dae8db-15002c39ae40",
+        "time": "2026-12-28T19:57:34.333490+00:00"
+      }
+    ],
+    "computer_student": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "computer_student",
+        "uuid": "39a28b2592a2-c089830d9f27",
+        "time": "2026-12-28T19:57:49.103445+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "retrieve_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "computer_student",
+        "uuid": "39a28b2592a2-c089830d9f27",
+        "time": "2026-12-28T19:57:56.161245+00:00"
+      }
+    ],
+    "disney": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_equal_to",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "disney",
+        "uuid": "34a533dfd727-1bd5ad982571",
+        "time": "2026-12-28T19:58:10.766898+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "compute_data_count",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "disney",
+        "uuid": "34a533dfd727-1bd5ad982571",
+        "time": "2026-12-28T19:58:17.825482+00:00"
+      }
+    ],
+    "european_football_1": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "european_football_1",
+        "uuid": "6d05804bb8d7-ce9c739adff4",
+        "time": "2026-12-28T19:58:33.690497+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "retrieve_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "european_football_1",
+        "uuid": "6d05804bb8d7-ce9c739adff4",
+        "time": "2026-12-28T19:58:40.753664+00:00"
+      }
+    ],
+    "law_episode": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "law_episode",
+        "uuid": "e71440999ce8-0cabbb1b3885",
+        "time": "2026-12-28T19:58:55.652776+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "law_episode",
+        "uuid": "e71440999ce8-0cabbb1b3885",
+        "time": "2026-12-28T19:59:02.720633+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 3,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "law_episode",
+        "uuid": "e71440999ce8-0cabbb1b3885",
+        "time": "2026-12-28T19:59:09.786414+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "retrieve_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 4,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "law_episode",
+        "uuid": "e71440999ce8-0cabbb1b3885",
+        "time": "2026-12-28T19:59:16.856984+00:00"
+      }
+    ],
+    "menu": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "menu",
+        "uuid": "398991009da1-46b627593b44",
+        "time": "2026-12-28T19:59:33.418986+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "retrieve_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "menu",
+        "uuid": "398991009da1-46b627593b44",
+        "time": "2026-12-28T19:59:40.491591+00:00"
+      }
+    ],
+    "mondial_geo": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "mondial_geo",
+        "uuid": "55b7e50368aa-a06e76a0726d",
+        "time": "2026-12-28T19:59:55.274682+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "retrieve_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "mondial_geo",
+        "uuid": "55b7e50368aa-a06e76a0726d",
+        "time": "2026-12-28T20:00:02.340633+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "retrieve_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 3,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "mondial_geo",
+        "uuid": "55b7e50368aa-a06e76a0726d",
+        "time": "2026-12-28T20:00:09.418288+00:00"
+      }
+    ],
+    "music_tracker": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "music_tracker",
+        "uuid": "afabd538bbfe-b95775431438",
+        "time": "2026-12-28T20:00:27.832549+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "retrieve_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "music_tracker",
+        "uuid": "afabd538bbfe-b95775431438",
+        "time": "2026-12-28T20:00:34.898559+00:00"
+      }
+    ],
+    "olympics": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_like",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "olympics",
+        "uuid": "5caddc4c49de-95b66cea17d7",
+        "time": "2026-12-28T20:00:50.825816+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_equal_to",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "olympics",
+        "uuid": "5caddc4c49de-95b66cea17d7",
+        "time": "2026-12-28T20:00:57.891168+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "compute_data_count",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 3,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "olympics",
+        "uuid": "5caddc4c49de-95b66cea17d7",
+        "time": "2026-12-28T20:01:04.950267+00:00"
+      }
+    ],
+    "restaurant": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "restaurant",
+        "uuid": "ee275d64dafc-2507f0fbbcca",
+        "time": "2026-12-28T20:01:20.367879+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "aggregate_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "restaurant",
+        "uuid": "ee275d64dafc-2507f0fbbcca",
+        "time": "2026-12-28T20:01:27.425418+00:00"
+      }
+    ],
+    "shakespeare": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_equal_to",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "shakespeare",
+        "uuid": "ac8f8d8803cd-ff24d176e3af",
+        "time": "2026-12-28T20:01:42.913845+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_equal_to",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "shakespeare",
+        "uuid": "ac8f8d8803cd-ff24d176e3af",
+        "time": "2026-12-28T20:01:49.988687+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "get_chapters_Scenes",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 3,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "shakespeare",
+        "uuid": "ac8f8d8803cd-ff24d176e3af",
+        "time": "2026-12-28T20:01:57.081808+00:00"
+      }
+    ],
+    "soccer_2016": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_equal_to",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "soccer_2016",
+        "uuid": "fe971e7f850a-7ea21d155f66",
+        "time": "2026-12-28T20:02:13.639547+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "get_Over_Ids",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "soccer_2016",
+        "uuid": "fe971e7f850a-7ea21d155f66",
+        "time": "2026-12-28T20:02:20.730605+00:00"
+      }
+    ],
+    "talkingdata": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_equal_to",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "talkingdata",
+        "uuid": "35a1befb81d1-1bd0be018db0",
+        "time": "2026-12-28T20:02:41.776443+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "compute_data_count",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "talkingdata",
+        "uuid": "35a1befb81d1-1bd0be018db0",
+        "time": "2026-12-28T20:02:48.850590+00:00"
+      }
+    ],
+    "university": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "university",
+        "uuid": "adba6c0ec8a8-ed30570addcf",
+        "time": "2026-12-28T20:03:07.396270+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "aggregate_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "university",
+        "uuid": "adba6c0ec8a8-ed30570addcf",
+        "time": "2026-12-28T20:03:14.467793+00:00"
+      }
+    ],
+    "world": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_equal_to",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "world",
+        "uuid": "486ea46224d1-c6678e44d30a",
+        "time": "2026-12-28T20:03:33.200546+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "get_Country_GNPs",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "world",
+        "uuid": "486ea46224d1-c6678e44d30a",
+        "time": "2026-12-28T20:03:40.321602+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "truncate",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 3,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: '$SELECT_COL_0$' is not valid under any of the given schemas",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: '$SELECT_COL_0$' is not valid under any of the given schemas"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: '$SELECT_COL_0$' is not valid under any of the given schemas"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: '$SELECT_COL_0$' is not valid under any of the given schemas"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: '$SELECT_COL_0$' is not valid under any of the given schemas"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "world",
+        "uuid": "486ea46224d1-c6678e44d30a",
+        "time": "2026-12-28T20:03:47.423807+00:00"
+      }
+    ],
+    "world_development_indicators": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_equal_to",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "world_development_indicators",
+        "uuid": "2ffd766bcf59-bbadd6012d19",
+        "time": "2026-12-28T20:04:06.646204+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "compute_data_count",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "world_development_indicators",
+        "uuid": "2ffd766bcf59-bbadd6012d19",
+        "time": "2026-12-28T20:04:13.708222+00:00"
+      }
+    ]
+  },
+  "error_report_file": "<repo>/results/subtask1/mcp1/baseline/eval/results.errors.json"
+}

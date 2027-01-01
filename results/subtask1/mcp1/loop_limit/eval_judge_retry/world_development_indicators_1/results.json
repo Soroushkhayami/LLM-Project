@@ -1,0 +1,159 @@
+{
+  "groundedness_k": 1,
+  "metrics_version": 2,
+  "capability_name": "capability_bi_apis",
+  "tool_connection": {
+    "backend": "local",
+    "mode": "stdio",
+    "server_url": null
+  },
+  "groundtruth_dir": "<vakra>/data/splits/mcp1_mini_dev/capability_1_bi_apis/output",
+  "prediction_dir": "<repo>/results/subtask1/mcp1/loop_limit/predictions",
+  "domains": {
+    "world_development_indicators": {
+      "domain": "world_development_indicators",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "2ffd766bcf59-bbadd6012d19",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "world_development_indicators",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "How many countries using the 1993 System of National Accounts methodology?",
+                "pred_answer": "The filter returned 0 records, meaning there are no countries listed as using the 1993 System of National Accounts methodology in the provided dataset.\n\nTherefore, the answer to the question \"How many countries using the 1993 System of National Accounts methodology?\" is **0**.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 2,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The ground truth answer is the number 130, but the model predicts 0. The prediction does not match the ground truth number, so the score is 0.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['130']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    }
+  },
+  "summary": {
+    "n_domains": 1,
+    "n_paired_dialogues": 1,
+    "n_missing_predictions": 0,
+    "n_extra_predictions": 0,
+    "n_samples": 1,
+    "n_correct": 0.0,
+    "mean_dialogue_score": 0.0,
+    "min_dialogue_score": 0.0,
+    "max_dialogue_score": 0.0,
+    "pass_at_k": 0.0,
+    "pass_power_k": 0.0
+  },
+  "evaluation_errors": {
+    "world_development_indicators": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_equal_to",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "world_development_indicators",
+        "uuid": "2ffd766bcf59-bbadd6012d19",
+        "time": "2026-12-29T17:16:47.477676+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "compute_data_count",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "world_development_indicators",
+        "uuid": "2ffd766bcf59-bbadd6012d19",
+        "time": "2026-12-29T17:16:54.534987+00:00"
+      }
+    ]
+  },
+  "error_report_file": "<repo>/results/subtask1/mcp1/loop_limit/eval_judge_retry/world_development_indicators_1/results.errors.json"
+}

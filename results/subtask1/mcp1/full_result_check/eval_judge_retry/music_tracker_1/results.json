@@ -1,0 +1,159 @@
+{
+  "groundedness_k": 1,
+  "metrics_version": 2,
+  "capability_name": "capability_bi_apis",
+  "tool_connection": {
+    "backend": "local",
+    "mode": "stdio",
+    "server_url": null
+  },
+  "groundtruth_dir": "<vakra>/data/splits/mcp1_mini_dev/capability_1_bi_apis/output",
+  "prediction_dir": "<repo>/results/subtask1/mcp1/full_result_check/predictions",
+  "domains": {
+    "music_tracker": {
+      "domain": "music_tracker",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "afabd538bbfe-b95775431438",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "music_tracker",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Please list the releases that have been downloaded for more than 20000 times.",
+                "pred_answer": "The complete list of releases that have been downloaded for more than 20000 times includes the following groups:\n\n1. 2001\n2. 808s & Heartbreak\n3. Alopecia\n4. Analog Worms Attack\n5. Compton: A Soundtrack by Dr. Dre\n6. Cosmogramma\n7. Deadringer\n8. Demon Days\n9. Enter the Wu-Tang (36 Chambers)\n10. Feed the Animals\n11. Force Back to Sleep\n12. Fortune\n13. Good Kid, M.A.A.D City\n14. Gorillaz\n15. Graduation\n16. Head Rush\n17. Home Brew\n18. Hooray for Boobies\n19. Illmatic\n20. JJ N° 2\n21. Lemonade\n22. Man on the Moon: The End of Day\n23. Mecca and the Soul Brother\n24. My Beautiful Dark Twisted Fantasy\n25. Operation: Doomsday\n26. Perfect Hair\n27. Plastic Beach\n28. Ready to Die\n29. Recovery\n30. Relapse\n31. Run the Jewels\n32. Sad Clown Bad Summer 9\n33. Since I Left You\n34. Snafu EP\n35. Southernplayalisticadillacmuzik\n36. Take Care\n37. Tetra\n38. Tha Carter III\n39. The 20/20 Experience\n40. The Blueprint 3\n41. The Chronic\n42. The Good Fight\n43. The Heist\n44. The Life of Pablo\n45. The Marshall Mathers LP\n46. The Marshall Mathers LP 2\n47. The Money Store\n48. The Way\n49. The What CD\n50. The What CD Volume 2\n51. Thriller\n52. To Pimp a Butterfly\n53. Watch the Throne\n54. Wolf\n55. Yeezus\n\nThese are the names of the albums or tracks that have been downloaded for more than 20000 times.",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 20,
+                  "extra_steps": 17,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction lists almost all the same releases, but it merges \"good kid\" and \"m.a.a.d city\" into a single entry \"good kid, m.a.a.d city\" instead of providing the two separate items required by the ground truth. Therefore the set of items does not exactly match.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: [\"['thriller', 'the chronic', 'mecca and the soul brother', 'enter the wu-tang (36 chambers)', 'illmatic', 'ready to die', 'southernplayalisticadillacmuzik', 'operation: doomsday', 'analog worms attack', '2001', 'hooray for boobies', 'since i left you', 'the marshall mathers lp', 'gorillaz', 'deadringer', 'demon days', 'sad clown bad summer 9', 'graduation', 'head rush', 'alopecia', 'the what cd', 'the what cd volume 2', '808s &amp; heartbreak', 'tha carter iii', 'feed the animals', 'relapse', 'jj n&deg; 2', 'the blueprint 3', 'man on the moon: the end of day', 'cosmogramma', 'recovery', 'snafu ep', 'my beautiful dark twisted fantasy', 'plastic beach', 'watch the throne', 'the way', 'take care', 'the money store', 'home brew', 'fortune', 'tetra', 'the heist', 'good kid, m.a.a.d city', 'the 20/20 experience', 'wolf', 'yeezus', 'run the jewels', 'force back to sleep', 'the marshall mathers lp 2', 'perfect hair', 'to pimp a butterfly', 'the good fight', 'compton: a soundtrack by dr. dre', 'the life of pablo', 'lemonade']\"]\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    }
+  },
+  "summary": {
+    "n_domains": 1,
+    "n_paired_dialogues": 1,
+    "n_missing_predictions": 0,
+    "n_extra_predictions": 0,
+    "n_samples": 1,
+    "n_correct": 0.0,
+    "mean_dialogue_score": 0.0,
+    "min_dialogue_score": 0.0,
+    "max_dialogue_score": 0.0,
+    "pass_at_k": 0.0,
+    "pass_power_k": 0.0
+  },
+  "evaluation_errors": {
+    "music_tracker": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "music_tracker",
+        "uuid": "afabd538bbfe-b95775431438",
+        "time": "2026-12-29T13:54:32.377736+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "retrieve_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "music_tracker",
+        "uuid": "afabd538bbfe-b95775431438",
+        "time": "2026-12-29T13:54:39.439232+00:00"
+      }
+    ]
+  },
+  "error_report_file": "<repo>/results/subtask1/mcp1/full_result_check/eval_judge_retry/music_tracker_1/results.errors.json"
+}

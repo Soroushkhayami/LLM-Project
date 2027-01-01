@@ -1,0 +1,54 @@
+[
+  {
+    "uuid": "6e317bcd6839-8f174b8bf941",
+    "domain": "books",
+    "status": "success",
+    "error": "",
+    "duration_s": 23.146796835000714,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "How many books were ordered in the last month of the year 2020?",
+        "answer": "The number of books ordered in the last month of the year 2020 is 193.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_order_1",
+                "key_name": "order_date",
+                "value": "2020",
+                "condition": "contains"
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "filtered_order_1",
+                "key_name": "order_date",
+                "value": "2020-12-",
+                "condition": "contains"
+              }
+            },
+            {
+              "name": "aggregate_data",
+              "arguments": {
+                "data_label": "filtered_order_2",
+                "key_name": null,
+                "aggregation_operation": "count"
+              }
+            },
+            {
+              "name": "aggregate_data",
+              "arguments": {
+                "data_label": "filtered_order_2",
+                "key_name": "order_id",
+                "aggregation_operation": "count"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

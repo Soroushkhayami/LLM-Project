@@ -1,0 +1,19 @@
+[
+  {
+    "uuid": "ac8f8d8803cd-ff24d176e3af",
+    "domain": "shakespeare",
+    "status": "error",
+    "error": "Agent timed out after 300.0 seconds",
+    "duration_s": 300.79633306100004,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "List the scene numbers involving the character named Sir Toby Belch in the Twelfth Night.",
+        "answer": "",
+        "sequence": {
+          "tool_call": []
+        }
+      }
+    ]
+  }
+]

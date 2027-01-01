@@ -1,0 +1,601 @@
+{
+  "totals": {
+    "SLOT": {
+      "questions": 12,
+      "lookup_calls": 321,
+      "lookup_seconds": 12.1,
+      "baseline": {
+        "filters right (unofficial)": "7/18",
+        "prompt_tokens": 145304,
+        "seconds_without_lookup": 278.7
+      },
+      "with values": {
+        "filters right (unofficial)": "11/18",
+        "prompt_tokens": 130434,
+        "seconds_without_lookup": 261.9
+      }
+    },
+    "SEL": {
+      "questions": 13,
+      "lookup_calls": 330,
+      "lookup_seconds": 122.7,
+      "baseline": {
+        "filters right (unofficial)": "6/15",
+        "prompt_tokens": 381195,
+        "seconds_without_lookup": 995.1
+      },
+      "with values": {
+        "filters right (unofficial)": "9/15",
+        "prompt_tokens": 414940,
+        "seconds_without_lookup": 742.5
+      }
+    },
+    "all": {
+      "questions": 25,
+      "lookup_calls": 651,
+      "lookup_seconds": 134.8,
+      "baseline": {
+        "filters right (unofficial)": "13/33",
+        "prompt_tokens": 526499,
+        "seconds_without_lookup": 1273.8
+      },
+      "with values": {
+        "filters right (unofficial)": "20/33",
+        "prompt_tokens": 545374,
+        "seconds_without_lookup": 1004.4
+      }
+    }
+  },
+  "questions": [
+    {
+      "domain": "mondial_geo",
+      "style": "SLOT",
+      "lookup_calls": 21,
+      "lookup_seconds": 0.2,
+      "lookup_complete": true,
+      "characters": 0,
+      "baseline": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 8.9,
+        "model_replies": 2,
+        "prompt_tokens": 5617
+      },
+      "with values": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 9.8,
+        "model_replies": 2,
+        "prompt_tokens": 5617
+      }
+    },
+    {
+      "domain": "books",
+      "style": "SLOT",
+      "lookup_calls": 9,
+      "lookup_seconds": 0.1,
+      "lookup_complete": true,
+      "characters": 376,
+      "baseline": {
+        "filters": 1,
+        "right": 0,
+        "seconds": 22.9,
+        "model_replies": 5,
+        "prompt_tokens": 15700
+      },
+      "with values": {
+        "filters": 1,
+        "right": 0,
+        "seconds": 12.6,
+        "model_replies": 2,
+        "prompt_tokens": 5623
+      }
+    },
+    {
+      "domain": "computer_student",
+      "style": "SLOT",
+      "lookup_calls": 2,
+      "lookup_seconds": 0.0,
+      "lookup_complete": true,
+      "characters": 300,
+      "baseline": {
+        "filters": 1,
+        "right": 0,
+        "seconds": 45.7,
+        "model_replies": 12,
+        "prompt_tokens": 39063
+      },
+      "with values": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 9.5,
+        "model_replies": 3,
+        "prompt_tokens": 7786
+      }
+    },
+    {
+      "domain": "restaurant",
+      "style": "SLOT",
+      "lookup_calls": 29,
+      "lookup_seconds": 0.5,
+      "lookup_complete": true,
+      "characters": 557,
+      "baseline": {
+        "filters": 1,
+        "right": 0,
+        "seconds": 7.1,
+        "model_replies": 2,
+        "prompt_tokens": 5097
+      },
+      "with values": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 20.2,
+        "model_replies": 5,
+        "prompt_tokens": 15769
+      }
+    },
+    {
+      "domain": "coinmarketcap",
+      "style": "SLOT",
+      "lookup_calls": 80,
+      "lookup_seconds": 2.6,
+      "lookup_complete": true,
+      "characters": 2161,
+      "baseline": {
+        "filters": 2,
+        "right": 0,
+        "seconds": 15.1,
+        "model_replies": 3,
+        "prompt_tokens": 10262
+      },
+      "with values": {
+        "filters": 2,
+        "right": 0,
+        "seconds": 26.4,
+        "model_replies": 4,
+        "prompt_tokens": 17826
+      }
+    },
+    {
+      "domain": "european_football_1",
+      "style": "SLOT",
+      "lookup_calls": 7,
+      "lookup_seconds": 0.1,
+      "lookup_complete": true,
+      "characters": 311,
+      "baseline": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 7.8,
+        "model_replies": 3,
+        "prompt_tokens": 7611
+      },
+      "with values": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 13.7,
+        "model_replies": 3,
+        "prompt_tokens": 8168
+      }
+    },
+    {
+      "domain": "airline",
+      "style": "SLOT",
+      "lookup_calls": 20,
+      "lookup_seconds": 4.0,
+      "lookup_complete": true,
+      "characters": 378,
+      "baseline": {
+        "filters": 4,
+        "right": 1,
+        "seconds": 89.6,
+        "model_replies": 4,
+        "prompt_tokens": 18572
+      },
+      "with values": {
+        "filters": 4,
+        "right": 1,
+        "seconds": 64.2,
+        "model_replies": 4,
+        "prompt_tokens": 15587
+      }
+    },
+    {
+      "domain": "music_tracker",
+      "style": "SLOT",
+      "lookup_calls": 19,
+      "lookup_seconds": 0.7,
+      "lookup_complete": true,
+      "characters": 455,
+      "baseline": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 13.1,
+        "model_replies": 2,
+        "prompt_tokens": 5419
+      },
+      "with values": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 17.4,
+        "model_replies": 3,
+        "prompt_tokens": 8853
+      }
+    },
+    {
+      "domain": "menu",
+      "style": "SLOT",
+      "lookup_calls": 79,
+      "lookup_seconds": 2.3,
+      "lookup_complete": true,
+      "characters": 1674,
+      "baseline": {
+        "filters": 1,
+        "right": 0,
+        "seconds": 23.3,
+        "model_replies": 3,
+        "prompt_tokens": 10125
+      },
+      "with values": {
+        "filters": 1,
+        "right": 0,
+        "seconds": 27.9,
+        "model_replies": 3,
+        "prompt_tokens": 12022
+      }
+    },
+    {
+      "domain": "law_episode",
+      "style": "SLOT",
+      "lookup_calls": 31,
+      "lookup_seconds": 0.5,
+      "lookup_complete": true,
+      "characters": 1433,
+      "baseline": {
+        "filters": 3,
+        "right": 1,
+        "seconds": 11.2,
+        "model_replies": 2,
+        "prompt_tokens": 5806
+      },
+      "with values": {
+        "filters": 3,
+        "right": 3,
+        "seconds": 19.9,
+        "model_replies": 2,
+        "prompt_tokens": 7627
+      }
+    },
+    {
+      "domain": "address",
+      "style": "SLOT",
+      "lookup_calls": 20,
+      "lookup_seconds": 1.1,
+      "lookup_complete": true,
+      "characters": 585,
+      "baseline": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 21.2,
+        "model_replies": 3,
+        "prompt_tokens": 13718
+      },
+      "with values": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 23.7,
+        "model_replies": 3,
+        "prompt_tokens": 14162
+      }
+    },
+    {
+      "domain": "university",
+      "style": "SLOT",
+      "lookup_calls": 4,
+      "lookup_seconds": 0.0,
+      "lookup_complete": true,
+      "characters": 454,
+      "baseline": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 12.8,
+        "model_replies": 3,
+        "prompt_tokens": 8314
+      },
+      "with values": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 16.6,
+        "model_replies": 4,
+        "prompt_tokens": 11394
+      }
+    },
+    {
+      "domain": "authors",
+      "style": "SEL",
+      "lookup_calls": 16,
+      "lookup_seconds": 38.2,
+      "lookup_complete": true,
+      "characters": 671,
+      "baseline": {
+        "filters": 1,
+        "right": 0,
+        "seconds": 62.2,
+        "model_replies": 5,
+        "prompt_tokens": 30709
+      },
+      "with values": {
+        "filters": 1,
+        "right": 0,
+        "seconds": 82.0,
+        "model_replies": 6,
+        "prompt_tokens": 39526
+      }
+    },
+    {
+      "domain": "world_development_indicators",
+      "style": "SEL",
+      "lookup_calls": 91,
+      "lookup_seconds": 1.3,
+      "lookup_complete": true,
+      "characters": 2704,
+      "baseline": {
+        "filters": 1,
+        "right": 0,
+        "seconds": 18.9,
+        "model_replies": 2,
+        "prompt_tokens": 11979
+      },
+      "with values": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 32.4,
+        "model_replies": 2,
+        "prompt_tokens": 14748
+      }
+    },
+    {
+      "domain": "shakespeare",
+      "style": "SEL",
+      "lookup_calls": 62,
+      "lookup_seconds": 6.7,
+      "lookup_complete": true,
+      "characters": 959,
+      "baseline": {
+        "filters": 2,
+        "right": 0,
+        "seconds": 300.6,
+        "model_replies": 1,
+        "prompt_tokens": 0
+      },
+      "with values": {
+        "filters": 2,
+        "right": 0,
+        "seconds": 37.2,
+        "model_replies": 3,
+        "prompt_tokens": 21559
+      }
+    },
+    {
+      "domain": "codebase_comments",
+      "style": "SEL",
+      "lookup_calls": 15,
+      "lookup_seconds": 5.5,
+      "lookup_complete": true,
+      "characters": 576,
+      "baseline": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 28.4,
+        "model_replies": 3,
+        "prompt_tokens": 19009
+      },
+      "with values": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 31.8,
+        "model_replies": 3,
+        "prompt_tokens": 19656
+      }
+    },
+    {
+      "domain": "soccer_2016",
+      "style": "SEL",
+      "lookup_calls": 1,
+      "lookup_seconds": 0.0,
+      "lookup_complete": true,
+      "characters": 0,
+      "baseline": {
+        "filters": 1,
+        "right": 0,
+        "seconds": 26.1,
+        "model_replies": 2,
+        "prompt_tokens": 12076
+      },
+      "with values": {
+        "filters": 1,
+        "right": 0,
+        "seconds": 28.6,
+        "model_replies": 3,
+        "prompt_tokens": 18436
+      }
+    },
+    {
+      "domain": "talkingdata",
+      "style": "SEL",
+      "lookup_calls": 14,
+      "lookup_seconds": 1.7,
+      "lookup_complete": true,
+      "characters": 301,
+      "baseline": {
+        "filters": 1,
+        "right": 0,
+        "seconds": 22.6,
+        "model_replies": 2,
+        "prompt_tokens": 11923
+      },
+      "with values": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 23.0,
+        "model_replies": 2,
+        "prompt_tokens": 12042
+      }
+    },
+    {
+      "domain": "book_publishing_company",
+      "style": "SEL",
+      "lookup_calls": 15,
+      "lookup_seconds": 0.2,
+      "lookup_complete": true,
+      "characters": 0,
+      "baseline": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 300.1,
+        "model_replies": 13,
+        "prompt_tokens": 147025
+      },
+      "with values": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 299.9,
+        "model_replies": 13,
+        "prompt_tokens": 147025
+      }
+    },
+    {
+      "domain": "world",
+      "style": "SEL",
+      "lookup_calls": 27,
+      "lookup_seconds": 0.6,
+      "lookup_complete": true,
+      "characters": 278,
+      "baseline": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 28.0,
+        "model_replies": 2,
+        "prompt_tokens": 12661
+      },
+      "with values": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 26.8,
+        "model_replies": 3,
+        "prompt_tokens": 19474
+      }
+    },
+    {
+      "domain": "disney",
+      "style": "SEL",
+      "lookup_calls": 23,
+      "lookup_seconds": 0.6,
+      "lookup_complete": true,
+      "characters": 400,
+      "baseline": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 24.1,
+        "model_replies": 3,
+        "prompt_tokens": 18394
+      },
+      "with values": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 21.0,
+        "model_replies": 2,
+        "prompt_tokens": 12227
+      }
+    },
+    {
+      "domain": "olympics",
+      "style": "SEL",
+      "lookup_calls": 12,
+      "lookup_seconds": 7.7,
+      "lookup_complete": true,
+      "characters": 298,
+      "baseline": {
+        "filters": 2,
+        "right": 1,
+        "seconds": 39.1,
+        "model_replies": 4,
+        "prompt_tokens": 25463
+      },
+      "with values": {
+        "filters": 2,
+        "right": 1,
+        "seconds": 47.0,
+        "model_replies": 6,
+        "prompt_tokens": 38849
+      }
+    },
+    {
+      "domain": "bike_share_1",
+      "style": "SEL",
+      "lookup_calls": 35,
+      "lookup_seconds": 60.0,
+      "lookup_complete": false,
+      "characters": 888,
+      "baseline": {
+        "filters": 1,
+        "right": 0,
+        "seconds": 69.6,
+        "model_replies": 4,
+        "prompt_tokens": 27020
+      },
+      "with values": {
+        "filters": 1,
+        "right": 0,
+        "seconds": 53.4,
+        "model_replies": 4,
+        "prompt_tokens": 26614
+      }
+    },
+    {
+      "domain": "cars",
+      "style": "SEL",
+      "lookup_calls": 14,
+      "lookup_seconds": 0.2,
+      "lookup_complete": true,
+      "characters": 376,
+      "baseline": {
+        "filters": 1,
+        "right": 0,
+        "seconds": 51.0,
+        "model_replies": 7,
+        "prompt_tokens": 46466
+      },
+      "with values": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 22.4,
+        "model_replies": 2,
+        "prompt_tokens": 12437
+      }
+    },
+    {
+      "domain": "beer_factory",
+      "style": "SEL",
+      "lookup_calls": 5,
+      "lookup_seconds": 0.0,
+      "lookup_complete": true,
+      "characters": 472,
+      "baseline": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 24.4,
+        "model_replies": 3,
+        "prompt_tokens": 18470
+      },
+      "with values": {
+        "filters": 1,
+        "right": 1,
+        "seconds": 37.0,
+        "model_replies": 5,
+        "prompt_tokens": 32347
+      }
+    }
+  ]
+}

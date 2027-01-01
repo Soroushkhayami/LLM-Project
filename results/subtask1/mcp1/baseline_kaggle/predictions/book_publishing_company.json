@@ -1,0 +1,19 @@
+[
+  {
+    "uuid": "5661cd917583-3db42fe063eb",
+    "domain": "book_publishing_company",
+    "status": "error",
+    "error": "Agent timed out after 300.0 seconds",
+    "duration_s": 300.12610015099926,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "Among all employees, who have job level greater than 200. State the employee name and job description.",
+        "answer": "",
+        "sequence": {
+          "tool_call": []
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "uuid": "a823e527d383-640fed4063ec",
+    "domain": "beer_factory",
+    "status": "success",
+    "error": "",
+    "duration_s": 24.58481346100598,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "State the coordinate of Sac State American River Courtyard.",
+        "answer": "The coordinates of Sac State American River Courtyard are latitude: 38.566129 and longitude: -121.426432.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "select_data_equal_to",
+              "arguments": {
+                "data_label": "retrieved_location_1",
+                "key_name": "location_LocationName",
+                "value": "Sac State American River Courtyard"
+              }
+            },
+            {
+              "name": "sort_data_ascending",
+              "arguments": {
+                "data_label": "filtered_location_1",
+                "key_name": "geolocation_Latitude",
+                "ascending": true
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

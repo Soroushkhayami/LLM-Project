@@ -1,0 +1,387 @@
+{
+  "groundedness_k": 1,
+  "metrics_version": 2,
+  "capability_name": "capability_bi_apis",
+  "tool_connection": {
+    "backend": "local",
+    "mode": "stdio",
+    "server_url": null
+  },
+  "groundtruth_dir": "<vakra>/data/splits/mcp1_mini_dev/capability_1_bi_apis/output",
+  "prediction_dir": "<repo>/results/subtask1/mcp1/kaggle_session_4/max_tokens_1024_uninterrupted/predictions",
+  "domains": {
+    "book_publishing_company": {
+      "domain": "book_publishing_company",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "5661cd917583-3db42fe063eb",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "book_publishing_company",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "Among all employees, who have job level greater than 200. State the employee name and job description.",
+                "pred_answer": "Now that we have the filtered data with employees having job levels greater than 200, we can extract the employee names and job descriptions.\n\nLet's proceed with extracting the employee names and job descriptions:\n\nFirst, we will extract the employee names and job descriptions from the filtered data.\n\nWe will use the `select_data_greater_than` function to filter the employees with job levels greater than 200 and then extract the employee names and job descriptions.\n\nLet's extract the employee names and job descriptions from the filtered data.\n\nSince we have the filtered data with employees having job levels greater than 200, we can now extract the employee names and job descriptions.\n\nTo do this, we will use the `select_data_greater_than` function to filter the employees with job levels greater than 200 and then extract the employee names and job descriptions.\n\nLet's extract the employee names and job descriptions from the filtered data.\n\nWe will use the `select_data_greater_than` function to filter the employees with job levels greater than 200 and then extract the employee names and job descriptions.\n\nLet's extract the employee names and job descriptions from the filtered data.\n\nSince we have the filtered data with employees having job levels greater than 200, we can now extract the employee names and job descriptions.\n\nTo do this, we will use the `select_data_greater_than` function to filter the employees with job levels greater than 200 and then extract the employee names and job descriptions.\n\nLet's extract the employee names and job descriptions from the filtered data.\n\nWe will use the `select_data_greater_than` function to filter the employees with job levels greater than 200 and then extract the employee names and job descriptions.\n\nLet's extract the employee names and job descriptions from the filtered data.\n\nSince we have the filtered data with employees having job levels greater than 200, we can now extract the employee names and job descriptions.\n\nTo do this, we will use the `select_data_greater_than` function to filter the employees with job levels greater than 200 and then extract the employee names and job descriptions.\n\nLet's extract the employee names and job descriptions from the filtered data.\n\nWe will use the `select_data_greater_than` function to filter the employees with job levels greater than 200 and then extract the employee names and job descriptions.\n\nLet's extract the employee names and job descriptions from the filtered data.\n\nSince we have the filtered data with employees having job levels greater than 200, we can now extract the employee names and job descriptions.\n\nTo do this, we will use the `select_data_greater_than` function to filter the employees with job levels greater than 200 and then extract the employee names and job descriptions.\n\nLet's extract the employee names and job descriptions from the filtered data.\n\nWe will use the `select_data_greater_than` function to filter the employees with job levels greater than 200 and then extract the employee names and job descriptions.\n\nLet's extract the employee names and job descriptions from the filtered data.\n\nSince we have the filtered data with employees having job levels greater than 200, we can now extract the employee names and job descriptions.\n\nTo do this, we will use the `select_data_greater_than` function to filter the employees with job levels greater than 200 and then extract the employee names and job descriptions.\n\nLet's extract the employee names and job descriptions from the filtered data.\n\nWe will use the `select_data_greater_than` function to filter the employees with job levels greater than 200 and then extract the employee names and job descriptions.\n\nLet's extract the employee names and job descriptions from the filtered data.\n\nSince we have the filtered data with employees having job levels greater than 200, we can now extract the employee names and job descriptions.\n\nTo do this, we will use the `select_data_greater_than` function to filter the employees with job levels greater than 200 and then extract the employee names and job descriptions.\n\nLet's extract the employee names and job descriptions from the filtered data.\n\nWe will use the `select_data_greater_than` function to filter the employees with job levels greater than 200 and then extract the employee names and job descriptions.\n\nLet's extract the employee names and job descriptions from the filtered data.\n\nSince we have the filtered data with employees having job levels greater than 200, we can now extract the employee names and job descriptions.\n\nTo do this, we will use the `select_data_greater_than` function to filter the employees with job levels greater than 200 and then extract the employee names and job descriptions.\n\nLet's extract the employee names and job descriptions from the filtered data.\n\nWe will use the `select_data_greater_than` function to filter the employees with job levels greater than 200 and then extract the employee names and job descriptions.\n\nLet's extract the employee names and job descriptions from the filtered data.\n\nSince we have the filtered data with employees having job levels greater than 20",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 5,
+                  "pred_steps": 20,
+                  "extra_steps": 15,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction does not provide the employee name and job description (carlos, hernadez, publisher) and instead repeats procedural text, so it fails to answer the question.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: [\"[['Carlos', 'Francisco', 'Matti', 'Maria', 'Philip'], ['Hernadez', 'Chang', 'Karttunen', 'Pontes', 'Cramer'], ['Publisher', 'Chief Financial Officier', 'Managing Editor', 'Publisher', 'Chief Executive Officer']]\"]\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    },
+    "shakespeare": {
+      "domain": "shakespeare",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "ac8f8d8803cd-ff24d176e3af",
+          "score": 0.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "shakespeare",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 0.0,
+            "pass_at_k": 0.0,
+            "pass_power_k": 0.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "List the scene numbers involving the character named Sir Toby Belch in the Twelfth Night.",
+                "pred_answer": "<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"retrieved_works_1\", \"key_name\": \"characters_CharName\", \"value\": \"Sir Toby Belch\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"retrieved_works_1\", \"key_name\": \"chapters_Act\", \"value\": \"Twelfth Night\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_contains\", \"arguments\": {\"data_label\": \"retrieved_works_1\", \"key_name\": \"chapters_Description\", \"value\": \"Sir Toby Belch\", \"condition\": \"contains\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"retrieved_works_1\", \"key_name\": \"chapters_Scene\", \"value\": \"Scene number\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"sort_data_ascending\", \"arguments\": {\"data_label\": \"filtered_chapters_1\", \"key_name\": \"chapters_Scene\", \"ascending\": true}}\n</tool_call>\n<tool_call>\n{\"name\": \"sort_data_ascending\", \"arguments\": {\"data_label\": \"filtered_chapters_2\", \"key_name\": \"chapters_Scene\", \"ascending\": true}}\n</tool_call>\n<tool_call>\n{\"name\": \"concatenate_data\", \"arguments\": {\"data_label_1\": \"filtered_chapters_1\", \"data_label_2\": \"filtered_chapters_2\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"concatenated_data_1\", \"key_name\": \"chapters_Scene\", \"value\": \"Scene number\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_contains\", \"arguments\": {\"data_label\": \"concatenated_data_1\", \"key_name\": \"chapters_Description\", \"value\": \"Sir Toby Belch\", \"condition\": \"contains\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"concatenated_data_1\", \"key_name\": \"chapters_Scene\", \"value\": \"Scene number\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"concatenated_data_1\", \"key_name\": \"chapters_Description\", \"value\": \"Sir Toby Belch\", \"condition\": \"contains\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"concatenated_data_1\", \"key_name\": \"chapters_Scene\", \"value\": \"Scene number\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"concatenated_data_1\", \"key_name\": \"chapters_Description\", \"value\": \"Sir Toby Belch\", \"condition\": \"contains\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"concatenated_data_1\", \"key_name\": \"chapters_Scene\", \"value\": \"Scene number\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"concatenated_data_1\", \"key_name\": \"chapters_Description\", \"value\": \"Sir Toby Belch\", \"condition\": \"contains\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"concatenated_data_1\", \"key_name\": \"chapters_Scene\", \"value\": \"Scene number\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"concatenated_data_1\", \"key_name\": \"chapters_Description\", \"value\": \"Sir Toby Belch\", \"condition\": \"contains\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"concatenated_data_1\", \"key_name\": \"chapters_Scene\", \"value\": \"Scene number\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"concatenated_data_1\", \"key_name\": \"chapters_Description\", \"value\": \"Sir Toby Belch\", \"condition\": \"contains\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"concatenated_data_1\", \"key_name\": \"chapters_Scene\", \"value\": \"Scene number\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"concatenated_data_1\", \"key_name\": \"chapters_Description\", \"value\": \"Sir Toby Belch\", \"condition\": \"contains\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"select_data_equal_to\", \"arguments\": {\"data_label\": \"concatenated_data_1\", \"key_name\":",
+                "score": 0.0,
+                "pass_at_k": 0.0,
+                "pass_power_k": 0.0,
+                "metadata": {
+                  "gt_steps": 5,
+                  "pred_steps": 1,
+                  "extra_steps": 0,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 0.0,
+                  "groundedness_score": null,
+                  "score_explanation": {
+                    "answer": "The prediction consists only of tool call snippets and does not provide the list of scene numbers (3, 5, 1, 2, 4). It fails to answer the question, so the score is 0.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: ['3', '5', '1', '2', '4']\n",
+                    "groundedness": null
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 0.0,
+        "mean_dialogue_score": 0.0,
+        "min_dialogue_score": 0.0,
+        "max_dialogue_score": 0.0,
+        "pass_at_k": 0.0,
+        "pass_power_k": 0.0
+      }
+    }
+  },
+  "summary": {
+    "n_domains": 2,
+    "n_paired_dialogues": 2,
+    "n_missing_predictions": 0,
+    "n_extra_predictions": 0,
+    "n_samples": 2,
+    "n_correct": 0.0,
+    "mean_dialogue_score": 0.0,
+    "min_dialogue_score": 0.0,
+    "max_dialogue_score": 0.0,
+    "pass_at_k": 0.0,
+    "pass_power_k": 0.0
+  },
+  "evaluation_errors": {
+    "book_publishing_company": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_greater_than",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "book_publishing_company",
+        "uuid": "5661cd917583-3db42fe063eb",
+        "time": "2026-12-30T20:27:07.070422+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "get_employee_fnames",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "book_publishing_company",
+        "uuid": "5661cd917583-3db42fe063eb",
+        "time": "2026-12-30T20:27:14.267398+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "get_employee_lnames",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 3,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "book_publishing_company",
+        "uuid": "5661cd917583-3db42fe063eb",
+        "time": "2026-12-30T20:27:21.324607+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "get_jobs_job_descs",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 4,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "book_publishing_company",
+        "uuid": "5661cd917583-3db42fe063eb",
+        "time": "2026-12-30T20:27:28.376560+00:00"
+      }
+    ],
+    "shakespeare": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_equal_to",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "shakespeare",
+        "uuid": "ac8f8d8803cd-ff24d176e3af",
+        "time": "2026-12-30T20:27:46.151316+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "select_data_equal_to",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "shakespeare",
+        "uuid": "ac8f8d8803cd-ff24d176e3af",
+        "time": "2026-12-30T20:27:53.230086+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "get_chapters_Scenes",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 3,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "shakespeare",
+        "uuid": "ac8f8d8803cd-ff24d176e3af",
+        "time": "2026-12-30T20:28:00.338501+00:00"
+      }
+    ]
+  },
+  "error_report_file": "<repo>/results/subtask1/mcp1/kaggle_session_4/max_tokens_1024_uninterrupted/eval_partial_unofficial/results.errors.json"
+}

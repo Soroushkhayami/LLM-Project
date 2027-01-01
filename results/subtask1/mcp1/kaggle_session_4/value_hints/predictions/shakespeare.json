@@ -1,0 +1,38 @@
+[
+  {
+    "uuid": "ac8f8d8803cd-ff24d176e3af",
+    "domain": "shakespeare",
+    "status": "success",
+    "error": "",
+    "duration_s": 37.220956688000115,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "List the scene numbers involving the character named Sir Toby Belch in the Twelfth Night.",
+        "answer": "The scene numbers involving the character named Sir Toby Belch in the Twelfth Night are:\n\n1, 1\n\nThese scene numbers correspond to the scenes where Sir Toby Belch is mentioned in the text.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "select_data_contains",
+              "arguments": {
+                "data_label": "retrieved_works_1",
+                "key_name": "paragraphs_PlainText",
+                "value": "[Enter SIR TOBY BELCH]",
+                "condition": "contains"
+              }
+            },
+            {
+              "name": "select_data_contains",
+              "arguments": {
+                "data_label": "filtered_works_1",
+                "key_name": "paragraphs_PlainText",
+                "value": "[Enter SIR TOBY BELCH]",
+                "condition": "contains"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "d80c9bf910f1-7b744d74a88a",
+    "domain": "address"
+  },
+  {
+    "uuid": "1b288c5c6dc9-4b1523dfe516",
+    "domain": "airline"
+  },
+  {
+    "uuid": "840942187214-2831cfb2d99a",
+    "domain": "authors"
+  },
+  {
+    "uuid": "10050cfaf017-e0a24798f9e8",
+    "domain": "bike_share_1"
+  },
+  {
+    "uuid": "e71440999ce8-0cabbb1b3885",
+    "domain": "law_episode"
+  },
+  {
+    "uuid": "5caddc4c49de-95b66cea17d7",
+    "domain": "olympics"
+  },
+  {
+    "uuid": "ac8f8d8803cd-ff24d176e3af",
+    "domain": "shakespeare"
+  }
+]

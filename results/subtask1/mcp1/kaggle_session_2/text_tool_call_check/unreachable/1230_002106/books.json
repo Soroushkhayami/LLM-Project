@@ -1,0 +1,19 @@
+[
+  {
+    "uuid": "6e317bcd6839-8f174b8bf941",
+    "domain": "books",
+    "status": "error",
+    "error": "OpenAIModelNotFoundError Error code: 404",
+    "duration_s": 0.9792439770026249,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "How many books were ordered in the last month of the year 2020?",
+        "answer": "",
+        "sequence": {
+          "tool_call": []
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "uuid": "486ea46224d1-c6678e44d30a",
+    "domain": "world",
+    "status": "success",
+    "error": "",
+    "duration_s": 26.790072258999317,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "What is the GNP of the country where district \"Entre Rios\" belongs?",
+        "answer": "The GNP of the country where the district \"Entre Rios\" belongs is 340,238 million units.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "select_data_equal_to",
+              "arguments": {
+                "data_label": "retrieved_City_1",
+                "key_name": "City_District",
+                "value": "Entre Rios"
+              }
+            },
+            {
+              "name": "compute_data_mean",
+              "arguments": {
+                "data_label": "filtered_City_1",
+                "key_name": "Country_GNP"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

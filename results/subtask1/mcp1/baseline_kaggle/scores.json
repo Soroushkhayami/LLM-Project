@@ -1,0 +1,285 @@
+{
+  "summary": {
+    "SLOT": {
+      "questions": 12,
+      "Tool": 6,
+      "ArgN": 0,
+      "ArgV": 0,
+      "status": {
+        "success": 12
+      }
+    },
+    "SEL": {
+      "questions": 13,
+      "Tool": 2,
+      "ArgN": 0,
+      "ArgV": 0,
+      "status": {
+        "success": 12,
+        "error": 1
+      }
+    },
+    "all": {
+      "questions": 25,
+      "Tool": 8,
+      "ArgN": 0,
+      "ArgV": 0,
+      "status": {
+        "success": 24,
+        "error": 1
+      }
+    }
+  },
+  "questions": [
+    {
+      "uuid": "d80c9bf910f1-7b744d74a88a",
+      "domain": "address",
+      "style": "SLOT",
+      "status": "success",
+      "query": "What is the state for area code of 787?",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "1b288c5c6dc9-4b1523dfe516",
+      "domain": "airline",
+      "style": "SLOT",
+      "status": "success",
+      "query": "How many flights from Charlotte Douglas International Airport to Austin - Bergstrom International Airport experienced serious reasons that cause flight cancellation?",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "840942187214-2831cfb2d99a",
+      "domain": "authors",
+      "style": "SEL",
+      "status": "success",
+      "query": "What is the oldest published book?",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "a823e527d383-640fed4063ec",
+      "domain": "beer_factory",
+      "style": "SEL",
+      "status": "success",
+      "query": "State the coordinate of Sac State American River Courtyard.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "10050cfaf017-e0a24798f9e8",
+      "domain": "bike_share_1",
+      "style": "SEL",
+      "status": "success",
+      "query": "Please list bikes id were used in trips which start station were installed in 2013.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "5661cd917583-3db42fe063eb",
+      "domain": "book_publishing_company",
+      "style": "SEL",
+      "status": "error",
+      "query": "Among all employees, who have job level greater than 200. State the employee name and job description.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "6e317bcd6839-8f174b8bf941",
+      "domain": "books",
+      "style": "SLOT",
+      "status": "success",
+      "query": "How many books were ordered in the last month of the year 2020?",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "1f58b1e965af-29698d7878a1",
+      "domain": "cars",
+      "style": "SEL",
+      "status": "success",
+      "query": "Show the origin country of Chevrolet Malibu.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "1960f609e439-e2b0d07a9c7c",
+      "domain": "codebase_comments",
+      "style": "SEL",
+      "status": "success",
+      "query": "How many solutions are in \"https://github.com/derickbailey/presentations-and-training.git\"?",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "06e387dae8db-15002c39ae40",
+      "domain": "coinmarketcap",
+      "style": "SLOT",
+      "status": "success",
+      "query": "List the names of coins that cannot be traded in 2014.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "39a28b2592a2-c089830d9f27",
+      "domain": "computer_student",
+      "style": "SLOT",
+      "status": "success",
+      "query": "List all the course IDs for professional or master/graduate courses.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "34a533dfd727-1bd5ad982571",
+      "domain": "disney",
+      "style": "SEL",
+      "status": "success",
+      "query": "How many horror movies are there?",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "6d05804bb8d7-ce9c739adff4",
+      "domain": "european_football_1",
+      "style": "SLOT",
+      "status": "success",
+      "query": "What's the name of the football division in the Netherlands?",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "e71440999ce8-0cabbb1b3885",
+      "domain": "law_episode",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Who was the nominee playing the role of Katrina Ludlow in the Law & Order series?",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "398991009da1-46b627593b44",
+      "domain": "menu",
+      "style": "SLOT",
+      "status": "success",
+      "query": "What is the page count for menu with page ID of 130?",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "55b7e50368aa-a06e76a0726d",
+      "domain": "mondial_geo",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Which two countries have the border in length of 803 km? Give the full names of the countries.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "afabd538bbfe-b95775431438",
+      "domain": "music_tracker",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Please list the releases that have been downloaded for more than 20000 times.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "5caddc4c49de-95b66cea17d7",
+      "domain": "olympics",
+      "style": "SEL",
+      "status": "success",
+      "query": "How many gold medals were given to the winners in the Ice Hockey Men's Ice Hockey event?",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "ee275d64dafc-2507f0fbbcca",
+      "domain": "restaurant",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Calculate the average rating of reviews for restaurants in Santa Cruz County.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "ac8f8d8803cd-ff24d176e3af",
+      "domain": "shakespeare",
+      "style": "SEL",
+      "status": "success",
+      "query": "List the scene numbers involving the character named Sir Toby Belch in the Twelfth Night.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "fe971e7f850a-7ea21d155f66",
+      "domain": "soccer_2016",
+      "style": "SEL",
+      "status": "success",
+      "query": "Identify by their ID all the overs in which the player with ID 7 was on strike.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "35a1befb81d1-1bd0be018db0",
+      "domain": "talkingdata",
+      "style": "SEL",
+      "status": "success",
+      "query": "How many users belong to \"Financial Information\" category?",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "adba6c0ec8a8-ed30570addcf",
+      "domain": "university",
+      "style": "SLOT",
+      "status": "success",
+      "query": "What is the total number of ranking criteria under the ranking system called Shanghai Ranking?",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "486ea46224d1-c6678e44d30a",
+      "domain": "world",
+      "style": "SEL",
+      "status": "success",
+      "query": "What is the GNP of the country where district \"Entre Rios\" belongs?",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "2ffd766bcf59-bbadd6012d19",
+      "domain": "world_development_indicators",
+      "style": "SEL",
+      "status": "success",
+      "query": "How many countries using the 1993 System of National Accounts methodology?",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    }
+  ]
+}

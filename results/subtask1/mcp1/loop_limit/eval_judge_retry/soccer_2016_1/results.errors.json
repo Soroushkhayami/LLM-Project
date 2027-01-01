@@ -1,0 +1,131 @@
+{
+  "capability_name": "capability_bi_apis",
+  "results_file": "<repo>/results/subtask1/mcp1/loop_limit/eval_judge_retry/soccer_2016_1/results.json",
+  "summary": {
+    "error_count": 2,
+    "ground_truth_tool_call_errors": 2,
+    "samples_with_errors": 1,
+    "samples_with_ground_truth_errors": 1,
+    "samples_with_llm_errors": 0,
+    "unresolved_ground_truth_calls": 2,
+    "recovered_ground_truth_calls": 0,
+    "failed_ground_truth_attempts": 8,
+    "failed_llm_call_attempts": 0,
+    "llm_call_errors": 0,
+    "resolved_llm_errors": 0,
+    "resolved_llm_call_attempts": 0,
+    "resolved_error_messages": [],
+    "error_messages": [
+      "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+    ]
+  },
+  "domains": {
+    "soccer_2016": {
+      "error_count": 2,
+      "ground_truth_tool_call_errors": 2,
+      "samples_with_errors": 1,
+      "samples_with_ground_truth_errors": 1,
+      "samples_with_llm_errors": 0,
+      "unresolved_ground_truth_calls": 2,
+      "recovered_ground_truth_calls": 0,
+      "failed_ground_truth_attempts": 8,
+      "failed_llm_call_attempts": 0,
+      "llm_call_errors": 0,
+      "resolved_llm_errors": 0,
+      "resolved_llm_call_attempts": 0,
+      "resolved_error_messages": [],
+      "error_messages": [
+        "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+      ],
+      "samples": {
+        "fe971e7f850a-7ea21d155f66": {
+          "error_count": 2,
+          "ground_truth_tool_call_errors": 2,
+          "samples_with_errors": 1,
+          "samples_with_ground_truth_errors": 1,
+          "samples_with_llm_errors": 0,
+          "unresolved_ground_truth_calls": 2,
+          "recovered_ground_truth_calls": 0,
+          "failed_ground_truth_attempts": 8,
+          "failed_llm_call_attempts": 0,
+          "llm_call_errors": 0,
+          "resolved_llm_errors": 0,
+          "resolved_llm_call_attempts": 0,
+          "resolved_error_messages": [],
+          "error_messages": [
+            "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          ],
+          "errors": [
+            {
+              "type": "ground_truth_tool_call",
+              "tool": "select_data_equal_to",
+              "dialogue_index": 0,
+              "turn_index": 0,
+              "tool_index": 1,
+              "attempt_count": 4,
+              "failed_attempt_count": 4,
+              "recovered": false,
+              "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+              "attempt_errors": [
+                {
+                  "attempt": 1,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 2,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 3,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 4,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                }
+              ],
+              "capability": "capability_bi_apis",
+              "domain": "soccer_2016",
+              "uuid": "fe971e7f850a-7ea21d155f66",
+              "time": "2026-12-29T16:31:06.211287+00:00"
+            },
+            {
+              "type": "ground_truth_tool_call",
+              "tool": "get_Over_Ids",
+              "dialogue_index": 0,
+              "turn_index": 0,
+              "tool_index": 2,
+              "attempt_count": 4,
+              "failed_attempt_count": 4,
+              "recovered": false,
+              "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+              "attempt_errors": [
+                {
+                  "attempt": 1,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 2,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 3,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 4,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                }
+              ],
+              "capability": "capability_bi_apis",
+              "domain": "soccer_2016",
+              "uuid": "fe971e7f850a-7ea21d155f66",
+              "time": "2026-12-29T16:31:13.294180+00:00"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "domains_without_error_tracking": []
+}

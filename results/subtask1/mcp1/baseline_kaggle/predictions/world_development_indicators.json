@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "2ffd766bcf59-bbadd6012d19",
+    "domain": "world_development_indicators",
+    "status": "success",
+    "error": "",
+    "duration_s": 19.378268275002483,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "How many countries using the 1993 System of National Accounts methodology?",
+        "answer": "There are 4 countries using the 1993 System of National Accounts methodology.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "compute_data_count",
+              "arguments": {
+                "data_label": "retrieved_data_1",
+                "key_name": "SystemOfNationalAccounts",
+                "aggregation_operation": "count",
+                "distinct": true,
+                "limit": -1
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

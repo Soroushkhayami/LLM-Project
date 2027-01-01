@@ -1,0 +1,280 @@
+{
+  "fired": 2,
+  "calls_with_unknown_arguments": 0,
+  "note": "summary.json counts the 3 correct get_full_column calls as unknown arguments, because it lists only VAKRA's tools.",
+  "questions": [
+    {
+      "domain": "mondial_geo",
+      "fired": false,
+      "reason": "3 rows or fewer",
+      "rows": 1,
+      "reference_values": 2,
+      "share_before": 1.0,
+      "share_after": 1.0
+    },
+    {
+      "domain": "books",
+      "fired": false,
+      "reason": "no table",
+      "rows": null
+    },
+    {
+      "domain": "computer_student",
+      "fired": false,
+      "reason": "3 rows or fewer",
+      "rows": 0,
+      "reference_values": 82,
+      "share_before": 0.0,
+      "share_after": 0.0
+    },
+    {
+      "domain": "restaurant",
+      "fired": false,
+      "reason": "no table",
+      "rows": null
+    },
+    {
+      "domain": "coinmarketcap",
+      "fired": true,
+      "reason": null,
+      "rows": 1635,
+      "outcome": "second answer",
+      "reads": [
+        {
+          "data_label": "filtered_data_2",
+          "vakra_calls": 2,
+          "column": "name",
+          "rows": 1635,
+          "complete": false,
+          "error": "The table has 1635 rows with 1626 different values, too many to read. Check your filters."
+        },
+        {
+          "data_label": "filtered_data_2",
+          "vakra_calls": 2,
+          "column": "name",
+          "rows": 1635,
+          "complete": false,
+          "error": "The table has 1635 rows with 1626 different values, too many to read. Check your filters."
+        }
+      ],
+      "extra_seconds": 74.9,
+      "vakra_calls": 4,
+      "reference_values": 31,
+      "share_before": 0.0,
+      "share_after": 0.0
+    },
+    {
+      "domain": "european_football_1",
+      "fired": false,
+      "reason": "3 rows or fewer",
+      "rows": 1
+    },
+    {
+      "domain": "airline",
+      "fired": false,
+      "reason": "3 rows or fewer",
+      "rows": 0
+    },
+    {
+      "domain": "music_tracker",
+      "fired": true,
+      "reason": null,
+      "rows": 55,
+      "outcome": "second answer",
+      "reads": [
+        {
+          "data_label": "filtered_data_1",
+          "vakra_calls": 19,
+          "column": "groupName",
+          "rows": 55,
+          "complete": true,
+          "different_values": 55,
+          "empty": 0,
+          "values": [
+            "2001",
+            "808s &amp; heartbreak",
+            "alopecia",
+            "analog worms attack",
+            "compton: a soundtrack by dr. dre",
+            "cosmogramma",
+            "deadringer",
+            "demon days",
+            "enter the wu-tang (36 chambers)",
+            "feed the animals",
+            "force back to sleep",
+            "fortune",
+            "good kid, m.a.a.d city",
+            "gorillaz",
+            "graduation",
+            "head rush",
+            "home brew",
+            "hooray for boobies",
+            "illmatic",
+            "jj n&deg; 2",
+            "lemonade",
+            "man on the moon: the end of day",
+            "mecca and the soul brother",
+            "my beautiful dark twisted fantasy",
+            "operation: doomsday",
+            "perfect hair",
+            "plastic beach",
+            "ready to die",
+            "recovery",
+            "relapse",
+            "run the jewels",
+            "sad clown bad summer 9",
+            "since i left you",
+            "snafu ep",
+            "southernplayalisticadillacmuzik",
+            "take care",
+            "tetra",
+            "tha carter iii",
+            "the 20/20 experience",
+            "the blueprint 3",
+            "the chronic",
+            "the good fight",
+            "the heist",
+            "the life of pablo",
+            "the marshall mathers lp",
+            "the marshall mathers lp 2",
+            "the money store",
+            "the way",
+            "the what cd",
+            "the what cd volume 2",
+            "thriller",
+            "to pimp a butterfly",
+            "watch the throne",
+            "wolf",
+            "yeezus"
+          ],
+          "repeated": {}
+        }
+      ],
+      "extra_seconds": 35.7,
+      "vakra_calls": 19,
+      "reference_values": 55,
+      "share_before": 0.055,
+      "share_after": 0.964
+    },
+    {
+      "domain": "menu",
+      "fired": false,
+      "reason": "3 rows or fewer",
+      "rows": 0
+    },
+    {
+      "domain": "law_episode",
+      "fired": false,
+      "reason": "3 rows or fewer",
+      "rows": 1
+    },
+    {
+      "domain": "address",
+      "fired": false,
+      "reason": "not a list question",
+      "rows": 174
+    },
+    {
+      "domain": "university",
+      "fired": false,
+      "reason": "no table",
+      "rows": null
+    },
+    {
+      "domain": "authors",
+      "fired": false,
+      "reason": "no table",
+      "rows": null
+    },
+    {
+      "domain": "world_development_indicators",
+      "fired": false,
+      "reason": "3 rows or fewer",
+      "rows": 0
+    },
+    {
+      "domain": "shakespeare",
+      "fired": false,
+      "reason": "no final answer",
+      "rows": null,
+      "reference_values": 5,
+      "share_before": 0.0,
+      "share_after": 0.0
+    },
+    {
+      "domain": "codebase_comments",
+      "fired": false,
+      "reason": "no table",
+      "rows": null
+    },
+    {
+      "domain": "soccer_2016",
+      "fired": false,
+      "reason": "no table",
+      "rows": null,
+      "reference_values": 11,
+      "share_before": 0.091,
+      "share_after": 0.091
+    },
+    {
+      "domain": "talkingdata",
+      "fired": false,
+      "reason": "not a list question",
+      "rows": 2208
+    },
+    {
+      "domain": "book_publishing_company",
+      "fired": false,
+      "reason": "no final answer",
+      "rows": null,
+      "reference_values": 3,
+      "share_before": 0.0,
+      "share_after": 0.0
+    },
+    {
+      "domain": "world",
+      "fired": false,
+      "reason": "3 rows or fewer",
+      "rows": 2
+    },
+    {
+      "domain": "disney",
+      "fired": false,
+      "reason": "no table",
+      "rows": null
+    },
+    {
+      "domain": "olympics",
+      "fired": false,
+      "reason": "not a list question",
+      "rows": 404
+    },
+    {
+      "domain": "bike_share_1",
+      "fired": false,
+      "reason": "3 rows or fewer",
+      "rows": 0,
+      "reference_values": 700,
+      "share_before": 0.0,
+      "share_after": 0.0
+    },
+    {
+      "domain": "cars",
+      "fired": false,
+      "reason": "3 rows or fewer",
+      "rows": 0,
+      "reference_values": 4,
+      "share_before": 0.0,
+      "share_after": 0.0
+    },
+    {
+      "domain": "beer_factory",
+      "fired": false,
+      "reason": "3 rows or fewer",
+      "rows": 1,
+      "reference_values": 2,
+      "share_before": 1.0,
+      "share_after": 1.0
+    }
+  ]
+}

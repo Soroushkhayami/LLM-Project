@@ -1,0 +1,19 @@
+[
+  {
+    "uuid": "10050cfaf017-e0a24798f9e8",
+    "domain": "bike_share_1",
+    "status": "error",
+    "error": "Agent timed out after 300.0 seconds",
+    "duration_s": 308.74213455799963,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "Please list bikes id were used in trips which start station were installed in 2013.",
+        "answer": "",
+        "sequence": {
+          "tool_call": []
+        }
+      }
+    ]
+  }
+]

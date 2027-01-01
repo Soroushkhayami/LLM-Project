@@ -1,0 +1,164 @@
+{
+  "capability_name": "capability_bi_apis",
+  "results_file": "<repo>/results/subtask1/mcp1/loop_limit/eval_judge_retry/shakespeare_1/results.json",
+  "summary": {
+    "error_count": 3,
+    "ground_truth_tool_call_errors": 3,
+    "samples_with_errors": 1,
+    "samples_with_ground_truth_errors": 1,
+    "samples_with_llm_errors": 0,
+    "unresolved_ground_truth_calls": 3,
+    "recovered_ground_truth_calls": 0,
+    "failed_ground_truth_attempts": 12,
+    "failed_llm_call_attempts": 0,
+    "llm_call_errors": 0,
+    "resolved_llm_errors": 0,
+    "resolved_llm_call_attempts": 0,
+    "resolved_error_messages": [],
+    "error_messages": [
+      "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+    ]
+  },
+  "domains": {
+    "shakespeare": {
+      "error_count": 3,
+      "ground_truth_tool_call_errors": 3,
+      "samples_with_errors": 1,
+      "samples_with_ground_truth_errors": 1,
+      "samples_with_llm_errors": 0,
+      "unresolved_ground_truth_calls": 3,
+      "recovered_ground_truth_calls": 0,
+      "failed_ground_truth_attempts": 12,
+      "failed_llm_call_attempts": 0,
+      "llm_call_errors": 0,
+      "resolved_llm_errors": 0,
+      "resolved_llm_call_attempts": 0,
+      "resolved_error_messages": [],
+      "error_messages": [
+        "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+      ],
+      "samples": {
+        "ac8f8d8803cd-ff24d176e3af": {
+          "error_count": 3,
+          "ground_truth_tool_call_errors": 3,
+          "samples_with_errors": 1,
+          "samples_with_ground_truth_errors": 1,
+          "samples_with_llm_errors": 0,
+          "unresolved_ground_truth_calls": 3,
+          "recovered_ground_truth_calls": 0,
+          "failed_ground_truth_attempts": 12,
+          "failed_llm_call_attempts": 0,
+          "llm_call_errors": 0,
+          "resolved_llm_errors": 0,
+          "resolved_llm_call_attempts": 0,
+          "resolved_error_messages": [],
+          "error_messages": [
+            "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          ],
+          "errors": [
+            {
+              "type": "ground_truth_tool_call",
+              "tool": "select_data_equal_to",
+              "dialogue_index": 0,
+              "turn_index": 0,
+              "tool_index": 1,
+              "attempt_count": 4,
+              "failed_attempt_count": 4,
+              "recovered": false,
+              "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+              "attempt_errors": [
+                {
+                  "attempt": 1,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 2,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 3,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 4,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                }
+              ],
+              "capability": "capability_bi_apis",
+              "domain": "shakespeare",
+              "uuid": "ac8f8d8803cd-ff24d176e3af",
+              "time": "2026-12-29T17:01:15.106569+00:00"
+            },
+            {
+              "type": "ground_truth_tool_call",
+              "tool": "select_data_equal_to",
+              "dialogue_index": 0,
+              "turn_index": 0,
+              "tool_index": 2,
+              "attempt_count": 4,
+              "failed_attempt_count": 4,
+              "recovered": false,
+              "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+              "attempt_errors": [
+                {
+                  "attempt": 1,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 2,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 3,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 4,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                }
+              ],
+              "capability": "capability_bi_apis",
+              "domain": "shakespeare",
+              "uuid": "ac8f8d8803cd-ff24d176e3af",
+              "time": "2026-12-29T17:01:22.162369+00:00"
+            },
+            {
+              "type": "ground_truth_tool_call",
+              "tool": "get_chapters_Scenes",
+              "dialogue_index": 0,
+              "turn_index": 0,
+              "tool_index": 3,
+              "attempt_count": 4,
+              "failed_attempt_count": 4,
+              "recovered": false,
+              "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+              "attempt_errors": [
+                {
+                  "attempt": 1,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 2,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 3,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 4,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                }
+              ],
+              "capability": "capability_bi_apis",
+              "domain": "shakespeare",
+              "uuid": "ac8f8d8803cd-ff24d176e3af",
+              "time": "2026-12-29T17:01:29.232670+00:00"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "domains_without_error_tracking": []
+}

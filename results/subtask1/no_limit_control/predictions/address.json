@@ -1,0 +1,19 @@
+[
+  {
+    "uuid": "d80c9bf910f1-7b744d74a88a",
+    "domain": "address",
+    "status": "error",
+    "error": "Agent timed out after 300.0 seconds",
+    "duration_s": 302.67465904899973,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "What is the state for area code of 787?",
+        "answer": "",
+        "sequence": {
+          "tool_call": []
+        }
+      }
+    ]
+  }
+]

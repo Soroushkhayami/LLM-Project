@@ -1,0 +1,19 @@
+[
+  {
+    "uuid": "fe971e7f850a-7ea21d155f66",
+    "domain": "soccer_2016",
+    "status": "error",
+    "error": "OpenAIAPIError Error code: 502",
+    "duration_s": 5.099358678999124,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "Identify by their ID all the overs in which the player with ID 7 was on strike.",
+        "answer": "",
+        "sequence": {
+          "tool_call": []
+        }
+      }
+    ]
+  }
+]

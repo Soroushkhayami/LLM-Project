@@ -1,0 +1,52 @@
+{
+  "started": "2026-12-28T18:20:21+01:00",
+  "purpose": "Separate test, not the baseline: does a reply length cap remove the HTTP 524 errors?",
+  "only_change_from_baseline": {
+    "max_tokens": 1024
+  },
+  "split": "mini_dev",
+  "capability_id": 1,
+  "model": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+  "max_model_len": 32768,
+  "model_host": "vLLM on Google Colab, Cloudflare tunnel",
+  "provider": "openai",
+  "temperature": 0.0,
+  "top_k_tools": 40,
+  "max_iterations": "runner default (not set)",
+  "agent_timeout_seconds": 300.0,
+  "tool_host": "laptop, WSL2 + Docker Desktop",
+  "vakra_commit": "0e42cfd095692ea95248c8bd7afab963a0ba865b",
+  "vakra_image": "sha256:e74b992873b8538e74fe5bdd467f87a337e65b2d6236fa0d87ec0faf7ec8b883",
+  "vakra_local_changes": "tool-universe mapping regenerated for the training split",
+  "judge_model": "openai/gpt-oss-120b",
+  "judge_backend": "groq",
+  "k": 1,
+  "ids": {
+    "address": "d80c9bf910f1-7b744d74a88a",
+    "airline": "1b288c5c6dc9-4b1523dfe516",
+    "authors": "840942187214-2831cfb2d99a",
+    "bike_share_1": "10050cfaf017-e0a24798f9e8",
+    "law_episode": "e71440999ce8-0cabbb1b3885",
+    "olympics": "5caddc4c49de-95b66cea17d7",
+    "shakespeare": "ac8f8d8803cd-ff24d176e3af"
+  },
+  "input_sha256": {
+    "address.json": "e634c1c091166c4c770ce06b2a5d87a6d8a32f01f6ddae73b1d25f93a82e6521",
+    "airline.json": "5906a7729d2ca52c6ec901d8078393246b1357df9eea40e91bd0d2980da22e88",
+    "authors.json": "4222e640dbcc324ee82fd5218800904bdbb746dcc2580987c5a6edba4b85cbed",
+    "bike_share_1.json": "5cb9c4fd1247a31bdf2254dc6c6cbf374f7fa03f991fd8e97c0603541568bc62",
+    "law_episode.json": "6ffbb2f9f65ed912766fff1261657435fc9c627034a2a6db7822e254695acfc0",
+    "olympics.json": "a071796bdca7830a11ec36f0f2284244b01b10d7b7ad8dfebf4e58d12510cf3f",
+    "shakespeare.json": "34ec4bddb163ff5d41cbc99f806a4d7256ed4558fae5e4d87561271e103ec952"
+  },
+  "code_sha256": {
+    "vakra/benchmark_runner.py": "077bdce8ed8d86f63d2be0c61100285bc3f29f94c34b5f250046291d46e11007",
+    "vakra/agents/agent_interface.py": "9823d5bdd353f2938768b2c03b0ecb72467cd7f93f99918e8368425b6aa8ecd1",
+    "vakra/scripts/error_analysis_script.py": "fcb61151633cc3a084e7df85f5bf856bcba88221c9a62ed241666562093fd02f",
+    "vakra/evaluator/evaluator.py": "6c5d2b99d4ea67bec45d52638b85bb826f7c2223a239d83e982513ed95328e44",
+    "scripts/run_max_tokens_test.sh": "4b02256162b656a8387d6434a006508ac22da8c6b4a7262e448898db305ffa0b",
+    "scripts/max_tokens_test.py": "751e3798b6a045bb6ac464a48ebe1b73c4c6c2f0446efec392ce32bbf5985df3",
+    "scripts/subtask1_mini_dev.py": "7c402ae71d2d00b379ea1f3af3f95a5672b72d05655512ff2fcd2d138b7855c7"
+  },
+  "command": "bash scripts/run_max_tokens_test.sh"
+}

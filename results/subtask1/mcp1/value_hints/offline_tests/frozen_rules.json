@@ -1,0 +1,7 @@
+{
+ "frozen_at": "2026-12-29T00:39:05+01:00",
+ "note": "Recorded before the holdout was run for the first time. The rules may not change after this.",
+ "sha256": {
+  "scripts/mcp1/value_hints.py": "dae0dfcf141c27df58fe1e94af6a4dbb10aa55a6229397b864a59e417775668c"
+ }
+}

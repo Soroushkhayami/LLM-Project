@@ -1,0 +1,29 @@
+[
+  {
+    "uuid": "e71440999ce8-0cabbb1b3885",
+    "domain": "law_episode",
+    "query": "Who was the nominee playing the role of Katrina Ludlow in the Law & Order series?",
+    "all_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ],
+    "shortlisted_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ]
+  }
+]

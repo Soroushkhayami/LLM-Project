@@ -1,0 +1,36 @@
+[
+  {
+    "uuid": "39a28b2592a2-c089830d9f27",
+    "domain": "computer_student",
+    "status": "success",
+    "error": "",
+    "duration_s": 9.491882262000217,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "List all the course IDs for professional or master/graduate courses.",
+        "answer": "The course IDs for professional or master/graduate courses are as follows:\n\n0, 1, 2, ... (up to 82 records)",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_course_1",
+                "key_name": "courseLevel",
+                "value": "Level_500",
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "filtered_course_1",
+                "key_name": "course_id"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "uuid": "398991009da1-220e96d8f907",
+    "domain": "menu",
+    "query": "List the dishes that appeared at the left upper corner of the CHAS.BRADLEY'S OYSTER & DINING ROOM\"s sponsored menu.",
+    "all_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ],
+    "shortlisted_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ]
+  },
+  {
+    "uuid": "398991009da1-352c70f52305",
+    "domain": "menu",
+    "query": "List down the image IDs for menu located at Manhattan Hotel.",
+    "all_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ],
+    "shortlisted_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ]
+  },
+  {
+    "uuid": "398991009da1-3f5623a2f48c",
+    "domain": "menu",
+    "query": "Please list the IDs of the menus that are DIYs of the restaurant and have the dish \"Clear green turtle\".",
+    "all_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ],
+    "shortlisted_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ]
+  },
+  {
+    "uuid": "398991009da1-6cb7f45c3021",
+    "domain": "menu",
+    "query": "Please list the prices of the dish \"Clear green turtle\" on every menu page it appeared on.",
+    "all_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ],
+    "shortlisted_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ]
+  },
+  {
+    "uuid": "398991009da1-80e7c0d27e01",
+    "domain": "menu",
+    "query": "List down the page numbers for menu with dishes on the right upper corner.",
+    "all_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ],
+    "shortlisted_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ]
+  }
+]

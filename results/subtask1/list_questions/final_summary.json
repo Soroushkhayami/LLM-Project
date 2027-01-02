@@ -1,0 +1,183 @@
+{
+  "questions": 30,
+  "judged": 29,
+  "not_judged": [
+    "398991009da1-80e7c0d27e01"
+  ],
+  "variants": {
+    "A": {
+      "gnd": 0,
+      "answer": 0,
+      "mean_share": 0.185,
+      "full_lists": 0,
+      "vakra_calls": 124,
+      "seconds": 1284.8,
+      "changed_from_A": 0
+    },
+    "B": {
+      "gnd": 0,
+      "answer": 0,
+      "mean_share": 0.183,
+      "full_lists": 0,
+      "vakra_calls": 94,
+      "seconds": 1375.5,
+      "changed_from_A": 20
+    },
+    "C": {
+      "gnd": 2,
+      "answer": 7,
+      "mean_share": 0.512,
+      "full_lists": 12,
+      "vakra_calls": 361,
+      "seconds": 1730.8,
+      "changed_from_A": 17
+    }
+  },
+  "pairs": {
+    "A to B": {
+      "extra_vakra_calls": -30,
+      "extra_seconds": 90.7,
+      "share_up": [
+        "55b7e50368aa-720906789c5e"
+      ],
+      "share_down": [
+        "6e317bcd6839-8afbd0e7e5c1",
+        "adba6c0ec8a8-41cf82e9a021"
+      ],
+      "gnd": {
+        "became_right": [],
+        "became_wrong": [],
+        "mcnemar_exact_p": 1.0
+      },
+      "answer": {
+        "became_right": [],
+        "became_wrong": [],
+        "mcnemar_exact_p": 1.0
+      }
+    },
+    "A to C": {
+      "extra_vakra_calls": 237,
+      "extra_seconds": 446.0,
+      "share_up": [
+        "39a28b2592a2-7ee565add410",
+        "912d5f84749d-d2c0982ba770",
+        "e71440999ce8-4560b4f44b54",
+        "e71440999ce8-6452282b4202",
+        "398991009da1-352c70f52305",
+        "398991009da1-3f5623a2f48c",
+        "398991009da1-6cb7f45c3021",
+        "55b7e50368aa-03bd243be331",
+        "55b7e50368aa-58ab9b748377",
+        "55b7e50368aa-6a683e991b65",
+        "ee275d64dafc-e32364ee98ca",
+        "adba6c0ec8a8-41cf82e9a021",
+        "adba6c0ec8a8-4d01d110d392",
+        "adba6c0ec8a8-85bae20e864d"
+      ],
+      "share_down": [
+        "e71440999ce8-bf355a6f5a23"
+      ],
+      "gnd": {
+        "became_right": [
+          "55b7e50368aa-03bd243be331",
+          "adba6c0ec8a8-4d01d110d392"
+        ],
+        "became_wrong": [],
+        "mcnemar_exact_p": 0.5
+      },
+      "answer": {
+        "became_right": [
+          "e71440999ce8-4560b4f44b54",
+          "55b7e50368aa-03bd243be331",
+          "55b7e50368aa-58ab9b748377",
+          "ee275d64dafc-e32364ee98ca",
+          "adba6c0ec8a8-41cf82e9a021",
+          "adba6c0ec8a8-4d01d110d392",
+          "adba6c0ec8a8-85bae20e864d"
+        ],
+        "became_wrong": [],
+        "mcnemar_exact_p": 0.0156
+      }
+    },
+    "B to C": {
+      "extra_vakra_calls": 267,
+      "extra_seconds": 355.3,
+      "share_up": [
+        "6e317bcd6839-8afbd0e7e5c1",
+        "39a28b2592a2-7ee565add410",
+        "912d5f84749d-d2c0982ba770",
+        "e71440999ce8-4560b4f44b54",
+        "e71440999ce8-6452282b4202",
+        "398991009da1-352c70f52305",
+        "398991009da1-3f5623a2f48c",
+        "398991009da1-6cb7f45c3021",
+        "55b7e50368aa-03bd243be331",
+        "55b7e50368aa-58ab9b748377",
+        "55b7e50368aa-6a683e991b65",
+        "ee275d64dafc-e32364ee98ca",
+        "adba6c0ec8a8-41cf82e9a021",
+        "adba6c0ec8a8-4d01d110d392",
+        "adba6c0ec8a8-85bae20e864d"
+      ],
+      "share_down": [
+        "e71440999ce8-bf355a6f5a23",
+        "55b7e50368aa-720906789c5e"
+      ],
+      "gnd": {
+        "became_right": [
+          "55b7e50368aa-03bd243be331",
+          "adba6c0ec8a8-4d01d110d392"
+        ],
+        "became_wrong": [],
+        "mcnemar_exact_p": 0.5
+      },
+      "answer": {
+        "became_right": [
+          "e71440999ce8-4560b4f44b54",
+          "55b7e50368aa-03bd243be331",
+          "55b7e50368aa-58ab9b748377",
+          "ee275d64dafc-e32364ee98ca",
+          "adba6c0ec8a8-41cf82e9a021",
+          "adba6c0ec8a8-4d01d110d392",
+          "adba6c0ec8a8-85bae20e864d"
+        ],
+        "became_wrong": [],
+        "mcnemar_exact_p": 0.0156
+      }
+    }
+  },
+  "C_correct_but_not_grounded": {
+    "e71440999ce8-4560b4f44b54": {
+      "reference_values": 28,
+      "in_judge_text": 28,
+      "vakra_calls": 12
+    },
+    "55b7e50368aa-58ab9b748377": {
+      "reference_values": 4,
+      "in_judge_text": 4,
+      "vakra_calls": 3
+    },
+    "ee275d64dafc-e32364ee98ca": {
+      "reference_values": 13,
+      "in_judge_text": 13,
+      "vakra_calls": 7
+    },
+    "adba6c0ec8a8-41cf82e9a021": {
+      "reference_values": 21,
+      "in_judge_text": 3,
+      "vakra_calls": 22
+    },
+    "adba6c0ec8a8-85bae20e864d": {
+      "reference_values": 8,
+      "in_judge_text": 8,
+      "vakra_calls": 5
+    }
+  },
+  "C_full_list_but_incorrect": [
+    "39a28b2592a2-7ee565add410",
+    "912d5f84749d-d2c0982ba770",
+    "398991009da1-352c70f52305",
+    "398991009da1-3f5623a2f48c",
+    "398991009da1-6cb7f45c3021"
+  ]
+}

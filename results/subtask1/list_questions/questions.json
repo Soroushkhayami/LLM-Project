@@ -1,0 +1,242 @@
+[
+  {
+    "uuid": "6e317bcd6839-2715e4eb1001",
+    "domain": "books",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 4,
+    "different_values": 4
+  },
+  {
+    "uuid": "6e317bcd6839-7725eafb8110",
+    "domain": "books",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 9,
+    "different_values": 9
+  },
+  {
+    "uuid": "6e317bcd6839-8afbd0e7e5c1",
+    "domain": "books",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 27,
+    "different_values": 27
+  },
+  {
+    "uuid": "6e317bcd6839-dbd2bac70b05",
+    "domain": "books",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 9,
+    "different_values": 9
+  },
+  {
+    "uuid": "39a28b2592a2-7ee565add410",
+    "domain": "computer_student",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 14,
+    "different_values": 14
+  },
+  {
+    "uuid": "39a28b2592a2-e88f2b619318",
+    "domain": "computer_student",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 16,
+    "different_values": 12
+  },
+  {
+    "uuid": "ec134bf7bda5-3a0b8ca9745d",
+    "domain": "cookbook",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 5,
+    "different_values": 5
+  },
+  {
+    "uuid": "912d5f84749d-d2c0982ba770",
+    "domain": "genes",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 328,
+    "different_values": 13
+  },
+  {
+    "uuid": "e71440999ce8-4560b4f44b54",
+    "domain": "law_episode",
+    "stratum": "slot",
+    "half": "used for the rule",
+    "rows": 28,
+    "different_values": 28
+  },
+  {
+    "uuid": "e71440999ce8-6452282b4202",
+    "domain": "law_episode",
+    "stratum": "slot",
+    "half": "used for the rule",
+    "rows": 28,
+    "different_values": 28
+  },
+  {
+    "uuid": "e71440999ce8-bf355a6f5a23",
+    "domain": "law_episode",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 10,
+    "different_values": 4
+  },
+  {
+    "uuid": "398991009da1-220e96d8f907",
+    "domain": "menu",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 19,
+    "different_values": 19
+  },
+  {
+    "uuid": "398991009da1-352c70f52305",
+    "domain": "menu",
+    "stratum": "slot",
+    "half": "used for the rule",
+    "rows": 26,
+    "different_values": 16
+  },
+  {
+    "uuid": "398991009da1-3f5623a2f48c",
+    "domain": "menu",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 27,
+    "different_values": 27
+  },
+  {
+    "uuid": "398991009da1-6cb7f45c3021",
+    "domain": "menu",
+    "stratum": "slot",
+    "half": "used for the rule",
+    "rows": 156,
+    "different_values": 11
+  },
+  {
+    "uuid": "398991009da1-80e7c0d27e01",
+    "domain": "menu",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 9433,
+    "different_values": 24
+  },
+  {
+    "uuid": "55b7e50368aa-03bd243be331",
+    "domain": "mondial_geo",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 14,
+    "different_values": 14
+  },
+  {
+    "uuid": "55b7e50368aa-3a1450245da5",
+    "domain": "mondial_geo",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 35,
+    "different_values": 30
+  },
+  {
+    "uuid": "55b7e50368aa-58ab9b748377",
+    "domain": "mondial_geo",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 4,
+    "different_values": 4
+  },
+  {
+    "uuid": "55b7e50368aa-6a683e991b65",
+    "domain": "mondial_geo",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 7,
+    "different_values": 5
+  },
+  {
+    "uuid": "55b7e50368aa-720906789c5e",
+    "domain": "mondial_geo",
+    "stratum": "slot",
+    "half": "used for the rule",
+    "rows": 10,
+    "different_values": 10
+  },
+  {
+    "uuid": "55b7e50368aa-bdc737e60b41",
+    "domain": "mondial_geo",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 10,
+    "different_values": 10
+  },
+  {
+    "uuid": "ee275d64dafc-b02352522fd7",
+    "domain": "restaurant",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 11,
+    "different_values": 11
+  },
+  {
+    "uuid": "ee275d64dafc-d643c442bfcf",
+    "domain": "restaurant",
+    "stratum": "slot",
+    "half": "used for the rule",
+    "rows": 15,
+    "different_values": 15
+  },
+  {
+    "uuid": "ee275d64dafc-e32364ee98ca",
+    "domain": "restaurant",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 13,
+    "different_values": 13
+  },
+  {
+    "uuid": "adba6c0ec8a8-22262fc4f515",
+    "domain": "university",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 10,
+    "different_values": 10
+  },
+  {
+    "uuid": "adba6c0ec8a8-41cf82e9a021",
+    "domain": "university",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 21,
+    "different_values": 21
+  },
+  {
+    "uuid": "adba6c0ec8a8-4d01d110d392",
+    "domain": "university",
+    "stratum": "slot",
+    "half": "used for the rule",
+    "rows": 43,
+    "different_values": 43
+  },
+  {
+    "uuid": "adba6c0ec8a8-6b0600029af3",
+    "domain": "university",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 21,
+    "different_values": 21
+  },
+  {
+    "uuid": "adba6c0ec8a8-85bae20e864d",
+    "domain": "university",
+    "stratum": "slot",
+    "half": "not used for the rule",
+    "rows": 8,
+    "different_values": 8
+  }
+]

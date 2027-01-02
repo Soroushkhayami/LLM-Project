@@ -1,0 +1,137 @@
+[
+  {
+    "uuid": "adba6c0ec8a8-22262fc4f515",
+    "domain": "university",
+    "query": "List the names of all the universities that have no less than 50,000 students in the year 2012.",
+    "all_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ],
+    "shortlisted_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ]
+  },
+  {
+    "uuid": "adba6c0ec8a8-41cf82e9a021",
+    "domain": "university",
+    "query": "List the countries of universities that scored 70 and below in 2016.",
+    "all_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ],
+    "shortlisted_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ]
+  },
+  {
+    "uuid": "adba6c0ec8a8-4d01d110d392",
+    "domain": "university",
+    "query": "List the name of universities located in Spain.",
+    "all_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ],
+    "shortlisted_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ]
+  },
+  {
+    "uuid": "adba6c0ec8a8-6b0600029af3",
+    "domain": "university",
+    "query": "What is the ranking criteria ID of Brown University in 2014?",
+    "all_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ],
+    "shortlisted_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ]
+  },
+  {
+    "uuid": "adba6c0ec8a8-85bae20e864d",
+    "domain": "university",
+    "query": "What are the names of the criteria under Center for World University Rankings?",
+    "all_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ],
+    "shortlisted_tools": [
+      "aggregate_data",
+      "Calculator",
+      "concatenate_data",
+      "filter_data",
+      "retrieve_data",
+      "select_unique_values",
+      "sort_data",
+      "transform_data",
+      "get_data"
+    ]
+  }
+]

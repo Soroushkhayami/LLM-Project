@@ -1,0 +1,342 @@
+[
+  {
+    "uuid": "adba6c0ec8a8-22262fc4f515",
+    "domain": "university",
+    "status": "success",
+    "error": "",
+    "duration_s": 36.87377253000159,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "List the names of all the universities that have no less than 50,000 students in the year 2012.",
+        "answer": "The list of universities that have at least 50,000 students in the year 2012 is as follows:\n\n1. University of British Columbia\n2. University of Massachusetts\n3. Ohio State University\n\nThese are the names of the universities that meet the criteria.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_university_1",
+                "key_name": "university_year_num_students",
+                "value": 50000,
+                "condition": "greater_than"
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_university_1",
+                "key_name": "university_year_year",
+                "value": 2012,
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "concatenate_data",
+              "arguments": {
+                "data_label_1": "filtered_university_1",
+                "data_label_2": "filtered_university_2"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "concatenated_data_1",
+                "key_name": "university_university_name"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "concatenated_university_1",
+                "key_name": "university_university_name"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "uuid": "adba6c0ec8a8-41cf82e9a021",
+    "domain": "university",
+    "status": "success",
+    "error": "",
+    "duration_s": 94.04172902100254,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "List the countries of universities that scored 70 and below in 2016.",
+        "answer": "The complete list of countries of universities that scored 70 and below in 2016 is:\n\n- Australia\n- Austria\n- Belgium\n- Canada\n- China\n- France\n- Germany\n- Hong Kong\n- Ireland\n- Israel\n- Italy\n- Japan\n- Netherlands\n- Norway\n- Singapore\n- South Korea\n- Spain\n- Sweden\n- Switzerland\n- United Kingdom\n- United States of America\n\nThese are the distinct country names corresponding to the filtered university data.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_university_1",
+                "key_name": "university_ranking_year_score",
+                "value": 70,
+                "condition": "less_than_equal_to"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "filtered_university_1",
+                "key_name": "university_country_id"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "retrieved_university_1",
+                "key_name": "country_id"
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "filtered_country_1",
+                "key_name": "country_id",
+                "value": "filtered_university_1.country_id",
+                "condition": "in"
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_university_1",
+                "key_name": "university_ranking_year_score",
+                "value": 70,
+                "condition": "less_than_equal_to"
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "filtered_university_1",
+                "key_name": "university_ranking_year_year",
+                "value": 2016,
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "filtered_university_2",
+                "key_name": "university_country_id"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "filtered_university_3",
+                "key_name": "university_country_id"
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_university_4",
+                "key_name": "country_id",
+                "value": "retrieved_university_5.university_country_id",
+                "condition": "in"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "retrieved_university_4",
+                "key_name": "country_country_name",
+                "distinct": true
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_university_4",
+                "key_name": "university_country_id",
+                "value": "retrieved_university_5.university_country_id",
+                "condition": "in"
+              }
+            },
+            {
+              "name": "concatenate_data",
+              "arguments": {
+                "data_label_1": "retrieved_university_4",
+                "data_label_2": "retrieved_university_5"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "concatenated_university_1",
+                "key_name": "country_country_name",
+                "distinct": true
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_university_4",
+                "key_name": "university_country_id",
+                "value": "retrieved_university_5.university_country_id",
+                "condition": "in"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "filtered_university_3",
+                "key_name": "country_country_name",
+                "distinct": true
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "uuid": "adba6c0ec8a8-4d01d110d392",
+    "domain": "university",
+    "status": "success",
+    "error": "",
+    "duration_s": 24.92095015200175,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "List the name of universities located in Spain.",
+        "answer": "The names of universities located in Spain are as follows:\n\n1. Autonomous University of Barcelona\n2. Autonomous University of Madrid\n3. Carlos III University of Madrid\n4. Complutense University of Madrid\n5. Jaume I University\n6. King Juan Carlos University\n7. Miguel Hernández University of Elche\n8. Polytechnic University of Catalonia\n9. Polytechnic University of Valencia\n10. Pompeu Fabra University\n11. Public University of Navarre\n12. Rovira i Virgili University\n13. Technical University of Madrid\n14. University of A Coruña\n15. University of Alcalá\n16. University of Alicante\n17. University of Almería\n18. University of Barcelona\n19. University of Cantabria\n20. University of Castilla-La Mancha\n21. University of Castilla–La Mancha\n22. University of Cádiz\n23. University of Córdoba (Spain)\n24. University of Extremadura\n25. University of Girona\n26. University of Granada\n27. University of Jaén\n28. University of La Laguna\n29. University of Lleida\n30. University of Murcia\n31. University of Málaga\n32. University of Navarra\n33. University of Oviedo\n34. University of Rovira i Virgili\n35. University of Salamanca\n36. University of Santiago de Compostela\n37. University of Seville\n38. University of Valencia\n39. University of Valladolid\n40. University of Vigo\n41. University of Zaragoza\n42. University of the Balearic Islands\n43. University of the Basque Country",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_university_1",
+                "key_name": "country_country_name",
+                "value": "Spain",
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "filtered_university_1",
+                "key_name": "university_university_name"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "uuid": "adba6c0ec8a8-6b0600029af3",
+    "domain": "university",
+    "status": "success",
+    "error": "",
+    "duration_s": 26.360206379002193,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "What is the ranking criteria ID of Brown University in 2014?",
+        "answer": "The ranking criteria IDs for Brown University in 2014 are [1, 2, 3].\n\nTherefore, the ranking criteria ID of Brown University in 2014 is \\(\\boxed{1, 2, 3}\\).",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_university_1",
+                "key_name": "university_university_name",
+                "value": "Brown University",
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_university_1",
+                "key_name": "university_ranking_year_year",
+                "value": 2014,
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "concatenate_data",
+              "arguments": {
+                "data_label_1": "filtered_university_1",
+                "data_label_2": "filtered_university_2"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "concatenated_data_1",
+                "key_name": "university_ranking_year_ranking_criteria_id"
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_university_1",
+                "key_name": "university_university_name",
+                "value": "Brown University",
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "filtered_university_3",
+                "key_name": "university_ranking_year_year",
+                "value": 2014,
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "filtered_university_4",
+                "key_name": "university_ranking_year_ranking_criteria_id"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "uuid": "adba6c0ec8a8-85bae20e864d",
+    "domain": "university",
+    "status": "success",
+    "error": "",
+    "duration_s": 13.377625082001032,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "What are the names of the criteria under Center for World University Rankings?",
+        "answer": "The names of the criteria under Center for World University Rankings are:\n- Alumni Employment Rank\n- Citations Rank\n- Influence Rank\n- Patents Rank\n- Publications Rank\n- Quality of Education Rank\n- Quality of Faculty Rank\n- Total CWUR",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_ranking_1",
+                "key_name": "ranking_system_system_name",
+                "value": "Center for World University Rankings",
+                "condition": "equal_to"
+              }
+            },
+            {
+              "name": "retrieve_data",
+              "arguments": {
+                "data_label": "filtered_ranking_1",
+                "key_name": "ranking_criteria_criteria_name"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

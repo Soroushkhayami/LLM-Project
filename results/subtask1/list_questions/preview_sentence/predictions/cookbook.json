@@ -1,0 +1,29 @@
+[
+  {
+    "uuid": "ec134bf7bda5-3a0b8ca9745d",
+    "domain": "cookbook",
+    "status": "success",
+    "error": "",
+    "duration_s": 10.314230194999254,
+    "output": [
+      {
+        "turn_id": 0,
+        "query": "Which recipes contain almond extract?",
+        "answer": "The recipes that contain almond extract are:\n\n1. Canned Cherry Crisp\n2. Peaches Amaretto\n3. Homemade Cherry Pie Filling\n\nThese recipes have almond extract listed as an ingredient.",
+        "sequence": {
+          "tool_call": [
+            {
+              "name": "filter_data",
+              "arguments": {
+                "data_label": "retrieved_Recipe_1",
+                "key_name": "Ingredient_name",
+                "value": "almond extract",
+                "condition": "contains"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

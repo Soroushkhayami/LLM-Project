@@ -1,0 +1,167 @@
+{
+  "groundedness_k": 1,
+  "metrics_version": 2,
+  "capability_name": "capability_bi_apis",
+  "tool_connection": {
+    "backend": "local",
+    "mode": "stdio",
+    "server_url": null
+  },
+  "groundtruth_dir": "<vakra>/data/splits/mcp1_list_questions/retry_C/gt",
+  "prediction_dir": "<vakra>/data/splits/mcp1_list_questions/retry_C/pred",
+  "domains": {
+    "university": {
+      "domain": "university",
+      "n_groundtruth": 1,
+      "n_prediction": 1,
+      "n_paired": 1,
+      "missing_prediction_uuids": [],
+      "extra_prediction_uuids": [],
+      "dialogues": [
+        {
+          "uuid": "adba6c0ec8a8-4d01d110d392",
+          "score": 1.0,
+          "metadata": {
+            "capability": "capability_bi_apis",
+            "domain": "university",
+            "policy": {
+              "dialogue_aggregate": "mean",
+              "execute_mcp_tools": true
+            }
+          },
+          "details": {
+            "dialogue_score": 1.0,
+            "pass_at_k": 1.0,
+            "pass_power_k": 1.0,
+            "num_turns": 1,
+            "per_turn": [
+              {
+                "turn_id": 0,
+                "query": "List the name of universities located in Spain.",
+                "pred_answer": "The names of universities located in Spain are as follows:\n\n1. Autonomous University of Barcelona\n2. Autonomous University of Madrid\n3. Carlos III University of Madrid\n4. Complutense University of Madrid\n5. Jaume I University\n6. King Juan Carlos University\n7. Miguel Hernández University of Elche\n8. Polytechnic University of Catalonia\n9. Polytechnic University of Valencia\n10. Pompeu Fabra University\n11. Public University of Navarre\n12. Rovira i Virgili University\n13. Technical University of Madrid\n14. University of A Coruña\n15. University of Alcalá\n16. University of Alicante\n17. University of Almería\n18. University of Barcelona\n19. University of Cantabria\n20. University of Castilla-La Mancha\n21. University of Castilla–La Mancha\n22. University of Cádiz\n23. University of Córdoba (Spain)\n24. University of Extremadura\n25. University of Girona\n26. University of Granada\n27. University of Jaén\n28. University of La Laguna\n29. University of Lleida\n30. University of Murcia\n31. University of Málaga\n32. University of Navarra\n33. University of Oviedo\n34. University of Rovira i Virgili\n35. University of Salamanca\n36. University of Santiago de Compostela\n37. University of Seville\n38. University of Valencia\n39. University of Valladolid\n40. University of Vigo\n41. University of Zaragoza\n42. University of the Balearic Islands\n43. University of the Basque Country",
+                "score": 1.0,
+                "pass_at_k": 1.0,
+                "pass_power_k": 1.0,
+                "metadata": {
+                  "gt_steps": 3,
+                  "pred_steps": 18,
+                  "extra_steps": 15,
+                  "exactmatch_score": 0.0,
+                  "answer_score": 1.0,
+                  "groundedness_score": 1.0,
+                  "groundedness_pass_at_k": 1.0,
+                  "groundedness_pass_power_k": 1.0,
+                  "groundedness_trials": [
+                    {
+                      "score": 1.0,
+                      "explanation": "All listed university names appear explicitly in the document’s filtered or sorted datasets, so the response is entirely grounded in the provided information."
+                    }
+                  ],
+                  "score_explanation": {
+                    "answer": "The prediction lists exactly the same set of Spanish universities as the ground truth (order differences are allowed), so it matches.",
+                    "exactmatch": "Missing expected tool_responses.\nMissing: [\"['University of Barcelona', 'Complutense University of Madrid', 'Autonomous University of Barcelona', 'University of Valencia', 'Autonomous University of Madrid', 'University of Navarra', 'University of Santiago de Compostela', 'University of Seville', 'Polytechnic University of Catalonia', 'Technical University of Madrid', 'Pompeu Fabra University', 'University of Granada', 'Polytechnic University of Valencia', 'University of Málaga', 'University of Zaragoza', 'University of the Basque Country', 'University of Oviedo', 'University of Salamanca', 'University of La Laguna', 'Rovira i Virgili University', 'University of Alicante', 'University of Vigo', 'University of Girona', 'University of the Balearic Islands', 'University of Cantabria', 'Miguel Hernández University of Elche', 'University of Valladolid', 'University of Córdoba (Spain)', 'University of Castilla–La Mancha', 'University of Murcia', 'Jaume I University', 'University of Alcalá', 'University of Extremadura', 'University of Cádiz', 'University of Lleida', 'University of Jaén', 'Carlos III University of Madrid', 'University of Almería', 'Public University of Navarre', 'University of A Coruña', 'King Juan Carlos University', 'University of Rovira i Virgili', 'University of Castilla-La Mancha']\"]\n",
+                    "groundedness": "All listed university names appear explicitly in the document’s filtered or sorted datasets, so the response is entirely grounded in the provided information."
+                  }
+                }
+              }
+            ],
+            "aggregate": "mean"
+          }
+        }
+      ],
+      "summary": {
+        "num_samples": 1,
+        "num_correct": 1.0,
+        "mean_dialogue_score": 1.0,
+        "min_dialogue_score": 1.0,
+        "max_dialogue_score": 1.0,
+        "pass_at_k": 1.0,
+        "pass_power_k": 1.0
+      }
+    }
+  },
+  "summary": {
+    "n_domains": 1,
+    "n_paired_dialogues": 1,
+    "n_missing_predictions": 0,
+    "n_extra_predictions": 0,
+    "n_samples": 1,
+    "n_correct": 1.0,
+    "mean_dialogue_score": 1.0,
+    "min_dialogue_score": 1.0,
+    "max_dialogue_score": 1.0,
+    "pass_at_k": 1.0,
+    "pass_power_k": 1.0
+  },
+  "evaluation_errors": {
+    "university": [
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "filter_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 1,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "university",
+        "uuid": "adba6c0ec8a8-4d01d110d392",
+        "time": "2027-01-02T11:50:04.968263+00:00"
+      },
+      {
+        "type": "ground_truth_tool_call",
+        "tool": "retrieve_data",
+        "dialogue_index": 0,
+        "turn_index": 0,
+        "tool_index": 2,
+        "attempt_count": 4,
+        "failed_attempt_count": 4,
+        "recovered": false,
+        "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+        "attempt_errors": [
+          {
+            "attempt": 1,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 2,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 3,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          },
+          {
+            "attempt": 4,
+            "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          }
+        ],
+        "capability": "capability_bi_apis",
+        "domain": "university",
+        "uuid": "adba6c0ec8a8-4d01d110d392",
+        "time": "2027-01-02T11:50:12.026716+00:00"
+      }
+    ]
+  },
+  "error_report_file": "<repo>/results/subtask1/list_questions/full_result_check/eval_judge_retry/university_1/results.errors.json"
+}

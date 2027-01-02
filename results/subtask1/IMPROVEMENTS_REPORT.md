@@ -10,7 +10,7 @@ Source for the final report. Written 1 January 2027 by Mohammadreza Babaei, with
 |---|---|---|---|---|---|
 | G3 | `mcp` 2.4.0 → 1.30.0 | **4 → 11** | 3 → 8 | 13 → 2 | Keep. Required for every run |
 | S1-7 | Loop limit | 11 → 10 | 8 → 8 | 2 → 2 | No effect shown. Optional safety net |
-| S1-4 | Full-result check | 11 → 10 | 8 → 8 | 2 → 2 | No gain in Gnd. One list became complete |
+| S1-4 | Full-result check | 11 → 10 | 8 → 8 | 2 → 2 | No gain in Gnd. More correct lists on 30 extra questions (section 5) |
 | S1-5 | Text tool call check | 10 → 10 | 8 → 8 | 2 → 2 | Never triggered, so its benefit is unknown |
 | S1-6 | Argument value hints | 10 → 9 | 8 → 8 | 2 → 1 | Model uses the values, no gain in Gnd |
 | S1-3 | `max_tokens` 1024 | 10 → 10 | 8 → 8 | **2 → 0** | Best tested limit. Saves time, not points |
@@ -155,7 +155,7 @@ Source for the final report. Written 1 January 2027 by Mohammadreza Babaei, with
 **Own Idea:** the `get_full_column` tool, which sorts a column and reads it 3 rows at a time.
 
 **Experience:**
-- *Rejected:* a message alone (variant B in the issue, "Showing 3 of 55 rows"). In SLOT no VAKRA tool returns a full column, so the model could not act on it. **Variant B was not run.**
+- *Rejected:* a message alone (variant B in the issue, "Showing 3 of 55 rows"). In SLOT no VAKRA tool returns a full column, so we expected that the model could not act on it. Variant B was therefore not run on `mini_dev`, but later on 30 extra questions (end of this section).
 - *SLOT only:* SEL has its own `get_...` tools, which are hidden from the model. A second route would mix two effects.
 - *Technical problems:* the first evaluation was stopped by a time limit that was too short, and was repeated from the start. Two judge calls failed (`music_tracker`, `address`) and were repeated once.
 - *Did not work:* in `coinmarketcap` the filter was wrong, so the check only cost 60 s.
@@ -175,6 +175,27 @@ Source for the final report. Written 1 January 2027 by Mohammadreza Babaei, with
 - The one point is `olympics`, where the check is off and the saved prediction is identical. It is not an effect of the check.
 - *Unofficial:* the check acted in 2 questions. In `music_tracker` the correct values rose from 3 to **55 of 55**. The judge still gave 0, because it split the title "good kid, m.a.a.d city" into two items. We think this verdict is wrong, but the official 0 stays. In `coinmarketcap` the correct values stayed at 0 of 31.
 - *Offline:* 105 of 138 real columns were read exactly and 33 were refused as too large, with no wrong result. On held-out training questions the rule found 63 of 81 long lists and left 396 of 426 single values alone.
+
+**Extra test on 30 list questions (official, 1 and 2 January).** SLOT questions from the training data, outside `mini_dev` and `final`. A is the new baseline, B adds only the sentence "Showing 3 of 55 rows.", C is the check in code. Details in [its notes](list_questions/NOTES.md).
+
+| | A | B | C |
+|---|---|---|---|
+| **Gnd** (29 judged) | 0 | 0 | **2** |
+| Judged correct (29 judged) | 0 | 0 | 7 |
+| Mean share of reference values (offline) | 0.185 | 0.183 | 0.512 |
+| VAKRA calls | 124 | 94 | 361 |
+| Seconds | 1,285 | 1,376 | 1,731 |
+
+- B is not enough. It changed neither Gnd nor correctness.
+- C gave more correct answers (7 better, 0 worse, p = 0.016), but the gain in Gnd is not shown (2 better, 0 worse, p = 0.5).
+- In 4 of the 5 answers that were correct but not grounded, all values were in the text the judge received.
+- No answer became wrong, but A had no correct answer to lose. So this test cannot show whether C harms correct answers.
+
+**Limits of the judging:**
+- *One question is not judged* (`398991009da1-80e7c0d27e01`). Its reference has 9,433 rows, too long for the Groq limit. Its prediction is the same in A, B and C.
+- *One judgment was repeated* (`adba6c0ec8a8-4d01d110d392` in C), because the judge returned an empty reply. The repeat accepted the answer. **Without it, C has Gnd 1 and 6 correct answers** (of 28 judged; p = 1 and p = 0.03).
+- *The judge sees only the last 20 tool results,* without the calls behind them. In one correct answer this cut off most of the evidence.
+- Each variant ran once, and each answer was judged once.
 
 ## 6. S1-5. Text tool call check
 
@@ -393,8 +414,8 @@ All 19 papers and the vLLM and MCP sources exist, and every number quoted above 
 2. Should `max_tokens` 1024 become the common setting? It saves time and does not change Gnd.
 
 **Experiments that were not done**
-- More questions. With 25, at least 6 must improve and none get worse for p < 0.05. Runs on extra training questions were suggested in the issue for S1-4 and S1-6 and are not done. Training data were used only offline.
-- Variant B of S1-4, variant C of S1-5 and S1-6 (reasons in the sections above), and value hints without date columns.
+- More questions. With 25, at least 6 must improve and none get worse for p < 0.05. Runs on extra training questions were suggested in the issue for S1-4 and S1-6. They are done for S1-4 (section 5), not for S1-6.
+- Variant C of S1-5 and S1-6 (reasons in the sections above), and value hints without date columns.
 - Combinations, mainly `max_tokens` 1024 with the text tool call check.
 - Repeated runs. Each setting was run once.
 

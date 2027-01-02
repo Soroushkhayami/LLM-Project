@@ -1,0 +1,27 @@
+{
+  "selected": "2027-01-01T20:08:53+01:00",
+  "rule": "see the head of scripts/mcp1/list_questions.py",
+  "steps": {
+    "questions in the training split": 1324,
+    "SLOT, 4 or more different values": 76,
+    "left out: more than 45 different values": 30,
+    "left out: in mini_dev or final": 75,
+    "usable": 46,
+    "chosen": 30
+  },
+  "chosen_by_half": {
+    "not used for the rule": 23,
+    "used for the rule": 7
+  },
+  "chosen_by_domain": {
+    "books": 4,
+    "computer_student": 2,
+    "cookbook": 1,
+    "genes": 1,
+    "law_episode": 3,
+    "menu": 5,
+    "mondial_geo": 6,
+    "restaurant": 3,
+    "university": 5
+  }
+}

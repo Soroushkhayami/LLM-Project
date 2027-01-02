@@ -1,0 +1,131 @@
+{
+  "capability_name": "capability_bi_apis",
+  "results_file": "<repo>/results/subtask1/list_questions/full_result_check/eval_judge_retry/university_1/results.json",
+  "summary": {
+    "error_count": 2,
+    "ground_truth_tool_call_errors": 2,
+    "samples_with_errors": 1,
+    "samples_with_ground_truth_errors": 1,
+    "samples_with_llm_errors": 0,
+    "unresolved_ground_truth_calls": 2,
+    "recovered_ground_truth_calls": 0,
+    "failed_ground_truth_attempts": 8,
+    "failed_llm_call_attempts": 0,
+    "llm_call_errors": 0,
+    "resolved_llm_errors": 0,
+    "resolved_llm_call_attempts": 0,
+    "resolved_error_messages": [],
+    "error_messages": [
+      "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+    ]
+  },
+  "domains": {
+    "university": {
+      "error_count": 2,
+      "ground_truth_tool_call_errors": 2,
+      "samples_with_errors": 1,
+      "samples_with_ground_truth_errors": 1,
+      "samples_with_llm_errors": 0,
+      "unresolved_ground_truth_calls": 2,
+      "recovered_ground_truth_calls": 0,
+      "failed_ground_truth_attempts": 8,
+      "failed_llm_call_attempts": 0,
+      "llm_call_errors": 0,
+      "resolved_llm_errors": 0,
+      "resolved_llm_call_attempts": 0,
+      "resolved_error_messages": [],
+      "error_messages": [
+        "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+      ],
+      "samples": {
+        "adba6c0ec8a8-4d01d110d392": {
+          "error_count": 2,
+          "ground_truth_tool_call_errors": 2,
+          "samples_with_errors": 1,
+          "samples_with_ground_truth_errors": 1,
+          "samples_with_llm_errors": 0,
+          "unresolved_ground_truth_calls": 2,
+          "recovered_ground_truth_calls": 0,
+          "failed_ground_truth_attempts": 8,
+          "failed_llm_call_attempts": 0,
+          "llm_call_errors": 0,
+          "resolved_llm_errors": 0,
+          "resolved_llm_call_attempts": 0,
+          "resolved_error_messages": [],
+          "error_messages": [
+            "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+          ],
+          "errors": [
+            {
+              "type": "ground_truth_tool_call",
+              "tool": "filter_data",
+              "dialogue_index": 0,
+              "turn_index": 0,
+              "tool_index": 1,
+              "attempt_count": 4,
+              "failed_attempt_count": 4,
+              "recovered": false,
+              "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+              "attempt_errors": [
+                {
+                  "attempt": 1,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 2,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 3,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 4,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                }
+              ],
+              "capability": "capability_bi_apis",
+              "domain": "university",
+              "uuid": "adba6c0ec8a8-4d01d110d392",
+              "time": "2027-01-02T11:50:04.968263+00:00"
+            },
+            {
+              "type": "ground_truth_tool_call",
+              "tool": "retrieve_data",
+              "dialogue_index": 0,
+              "turn_index": 0,
+              "tool_index": 2,
+              "attempt_count": 4,
+              "failed_attempt_count": 4,
+              "recovered": false,
+              "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)",
+              "attempt_errors": [
+                {
+                  "attempt": 1,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 2,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 3,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                },
+                {
+                  "attempt": 4,
+                  "message": "Input validation error: Additional properties are not allowed ('data' was unexpected)"
+                }
+              ],
+              "capability": "capability_bi_apis",
+              "domain": "university",
+              "uuid": "adba6c0ec8a8-4d01d110d392",
+              "time": "2027-01-02T11:50:12.026716+00:00"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "domains_without_error_tracking": []
+}

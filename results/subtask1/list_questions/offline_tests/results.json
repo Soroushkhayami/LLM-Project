@@ -1,0 +1,297 @@
+{
+ "sentence on a table with 55 rows": {
+  "passed": true
+ },
+ "no sentence otherwise": {
+  "passed": true,
+  "detail": [
+   "3 rows",
+   "1 row",
+   "0 rows",
+   "no columns",
+   "number",
+   "text",
+   "list",
+   "error",
+   "validation error",
+   "empty"
+  ]
+ },
+ "names, descriptions and arguments of the tools are unchanged": {
+  "passed": true,
+  "detail": 9
+ },
+ "30 different questions, none in mini_dev or final": {
+  "passed": true
+ },
+ "run data hold exactly these questions": {
+  "passed": true
+ },
+ "all texts are different": {
+  "passed": true
+ },
+ "no reference answers in the input files": {
+  "passed": true
+ },
+ "share: plain": {
+  "passed": true,
+  "detail": 0.667
+ },
+ "share: numbered list": {
+  "passed": true,
+  "detail": 0.0
+ },
+ "share: HTML": {
+  "passed": true,
+  "detail": 1.0
+ },
+ "share: 1 and 1.0": {
+  "passed": true,
+  "detail": 1.0
+ },
+ "share: version-like numbers": {
+  "passed": true,
+  "detail": 0.0
+ },
+ "share: inside a longer value": {
+  "passed": true,
+  "detail": 0.5
+ },
+ "share: empty": {
+  "passed": true,
+  "detail": 0.0
+ },
+ "McNemar: 6 to 0 is below 0.05, 5 to 0 is not": {
+  "passed": true,
+  "detail": [
+   0.03125,
+   0.0625
+  ]
+ },
+ "B sends the same requests as A, except for the sentence": {
+  "passed": true,
+  "detail": "105 requests"
+ },
+ "A never contains the sentence": {
+  "passed": true
+ },
+ "in B every table with more than 3 rows has the sentence, and no other result": {
+  "passed": true,
+  "detail": 136
+ },
+ "same settings in all requests": {
+  "passed": true,
+  "detail": {
+   "model": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+   "stream": false,
+   "temperature": 0.0
+  }
+ },
+ "all 60 answers are there without an error": {
+  "passed": true
+ },
+ "B has the sentence in all 30 questions": {
+  "passed": true
+ },
+ "the check fires where the rule sees a list question": {
+  "passed": true,
+  "detail": "24 of 30"
+ },
+ "after the check the full list is there, whenever it fired": {
+  "passed": true,
+  "detail": []
+ },
+ "without the check the answers are only the preview": {
+  "passed": true,
+  "detail": 0.271
+ },
+ "the predictions hold only VAKRA's own calls": {
+  "passed": true
+ },
+ "no question needs more calls than the judge sees": {
+  "passed": true,
+  "detail": 20
+ },
+ "a run that lost the model and continued gives the same results": {
+  "passed": true,
+  "detail": "domains kept from the first part: 4"
+ },
+ "replay by the official evaluator: no errors": {
+  "passed": true,
+  "detail": []
+ },
+ "replay: the judge sees every value": {
+  "passed": true,
+  "detail": "24 of 24"
+ },
+ "judge_view": [
+  {
+   "uuid": "6e317bcd6839-2715e4eb1001",
+   "domain": "books",
+   "errors": 0,
+   "visible": 4,
+   "values": 4
+  },
+  {
+   "uuid": "6e317bcd6839-7725eafb8110",
+   "domain": "books",
+   "errors": 0,
+   "visible": 9,
+   "values": 9
+  },
+  {
+   "uuid": "6e317bcd6839-dbd2bac70b05",
+   "domain": "books",
+   "errors": 0,
+   "visible": 9,
+   "values": 9
+  },
+  {
+   "uuid": "39a28b2592a2-7ee565add410",
+   "domain": "computer_student",
+   "errors": 0,
+   "visible": 14,
+   "values": 14
+  },
+  {
+   "uuid": "912d5f84749d-d2c0982ba770",
+   "domain": "genes",
+   "errors": 0,
+   "visible": 13,
+   "values": 13
+  },
+  {
+   "uuid": "e71440999ce8-4560b4f44b54",
+   "domain": "law_episode",
+   "errors": 0,
+   "visible": 28,
+   "values": 28
+  },
+  {
+   "uuid": "e71440999ce8-6452282b4202",
+   "domain": "law_episode",
+   "errors": 0,
+   "visible": 28,
+   "values": 28
+  },
+  {
+   "uuid": "e71440999ce8-bf355a6f5a23",
+   "domain": "law_episode",
+   "errors": 0,
+   "visible": 4,
+   "values": 4
+  },
+  {
+   "uuid": "398991009da1-220e96d8f907",
+   "domain": "menu",
+   "errors": 0,
+   "visible": 19,
+   "values": 19
+  },
+  {
+   "uuid": "398991009da1-352c70f52305",
+   "domain": "menu",
+   "errors": 0,
+   "visible": 16,
+   "values": 16
+  },
+  {
+   "uuid": "398991009da1-3f5623a2f48c",
+   "domain": "menu",
+   "errors": 0,
+   "visible": 27,
+   "values": 27
+  },
+  {
+   "uuid": "398991009da1-6cb7f45c3021",
+   "domain": "menu",
+   "errors": 0,
+   "visible": 10,
+   "values": 10
+  },
+  {
+   "uuid": "398991009da1-80e7c0d27e01",
+   "domain": "menu",
+   "errors": 0,
+   "visible": 23,
+   "values": 23
+  },
+  {
+   "uuid": "55b7e50368aa-03bd243be331",
+   "domain": "mondial_geo",
+   "errors": 0,
+   "visible": 14,
+   "values": 14
+  },
+  {
+   "uuid": "55b7e50368aa-58ab9b748377",
+   "domain": "mondial_geo",
+   "errors": 0,
+   "visible": 4,
+   "values": 4
+  },
+  {
+   "uuid": "55b7e50368aa-6a683e991b65",
+   "domain": "mondial_geo",
+   "errors": 0,
+   "visible": 5,
+   "values": 5
+  },
+  {
+   "uuid": "55b7e50368aa-720906789c5e",
+   "domain": "mondial_geo",
+   "errors": 0,
+   "visible": 10,
+   "values": 10
+  },
+  {
+   "uuid": "55b7e50368aa-bdc737e60b41",
+   "domain": "mondial_geo",
+   "errors": 0,
+   "visible": 10,
+   "values": 10
+  },
+  {
+   "uuid": "ee275d64dafc-b02352522fd7",
+   "domain": "restaurant",
+   "errors": 0,
+   "visible": 11,
+   "values": 11
+  },
+  {
+   "uuid": "ee275d64dafc-e32364ee98ca",
+   "domain": "restaurant",
+   "errors": 0,
+   "visible": 13,
+   "values": 13
+  },
+  {
+   "uuid": "adba6c0ec8a8-22262fc4f515",
+   "domain": "university",
+   "errors": 0,
+   "visible": 10,
+   "values": 10
+  },
+  {
+   "uuid": "adba6c0ec8a8-41cf82e9a021",
+   "domain": "university",
+   "errors": 0,
+   "visible": 21,
+   "values": 21
+  },
+  {
+   "uuid": "adba6c0ec8a8-4d01d110d392",
+   "domain": "university",
+   "errors": 0,
+   "visible": 43,
+   "values": 43
+  },
+  {
+   "uuid": "adba6c0ec8a8-85bae20e864d",
+   "domain": "university",
+   "errors": 0,
+   "visible": 8,
+   "values": 8
+  }
+ ]
+}

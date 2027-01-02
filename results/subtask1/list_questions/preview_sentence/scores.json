@@ -1,0 +1,333 @@
+{
+  "summary": {
+    "SLOT": {
+      "questions": 30,
+      "Tool": 15,
+      "ArgN": 2,
+      "ArgV": 2,
+      "status": {
+        "success": 28,
+        "error": 2
+      }
+    },
+    "SEL": {
+      "questions": 0,
+      "Tool": 0,
+      "ArgN": 0,
+      "ArgV": 0,
+      "status": {}
+    },
+    "all": {
+      "questions": 30,
+      "Tool": 15,
+      "ArgN": 2,
+      "ArgV": 2,
+      "status": {
+        "success": 28,
+        "error": 2
+      }
+    }
+  },
+  "questions": [
+    {
+      "uuid": "6e317bcd6839-2715e4eb1001",
+      "domain": "books",
+      "style": "SLOT",
+      "status": "success",
+      "query": "In which cities are the customers of Costa Rica located?",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "6e317bcd6839-7725eafb8110",
+      "domain": "books",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Please list the titles of all the books that Lucas Wyldbore has ordered.",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "6e317bcd6839-8afbd0e7e5c1",
+      "domain": "books",
+      "style": "SLOT",
+      "status": "success",
+      "query": "On what date did the customers who live at number 460 of their respective streets place their orders?",
+      "Tool": true,
+      "ArgN": true,
+      "ArgV": true
+    },
+    {
+      "uuid": "6e317bcd6839-dbd2bac70b05",
+      "domain": "books",
+      "style": "SLOT",
+      "status": "error",
+      "query": "List all the order dates for the customer named \"Adrian Kunzelmann\".",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "39a28b2592a2-7ee565add410",
+      "domain": "computer_student",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Which courses were taught by a professor who is not a faculty member?",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "39a28b2592a2-e88f2b619318",
+      "domain": "computer_student",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Name the advisors for students in Year 3 of the program.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "ec134bf7bda5-3a0b8ca9745d",
+      "domain": "cookbook",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Which recipes contain almond extract?",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "912d5f84749d-d2c0982ba770",
+      "domain": "genes",
+      "style": "SLOT",
+      "status": "success",
+      "query": "For the genes that are located in the plasma membrane, please list their number of chromosomes.",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "e71440999ce8-4560b4f44b54",
+      "domain": "law_episode",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Please list all the keywords of the episode \"Refuge: Part 1\".",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "e71440999ce8-6452282b4202",
+      "domain": "law_episode",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Please list all the keywords for the episodes with a rating of over 8.",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "e71440999ce8-bf355a6f5a23",
+      "domain": "law_episode",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Which episodes are nominated for an awards but not win?",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "398991009da1-220e96d8f907",
+      "domain": "menu",
+      "style": "SLOT",
+      "status": "success",
+      "query": "List the dishes that appeared at the left upper corner of the CHAS.BRADLEY'S OYSTER & DINING ROOM\"s sponsored menu.",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "398991009da1-352c70f52305",
+      "domain": "menu",
+      "style": "SLOT",
+      "status": "success",
+      "query": "List down the image IDs for menu located at Manhattan Hotel.",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "398991009da1-3f5623a2f48c",
+      "domain": "menu",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Please list the IDs of the menus that are DIYs of the restaurant and have the dish \"Clear green turtle\".",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "398991009da1-6cb7f45c3021",
+      "domain": "menu",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Please list the prices of the dish \"Clear green turtle\" on every menu page it appeared on.",
+      "Tool": true,
+      "ArgN": true,
+      "ArgV": true
+    },
+    {
+      "uuid": "398991009da1-80e7c0d27e01",
+      "domain": "menu",
+      "style": "SLOT",
+      "status": "success",
+      "query": "List down the page numbers for menu with dishes on the right upper corner.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "55b7e50368aa-03bd243be331",
+      "domain": "mondial_geo",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Which countries have more than 90% of African? List the name of the country in full.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "55b7e50368aa-3a1450245da5",
+      "domain": "mondial_geo",
+      "style": "SLOT",
+      "status": "success",
+      "query": "For country with area greater than 600000, what is agriculture percentage of GDP the country contributes?",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "55b7e50368aa-58ab9b748377",
+      "domain": "mondial_geo",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Provide a list of all organisations with headquarters in London?",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "55b7e50368aa-6a683e991b65",
+      "domain": "mondial_geo",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Which nations have a boundary with the Kalahari Desert?",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "55b7e50368aa-720906789c5e",
+      "domain": "mondial_geo",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Please provide a list of every nation where English is spoken and utilized entirely.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "55b7e50368aa-bdc737e60b41",
+      "domain": "mondial_geo",
+      "style": "SLOT",
+      "status": "success",
+      "query": "Please list the organization names established in the countries where Dutch is spoken.",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "ee275d64dafc-b02352522fd7",
+      "domain": "restaurant",
+      "style": "SLOT",
+      "status": "success",
+      "query": "On which streets in the city of San Francisco are there restaurants with a review of 1.7?",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "ee275d64dafc-d643c442bfcf",
+      "domain": "restaurant",
+      "style": "SLOT",
+      "status": "success",
+      "query": "What is the city located in Bay Area of Santa Clara?",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "ee275d64dafc-e32364ee98ca",
+      "domain": "restaurant",
+      "style": "SLOT",
+      "status": "success",
+      "query": "List all the cities in Sonoma County.",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "adba6c0ec8a8-22262fc4f515",
+      "domain": "university",
+      "style": "SLOT",
+      "status": "success",
+      "query": "List the names of all the universities that have no less than 50,000 students in the year 2012.",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "adba6c0ec8a8-41cf82e9a021",
+      "domain": "university",
+      "style": "SLOT",
+      "status": "error",
+      "query": "List the countries of universities that scored 70 and below in 2016.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "adba6c0ec8a8-4d01d110d392",
+      "domain": "university",
+      "style": "SLOT",
+      "status": "success",
+      "query": "List the name of universities located in Spain.",
+      "Tool": false,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "adba6c0ec8a8-6b0600029af3",
+      "domain": "university",
+      "style": "SLOT",
+      "status": "success",
+      "query": "What is the ranking criteria ID of Brown University in 2014?",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    },
+    {
+      "uuid": "adba6c0ec8a8-85bae20e864d",
+      "domain": "university",
+      "style": "SLOT",
+      "status": "success",
+      "query": "What are the names of the criteria under Center for World University Rankings?",
+      "Tool": true,
+      "ArgN": false,
+      "ArgV": false
+    }
+  ]
+}

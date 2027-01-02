@@ -1,0 +1,70 @@
+{
+  "39a28b2592a2-7ee565add410": {
+    "reference_values": 14,
+    "in_judge_text": 14
+  },
+  "55b7e50368aa-03bd243be331": {
+    "reference_values": 14,
+    "in_judge_text": 14
+  },
+  "55b7e50368aa-58ab9b748377": {
+    "reference_values": 4,
+    "in_judge_text": 4
+  },
+  "55b7e50368aa-6a683e991b65": {
+    "reference_values": 5,
+    "in_judge_text": 2
+  },
+  "912d5f84749d-d2c0982ba770": {
+    "reference_values": 13,
+    "in_judge_text": 13
+  },
+  "398991009da1-352c70f52305": {
+    "reference_values": 16,
+    "in_judge_text": 16
+  },
+  "398991009da1-3f5623a2f48c": {
+    "reference_values": 27,
+    "in_judge_text": 0
+  },
+  "398991009da1-6cb7f45c3021": {
+    "reference_values": 11,
+    "in_judge_text": 10
+  },
+  "ee275d64dafc-e32364ee98ca": {
+    "reference_values": 13,
+    "in_judge_text": 13
+  },
+  "e71440999ce8-4560b4f44b54": {
+    "reference_values": 28,
+    "in_judge_text": 28
+  },
+  "e71440999ce8-6452282b4202": {
+    "reference_values": 28,
+    "in_judge_text": 28
+  },
+  "e71440999ce8-bf355a6f5a23": {
+    "reference_values": 4,
+    "in_judge_text": 4
+  },
+  "6e317bcd6839-7725eafb8110": {
+    "reference_values": 9,
+    "in_judge_text": 3
+  },
+  "adba6c0ec8a8-22262fc4f515": {
+    "reference_values": 10,
+    "in_judge_text": 0
+  },
+  "adba6c0ec8a8-41cf82e9a021": {
+    "reference_values": 21,
+    "in_judge_text": 3
+  },
+  "adba6c0ec8a8-4d01d110d392": {
+    "reference_values": 43,
+    "in_judge_text": 43
+  },
+  "adba6c0ec8a8-85bae20e864d": {
+    "reference_values": 8,
+    "in_judge_text": 8
+  }
+}
